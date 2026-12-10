@@ -1089,7 +1089,7 @@ export const destinationPosts: BlogPost[] = [
         id: "chauffeur",
         title: "By private chauffeur for arrivals and the coast",
         paragraphs: [
-          "Where a chauffeur earns its keep is the arrival and the day trips. Coming from Nice Airport or a hotel along the coast, a private car brings you to your Monaco door without parking, tunnels or timetables, and links Monaco with Èze, the corniches and the villages in one seamless day.",
+          "Where a chauffeur earns its keep is the arrival and the day trips. [Coming from Nice Airport](/our-services/transfers/monaco-airport-transfer) or a hotel along the coast, a private car brings you to your Monaco door without parking, tunnels or timetables, and links Monaco with Èze, the corniches and the villages in one seamless day.",
           "It is also the natural choice for the Grand Prix, gala evenings and restaurant dinners, when a driver drops you at the entrance and collects you when you are ready.",
         ],
       },

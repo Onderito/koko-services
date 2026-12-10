@@ -567,8 +567,8 @@ export const guidePosts: BlogPost[] = [
         id: "how-to-choose",
         title: "How to choose",
         paragraphs: [
-          "For flexibility and value, base in Nice; for glamour and the west, Cannes; for luxury and the east, Monaco. Whichever you choose, a private chauffeur closes the distance, so a single base easily reaches the whole coast for day trips.",
-          "Many visitors stay in Nice and let a chauffeur bring the rest of the Riviera to them.",
+          "For flexibility and value, base in Nice; for glamour and the west, Cannes; for luxury and the east, Monaco. Whichever you choose, [a private chauffeur closes the distance](/our-services/transfers), so a single base easily reaches the whole coast for day trips.",
+          "Many visitors stay in Nice and [let a chauffeur bring the rest of the Riviera to them](/our-services/private-tours).",
         ],
       },
     ],

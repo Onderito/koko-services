@@ -1144,7 +1144,7 @@ export const routePosts: BlogPost[] = [
         id: "arrivals",
         title: "Arrivals and finding your driver",
         paragraphs: [
-          "After you collect your bags, you exit into the arrivals hall. With a meet-and-greet transfer, your chauffeur is already there, waiting with a name sign, and walks you to the car. No need to find a rank or a pickup zone yourself.",
+          "After you collect your bags, you exit into the arrivals hall. With a [meet-and-greet transfer](/our-services/transfers/nice-airport-transfer), your chauffeur is already there, waiting with a name sign, and walks you to the car. No need to find a rank or a pickup zone yourself.",
           "Because the airport is on the coast, the drive to Nice, Cannes, Monaco or the villages begins the moment you step outside, with no long access roads to slow you down.",
         ],
         bullets: [
@@ -1158,7 +1158,7 @@ export const routePosts: BlogPost[] = [
         id: "getting-to-the-riviera",
         title: "Onward to the Riviera",
         paragraphs: [
-          "From the terminals, the whole Riviera is within easy reach: Nice in minutes, Cannes and Antibes to the west, Monaco and the villages to the east. A chauffeur turns arrival into a single, smooth step from the plane to your door.",
+          "From the terminals, the whole Riviera is within easy reach: Nice in minutes, Cannes and Antibes to the west, [Monaco](/our-services/transfers/monaco-airport-transfer) and the villages to the east. A chauffeur turns arrival into a single, smooth step from the plane to your door.",
           "For late flights, connecting itineraries or early departures, a pre-booked driver removes the uncertainty of finding transport on the day.",
         ],
       },
