@@ -1,4 +1,29 @@
 import type { BlogPost } from "./types";
+import { startingPrices, vehicles } from "../vehicles";
+
+// Prices and passenger counts of the comparison post, from the price list.
+const eur = (n: number) => `€${n.toLocaleString("en-GB")}`;
+const car = (id: string) => vehicles.find((v) => v.id === id)!;
+const E_CLASS = car("mercedes-e");
+const carLabel = (name: string) => name.replace("Mercedes ", "");
+const withArticle = (label: string) => (label === "V-Class" || label === "Maybach" ? `a ${label}` : `an ${label}`);
+const TOWNS: [string, string][] = [["nice", "Nice"], ["cannes", "Cannes"], ["monaco", "Monaco"], ["st-tropez", "Saint-Tropez"]];
+const CAR_PAGES: Record<string, string> = {
+  "mercedes-e": "/cars/class-e",
+  "mercedes-v": "/cars/class-v",
+  "mercedes-s": "/cars/class-s",
+  "mercedes-maybach": "/cars/maybach",
+};
+// "an E-Class costs €90, a V-Class €110, an S-Class €150 and a Maybach €300", from one price per car; with `linked`,
+// each car's name links to its page.
+const priceList = (price: (cityPrices: (typeof vehicles)[number]["prices"]) => number, linked = false) => {
+  const parts = vehicles.map((v, i) => {
+    const named = withArticle(carLabel(v.name));
+    const label = linked ? named.replace(carLabel(v.name), `[${carLabel(v.name)}](${CAR_PAGES[v.id]})`) : named;
+    return `${label}${i === 0 ? " costs" : ""} ${eur(price(v.prices))}`;
+  });
+  return `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
+};
 
 // Cluster G — Service explainers & comparisons (chauffeur services).
 export const servicesExplainedPosts: BlogPost[] = [
@@ -879,5 +904,166 @@ export const servicesExplainedPosts: BlogPost[] = [
       "A fixed price, the vehicle confirmed, meet-and-greet arranged. Book a private chauffeur across the French Riviera.",
     ctaHref: "/our-services/transfers",
     ctaLabel: "See transfer options",
+  },
+  {
+    // Private chauffeur options compared: one block per kind of service (at a glance, pros, cons, who it is for,
+    // price), a table, then our pick. Kokolimo is the only company named and the only one priced.
+    slug: "private-chauffeur-services-french-riviera",
+    title: "5 Best Private Chauffeur Options on the French Riviera",
+    description: `Which private chauffeur should you book on the French Riviera? We compare five options, from taxis to chauffeur companies. Our prices start at ${eur(E_CLASS.prices.nice.transfer)}.`,
+    excerpt:
+      "Kokolimo, booking platforms, hotel cars, taxis and ride-hailing apps compared, with the trips each one suits on the French Riviera.",
+    category: "Chauffeur Services",
+    heroKicker: "Compare before you book",
+    readTime: "7 min read",
+    publishedAt: "2026-12-11",
+    imageUrl: "/assets/images/cars/class-v/class-v-second.webp",
+    imageAlt:
+      "Inside a Mercedes V-Class at night, with cream leather seats, a starlight ceiling and a lit fountain outside the window",
+    keywords: [
+      "private chauffeur services French Riviera",
+      "best private chauffeur service French Riviera",
+      "compare chauffeur services",
+      "private driver French Riviera",
+      "chauffeur service Nice Cannes Monaco",
+    ],
+    intro:
+      "There are five ways to get a car with a driver on the French Riviera, and they differ in price, in the car you get and in the welcome at Nice Airport. This guide comes from Kokolimo, a chauffeur company in Nice, so the only company we name is our own and the only prices are ours. Here are the five options, then a table and our pick for a [private driver in Nice](/private-driver/nice), [Cannes](/private-driver/cannes), [Monaco](/private-driver/monaco) or [Saint-Tropez](/private-driver/saint-tropez).",
+    sections: [
+      {
+        id: "how-we-compared",
+        title: "How we compared them",
+        paragraphs: [
+          "We looked at six things you can check yourself before you book. Ask for the answers in writing before you pay.",
+        ],
+        bullets: [
+          "Ask for a fixed price, confirmed in writing before you book.",
+          "Make sure the booking names the car, such as an E-Class, an S-Class or a V-Class.",
+          "Check that the driver tracks your flight and meets you in arrivals with a name sign.",
+          "Ask how much waiting is included if your flight lands late.",
+          "Read the company's reviews on Google and Tripadvisor, and look at their dates.",
+          "Check how late you can cancel without paying.",
+        ],
+      },
+      {
+        id: "kokolimo",
+        title: "1. Kokolimo, a chauffeur company in Nice",
+        paragraphs: [
+          "**At a glance:** Kokolimo has been based in Nice since 2018, and our drivers work around the clock in Mercedes cars.",
+          "**What is included:** a fixed price confirmed in writing, flight tracking, a name sign in arrivals, the first hour of waiting and help with your luggage. [Child seats](/blog/child-seats-family-transfers) are added on request.",
+          "**Pros:** you deal directly with the people who drive you, and the price you book is the price you pay.",
+          "**Cons:** at the busiest times, such as the [Monaco Grand Prix](/our-services/events/monaco-grand-prix) in May, you need to book well ahead.",
+          `**Who it is for:** travellers landing at [Nice Airport](/our-services/transfers/nice-airport-transfer), families with luggage, groups of up to ${car("mercedes-v").passengers} in a V-Class, and business days in Monaco or Cannes.`,
+          "**Reviews:** in December 2026, we are rated 5.0 out of 5 on Google from 31 reviews and 4.8 out of 5 on Tripadvisor from 165 reviews.",
+          `**Price:** from Nice Airport, our E-Class costs ${eur(E_CLASS.prices.nice.transfer)} to Nice and ${eur(E_CLASS.prices.cannes.transfer)} to Cannes or Monaco. The longer drive to Saint-Tropez costs ${eur(E_CLASS.prices["st-tropez"].transfer)} in the same car. A [driver by the hour](/our-services/hourly-chauffeur) starts at ${eur(startingPrices.hourly)} an hour, for at least four hours, with 20 kilometres included per hour. A full day of eight hours starts at ${eur(startingPrices.fullDay)}.`,
+        ],
+        bullets: [
+          ...TOWNS.map(([cityId, town], i) => `To ${town}, ${priceList((p) => p[cityId].transfer, i === 0)}.`),
+          `By the hour, for four hours or more, ${priceList((p) => p.nice.hourly)}.`,
+        ],
+      },
+      {
+        id: "booking-platforms",
+        title: "2. International booking platforms",
+        paragraphs: [
+          "**At a glance:** one website or app sells chauffeur rides in many cities, and on the Riviera a local company often does the driving.",
+          "**Pros:** you use one account for trips in several countries, and the price is fixed when you book.",
+          "**Cons:** you may learn who will drive you only shortly before the pickup, and every change goes through the platform.",
+          "**Who it is for:** frequent travellers who book cars in many cities through one app.",
+          "**Price:** each platform sets its own. Ask what it includes, such as waiting time and tolls.",
+        ],
+      },
+      {
+        id: "hotel-car-services",
+        title: "3. Hotel car services",
+        paragraphs: [
+          "**At a glance:** the concierge books a car with drivers the hotel knows, and the hotel sets the price.",
+          "**Pros:** you have nothing to arrange, and the hotel can add the ride to your bill.",
+          "**Cons:** every change goes through the concierge, and the car and driver depend on the hotel's partners.",
+          "**Who it is for:** guests who want their hotel to handle everything during the stay.",
+          "**Price:** set by the hotel.",
+        ],
+      },
+      {
+        id: "taxis",
+        title: "4. Taxis at Nice Airport",
+        paragraphs: [
+          "**At a glance:** taxis wait at the ranks outside [both terminals](/blog/nice-cote-dazur-airport-terminals-guide), and you can take one without booking.",
+          "**Pros:** there is nothing to book, and you can leave as soon as a car is free.",
+          "**Cons:** there can be a queue at busy times, taxis can be scarce [late at night](/blog/nice-airport-late-night-arrival-transfer), and nobody meets you inside the terminal.",
+          "**Who it is for:** travellers with light luggage who have not booked and want to leave straight away.",
+          "**Price:** set by the local taxi rules.",
+        ],
+      },
+      {
+        id: "ride-hailing-apps",
+        title: "5. Ride-hailing apps",
+        paragraphs: [
+          "**At a glance:** you order a car in an app, see the price before you confirm, and meet the driver at the pickup point the app shows.",
+          "**Pros:** it is quick to order, and you see the price first.",
+          "**Cons:** the price can change with demand, you only know the car once a driver accepts, and nobody waits for you inside arrivals.",
+          "**Who it is for:** short rides in town when you travel light.",
+          "**Price:** shown in the app when you order. For more options, see our guide to [choosing a chauffeur, a taxi or a rental car](/blog/chauffeur-vs-taxi-vs-rental-car-riviera).",
+        ],
+      },
+      {
+        id: "side-by-side",
+        title: "The five options side by side",
+        paragraphs: ["Here is how they compare on the checks that matter most when you land at Nice Airport."],
+        table: {
+          head: ["Option", "Book ahead", "Price before the ride", "Meets you in arrivals", "Car named in advance"],
+          rows: [
+            ["Kokolimo", "Yes", "Yes, in writing", "Yes, with a name sign", "Yes"],
+            ["Booking platform", "Yes", "Yes, when you book", "Ask the platform", "Usually the class only"],
+            ["Hotel car service", "Through the concierge", "Set by the hotel", "Ask the hotel", "Ask the hotel"],
+            ["Taxi", "No, from the rank", "Set by the taxi rules", "No", "No"],
+            ["Ride-hailing app", "When you need it", "Shown in the app", "No", "Once a driver accepts"],
+          ],
+        },
+      },
+      {
+        id: "our-pick",
+        title: "Our pick, and why",
+        paragraphs: [
+          "We are Kokolimo, so this pick is our own, and you can check each reason on our pages.",
+          "For an arrival at Nice Airport, a day in Monaco or a week on the Riviera, we would book a local chauffeur company. You get a fixed price in writing, the car named in your booking, a name sign in arrivals and the first hour of waiting.",
+          "You can also cancel for free until five days before, and our drivers speak English, French, Russian and Turkish.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What is the best private chauffeur service on the French Riviera?",
+        answer: `The best one for your trip gives you a fixed price in writing, names the car, meets you in arrivals and has reviews you can read. At Kokolimo, a chauffeur company in Nice, you get all of this. Our prices from Nice Airport start at ${eur(E_CLASS.prices.nice.transfer)}.`,
+      },
+      {
+        question: "How much does a private chauffeur cost on the French Riviera?",
+        answer: `From Nice Airport, our E-Class costs ${eur(E_CLASS.prices.nice.transfer)} to Nice and ${eur(E_CLASS.prices.cannes.transfer)} to Cannes or Monaco. The longer drive to Saint-Tropez costs ${eur(E_CLASS.prices["st-tropez"].transfer)} in the same car. A driver by the hour starts at ${eur(startingPrices.hourly)} an hour, for at least four hours.`,
+      },
+      {
+        question: "Is a booking platform the same as a chauffeur company?",
+        answer:
+          "No. A platform sells rides in many cities and often hands them to a local company, while a chauffeur company runs its own cars and drivers. If you book through a platform, ask who will drive you.",
+      },
+      {
+        question: "Which chauffeur services have the best hourly rates?",
+        answer: `Look at the minimum number of hours and the distance included, not just the price per hour. At Kokolimo, an E-Class costs ${eur(startingPrices.hourly)} an hour for four hours or more, with 20 kilometres included per hour.`,
+      },
+      {
+        question: "What should a chauffeur service include at Nice Airport?",
+        answer:
+          "Your driver should track your flight, meet you in arrivals with a name sign and help with your luggage. With Kokolimo, the first hour of waiting is included.",
+      },
+    ],
+    relatedSlugs: [
+      "nice-airport-private-driver",
+      "chauffeur-vs-taxi-vs-rental-car-riviera",
+      "french-riviera-chauffeur-prices",
+    ],
+    ctaTitle: "Get our price for your trip",
+    ctaDescription:
+      "Tell us your route and date. We confirm a fixed price in writing, with the car named, before you book.",
+    ctaHref: "/#book",
+    ctaLabel: "Get my quote",
   },
 ];

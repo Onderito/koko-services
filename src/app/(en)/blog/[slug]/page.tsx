@@ -368,6 +368,39 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                       ))}
                     </ul>
                   ) : null}
+                  {section.table ? (
+                    // Wide tables scroll inside their own frame on phones; the page itself never scrolls sideways.
+                    <div className="mt-7 overflow-x-auto rounded-[10px] border border-[#eaecf0]">
+                      <table className="w-full min-w-[620px] border-collapse text-left text-[15px] leading-snug text-[#344054]">
+                        <thead className="bg-[#f5f6f8] text-[13.5px] font-semibold text-[#101828]">
+                          <tr>
+                            {section.table.head.map((cell) => (
+                              <th key={cell} scope="col" className="px-4 py-3 align-bottom">
+                                {cell}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-[#eaecf0]">
+                          {section.table.rows.map((row) => (
+                            <tr key={row[0]}>
+                              {row.map((cell, index) =>
+                                index === 0 ? (
+                                  <th key={index} scope="row" className="px-4 py-3 align-top font-semibold text-[#101828]">
+                                    {withBold(cell)}
+                                  </th>
+                                ) : (
+                                  <td key={index} className="px-4 py-3 align-top">
+                                    {withBold(cell)}
+                                  </td>
+                                ),
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ) : null}
                   {post.bookingCta?.afterSection === section.id ? <BookingCard post={post} /> : null}
                 </section>
               ))}

@@ -19,6 +19,8 @@ export type BlogSection = {
   title: string;
   paragraphs: string[];
   bullets?: string[];
+  /** A comparison table shown after the bullets: the header row, then one row per item (the first cell names it). */
+  table?: { head: string[]; rows: string[][] };
 };
 
 export type BlogFaq = {
