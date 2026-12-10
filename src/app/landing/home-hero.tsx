@@ -17,10 +17,23 @@ import LinkArrow from "../ui/link-arrow";
 import ReviewBadges from "../ui/review-badges";
 import { archivo } from "../fonts";
 import { frLink } from "../data/i18n/addresses";
+import { vehicles } from "../data/vehicles";
+
+// Starting prices shown under the description: the lowest one-way price from Nice Airport to each town and the lowest
+// hourly rate across the fleet, read from data/vehicles.tsx.
+const lowest = (pick: (price: (typeof vehicles)[number]["prices"][string]) => number, cities?: string[]) =>
+  Math.min(...vehicles.flatMap((v) => Object.entries(v.prices).filter(([city]) => !cities || cities.includes(city)).map(([, p]) => pick(p))));
+const STARTING = {
+  nice: lowest((p) => p.transfer, ["nice"]),
+  cannesOrMonaco: lowest((p) => p.transfer, ["cannes", "monaco"]),
+  saintTropez: lowest((p) => p.transfer, ["st-tropez"]),
+  hourly: lowest((p) => p.hourly),
+};
+const euro = { en: (n: number) => `€${n}`, fr: (n: number) => `${n.toLocaleString("fr-FR")} €` };
 
 // The hero's words in each language; the French home (/fr) passes locale="fr". English is the home's own text. The H1
 // names the service, the region, then the three towns in gold; no-break spaces keep "French Riviera" and "Côte d'Azur :"
-// on one line.
+// on one line. Under the description, one line gives the starting prices and one the fleet and what every ride includes.
 const TEXT = {
   en: {
     alt: "Black 2026 Mercedes V-Class chauffeur van on a coastal road above the Mediterranean at sunset, Monaco lit up in the distance",
@@ -30,7 +43,8 @@ const TEXT = {
       "We provide a private chauffeur service for airport transfers, business travel, and tailored journeys across Nice, Cannes, Monaco, and Saint-Tropez. In winter, we also cover Megève, Courchevel, and Chamonix.",
     reserve: "Reserve my driver",
     reserveHref: "/contact-me",
-    promises: "Fixed price before you book · Flight tracking and meet & greet · One hour of waiting included",
+    prices: `From Nice Airport: Nice from ${euro.en(STARTING.nice)} · Cannes or Monaco from ${euro.en(STARTING.cannesOrMonaco)} · Saint-Tropez from ${euro.en(STARTING.saintTropez)} · By the hour from ${euro.en(STARTING.hourly)}`,
+    includes: "Mercedes E-Class, V-Class, S-Class and Maybach · Fixed price before you book · Meet & greet with flight tracking · One hour of waiting included",
   },
   fr: {
     alt: "Van Mercedes Classe V noir de 2026 avec chauffeur sur une route côtière au-dessus de la Méditerranée au coucher du soleil, Monaco illuminé au loin",
@@ -40,7 +54,8 @@ const TEXT = {
       "Nous assurons vos transferts depuis l'aéroport de Nice, vos déplacements d'affaires et vos trajets sur mesure à Nice, Cannes, Monaco et Saint-Tropez. L'hiver, nous couvrons aussi Megève, Courchevel et Chamonix.",
     reserve: "Réserver mon chauffeur",
     reserveHref: frLink("/contact-me"),
-    promises: "Prix fixe annoncé avant la réservation · Suivi de votre vol et accueil avec pancarte · Une heure d'attente incluse",
+    prices: `Depuis l'aéroport de Nice : Nice à partir de ${euro.fr(STARTING.nice)} · Cannes ou Monaco à partir de ${euro.fr(STARTING.cannesOrMonaco)} · Saint-Tropez à partir de ${euro.fr(STARTING.saintTropez)} · À l'heure à partir de ${euro.fr(STARTING.hourly)}`,
+    includes: "Mercedes Classe E, Classe V, Classe S et Maybach · Prix fixe annoncé avant la réservation · Suivi de votre vol et accueil avec pancarte · Une heure d'attente incluse",
   },
 };
 
@@ -71,8 +86,16 @@ export default function HomeHero({ locale }: { locale?: "fr" }) {
         <p className="mt-5 max-w-[640px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">
           {t.description}
         </p>
+        {/* Each item of the two lines stays whole from the sm breakpoint, so a line breaks between items only. */}
+        <div className="mt-4 flex max-w-[720px] flex-col gap-1.5 text-[14px] leading-relaxed md:text-[15px]">
+          {[t.prices, t.includes].map((line, k) => (
+            <p key={line} className={k === 0 ? "font-semibold text-white" : "text-white/75"}>
+              {line.split(" · ").flatMap((item, i) => [i > 0 ? " · " : null, <span key={item} className="sm:whitespace-nowrap">{item}</span>])}
+            </p>
+          ))}
+        </div>
 
-        <div id="book" className="relative z-20 mt-9 scroll-mt-28">
+        <div id="book" className="relative z-20 mt-7 scroll-mt-28">
           <BookingBar
             language={locale ?? "en"}
             aside={
@@ -83,8 +106,7 @@ export default function HomeHero({ locale }: { locale?: "fr" }) {
           />
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-[14px] text-white/80">
-          <p>{t.promises}</p>
+        <div className="mt-5 flex flex-wrap items-center gap-x-8 gap-y-3 text-[14px] text-white/80">
           <ReviewBadges tone="dark" locale={locale} />
         </div>
       </div>
