@@ -479,6 +479,8 @@ export const routePosts: BlogPost[] = [
     ],
     relatedSlugs: [
       "airport-transfers",
+      "nice-airport-late-night-arrival-transfer",
+      "nice-airport-to-sophia-antipolis",
     ],
     ctaTitle: "Book your Nice Airport to Cap d'Antibes transfer",
     ctaDescription:
@@ -1003,6 +1005,8 @@ export const routePosts: BlogPost[] = [
       "nice-airport-to-cannes",
       "nice-airport-to-mougins",
       "airport-transfers",
+      "nice-airport-to-isola-2000-ski-transfer",
+      "nice-airport-to-sophia-antipolis",
     ],
     ctaTitle: "Book your Nice Airport to Grasse transfer",
     ctaDescription:
@@ -1104,6 +1108,8 @@ export const routePosts: BlogPost[] = [
     relatedSlugs: [
       "nice-airport-to-monaco",
       "airport-transfers",
+      "nice-airport-late-night-arrival-transfer",
+      "nice-airport-to-sanremo-italy",
     ],
     ctaTitle: "Plan your Nice Airport to Monaco transfer",
     ctaDescription:

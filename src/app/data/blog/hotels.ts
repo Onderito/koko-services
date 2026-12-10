@@ -275,6 +275,7 @@ export const hotelPosts: BlogPost[] = [
     ],
     relatedSlugs: [
       "antibes-juan-les-pins-guide",
+      "mas-candille-mougins-transfer",
     ],
     ctaTitle: "Transfer to the Hôtel du Cap-Eden-Roc",
     ctaDescription:
@@ -556,6 +557,7 @@ export const hotelPosts: BlogPost[] = [
     relatedSlugs: [
       "best-things-to-do-in-saint-tropez",
       "nice-to-saint-tropez-road-vs-boat",
+      "chateau-messardiere-saint-tropez-transfer",
     ],
     ctaTitle: "Transfer to the Byblos Saint-Tropez",
     ctaDescription:
@@ -743,6 +745,8 @@ export const hotelPosts: BlogPost[] = [
       "monaco-in-one-day",
       "getting-around-monaco",
       "hotel-de-paris-monte-carlo-transfer",
+      "monaco-historic-grand-prix",
+      "monaco-national-day",
     ],
     ctaTitle: "Transfer to the Hôtel Métropole",
     ctaDescription:
@@ -836,6 +840,7 @@ export const hotelPosts: BlogPost[] = [
     relatedSlugs: [
       "most-scenic-drives-french-riviera",
       "best-things-to-do-in-nice",
+      "mas-candille-mougins-transfer",
     ],
     ctaTitle: "Transfer to the Château Saint-Martin",
     ctaDescription:
@@ -928,6 +933,7 @@ export const hotelPosts: BlogPost[] = [
     ],
     relatedSlugs: [
       "best-things-to-do-in-saint-tropez",
+      "chateau-messardiere-saint-tropez-transfer",
     ],
     ctaTitle: "Transfer to La Réserve Ramatuelle",
     ctaDescription:
@@ -1022,6 +1028,8 @@ export const hotelPosts: BlogPost[] = [
       "monaco-in-one-day",
       "getting-around-monaco",
       "hotel-de-paris-monte-carlo-transfer",
+      "monaco-e-prix-guide",
+      "monaco-historic-grand-prix",
     ],
     ctaTitle: "Transfer to the Hôtel Hermitage",
     ctaDescription:
@@ -1302,6 +1310,8 @@ export const hotelPosts: BlogPost[] = [
       "monaco-in-one-day",
       "getting-around-monaco",
       "hotel-de-paris-monte-carlo-transfer",
+      "monaco-e-prix-guide",
+      "monaco-national-day",
     ],
     ctaTitle: "Transfer to the Monte-Carlo Bay",
     ctaDescription:

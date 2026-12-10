@@ -708,6 +708,8 @@ export const eventPosts: BlogPost[] = [
       "best-things-to-do-in-nice",
       "getting-around-nice",
       "nice-carnival-guide",
+      "bastille-day-fireworks-riviera",
+      "fete-de-la-musique-riviera",
     ],
     ctaTitle: "Enjoy the Nice Jazz Festival",
     ctaDescription:
@@ -910,6 +912,7 @@ export const eventPosts: BlogPost[] = [
       "french-riviera-in-winter",
       "best-things-to-do-in-nice",
       "getting-around-nice",
+      "nice-airport-to-isola-2000-ski-transfer",
     ],
     ctaTitle: "Enjoy the festive Riviera",
     ctaDescription:
@@ -1012,6 +1015,8 @@ export const eventPosts: BlogPost[] = [
       "best-things-to-do-in-cannes",
       "cannes-film-festival-chauffeur",
       "cannes-vieux-port-yacht-transfer",
+      "bastille-day-fireworks-riviera",
+      "fete-de-la-musique-riviera",
     ],
     ctaTitle: "Enjoy the Cannes fireworks with ease",
     ctaDescription:

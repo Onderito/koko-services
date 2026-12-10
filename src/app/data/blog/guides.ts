@@ -992,6 +992,7 @@ export const guidePosts: BlogPost[] = [
     relatedSlugs: [
       "most-scenic-drives-french-riviera",
       "best-things-to-do-in-nice",
+      "french-riviera-markets",
     ],
     ctaTitle: "Explore the Riviera's wine country",
     ctaDescription:
@@ -1179,6 +1180,8 @@ export const guidePosts: BlogPost[] = [
     relatedSlugs: [
       "villefranche-sur-mer-cruise-port-guide",
       "monaco-in-one-day",
+      "nice-airport-to-sanremo-italy",
+      "french-riviera-markets",
     ],
     ctaTitle: "Make the most of your day in port",
     ctaDescription:
