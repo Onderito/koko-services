@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { startingPrices } from "../vehicles";
 
 // Cluster A — Airport & route transfer guides (informational counterparts of
 // the /our-services/transfers commercial pages). Add articles here.
@@ -1034,6 +1035,14 @@ export const routePosts: BlogPost[] = [
       "There are two classic ways to travel from [Nice Côte d'Azur Airport to Monaco](/our-services/transfers/monaco-airport-transfer): a private chauffeur by road, or a helicopter that skims the coast in about seven minutes. Each has its moment. This guide compares the car and the helicopter (journey time, cost and comfort) and explains how a chauffeur fits into both, with a ground transfer at each end of a flight.",
     sections: [
       {
+        id: "book-helicopter-monaco-hotel",
+        title: "How do I book a helicopter from Nice Airport to a Monaco hotel?",
+        paragraphs: [
+          "Book the flight with the helicopter operator for your landing time, then book the two short car transfers with us. Your driver takes you from the terminal to the helipad, and a second car waits at the Monaco heliport in Fontvieille to drive you to your hotel's door.",
+          `If you are travelling as a family or with several bags, it is usually simpler to book a [private driver straight to your Monaco hotel](/private-driver/monaco). It takes 30 to 40 minutes door to door and starts at €${startingPrices.transfer("monaco")}.`,
+        ],
+      },
+      {
         id: "car-vs-helicopter",
         title: "Car or helicopter: the quick comparison",
         paragraphs: [
@@ -1314,6 +1323,14 @@ export const routePosts: BlogPost[] = [
     intro:
       "Not every flight lands in daylight. When you arrive at Nice Airport late in the evening or in the small hours, public transport thins out and taxis can be scarce: exactly when a pre-booked private chauffeur is worth the most. Here is how late-night transfers work and why they take the stress out of a midnight arrival on the Riviera.",
     sections: [
+      {
+        id: "taxis-late-night",
+        title: "Are taxis available 24/7 at Nice Airport, including late-night arrivals?",
+        paragraphs: [
+          "Taxis can be scarce at Nice Airport late at night, and even a short queue can mean a long wait after the last flights. Booking a private driver in advance takes the uncertainty away, because your driver is already there when you land.",
+          `We work 24/7, track your flight and meet you in arrivals with a name board. A [private transfer from Nice Airport](/our-services/transfers/nice-airport-transfer) starts at €${startingPrices.transfer("nice")} to Nice, at a price fixed before you book.`,
+        ],
+      },
       {
         id: "why-book-ahead",
         title: "Why pre-book for a late arrival",

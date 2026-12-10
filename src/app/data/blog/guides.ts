@@ -522,6 +522,14 @@ export const guidePosts: BlogPost[] = [
       "Deciding where to base yourself is the first big choice of a Riviera trip. Nice, Cannes and Monaco each make a fine base, but they suit different travellers. Here is how they compare and how to choose where to stay on the French Riviera.",
     sections: [
       {
+        id: "stay-nice-or-monaco",
+        title: "Is it better to stay in Nice or Monaco?",
+        paragraphs: [
+          "For most trips, Nice is the better base: it is central, close to the airport and well connected, and Monaco is only 30 to 40 minutes away by road. Choose Monaco if your trip is about luxury hotels, the Grand Prix or the Yacht Show.",
+          "Wherever you stay, a [private driver in Monaco](/private-driver/monaco) or an [hourly chauffeur in Nice](/our-services/hourly-chauffeur/nice) links the two towns, Cannes and the villages in easy day trips.",
+        ],
+      },
+      {
         id: "nice",
         title: "Nice: central and connected",
         paragraphs: [

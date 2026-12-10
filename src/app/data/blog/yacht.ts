@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { startingPrices, vehicles } from "../vehicles";
 
 // Cluster C — Yacht & marina transfers (new service line).
 export const yachtPosts: BlogPost[] = [
@@ -436,6 +437,14 @@ export const yachtPosts: BlogPost[] = [
       "A superyacht in port generates a steady stream of movement ashore: crew joining and leaving, provisions to collect, guests to ferry to the airport. A dedicated chauffeur partner handles all of it on the yacht's schedule, discreetly and reliably, so the crew can focus on the boat. Here is how crew transfers work on the Riviera.",
     sections: [
       {
+        id: "arrange-crew-transfers",
+        title: "How do I arrange crew transfers for a yacht charter?",
+        paragraphs: [
+          `Send us the crew's flights and tell us how many people are coming, with how many bags, and which marina they are joining. We then confirm the right car for each rotation, such as a [V-Class for up to ${vehicles.find(v => v.id === "mercedes-v")!.passengers} people](/cars/class-v), and agree the price before you book.`,
+          "On the day, we follow each flight and wait in arrivals with a name board. Then we drive the crew straight to the quay, whatever the hour. If you have regular rotations or provisioning runs, it is often easier to book a [crew driver by the hour](/our-services/yacht-transfers/crew-transportation).",
+        ],
+      },
+      {
         id: "crew-changes",
         title: "Crew changes at any hour",
         paragraphs: [
@@ -859,6 +868,14 @@ export const yachtPosts: BlogPost[] = [
     intro:
       "When the coast is busy or the schedule is tight, the fastest way to a yacht is by air. The [Nice](/blog/getting-around-nice)–Monaco helicopter covers in minutes what the road does in the better part of an hour, and paired with a chauffeur at each end it becomes a seamless, spectacular transfer. Here is how a helicopter and yacht transfer works.",
     sections: [
+      {
+        id: "arrange-helicopter-yacht",
+        title: "How do I arrange a helicopter transfer from Nice to a yacht in Monaco?",
+        paragraphs: [
+          "Just tell us your flight, where your yacht is berthed and how many people and bags are travelling. We then plan the drives around the helicopter. One driver takes you from your terminal to the helipad, and a second car meets you at the Monaco heliport and takes you to the quay.",
+          `The flight takes about seven minutes, and the helicopter operator sets its own price. If you would rather stay on the road, a [private transfer to Port Hercule](/our-services/yacht-transfers/monaco) takes 30 to 40 minutes from Nice Airport and starts at €${startingPrices.transfer("monaco")}.`,
+        ],
+      },
       {
         id: "the-fastest-link",
         title: "The fastest link on the coast",

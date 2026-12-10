@@ -2,6 +2,8 @@
 
 import { serviceMenuLinks } from "../data/service-pages";
 import { frLink } from "../data/i18n/addresses";
+import { townPages } from "../data/town-pages";
+import { townPagesFr } from "../data/fr/towns";
 
 export type NavLink = { href: string; label: string; description?: string };
 export type NavColumn = { title: string; href?: string; links: NavLink[] };
@@ -41,6 +43,11 @@ export const NAV_PANELS: NavPanel[] = [
     eyebrow: "Destinations",
     title: "From Nice to the whole Riviera",
     columns: [
+      {
+        // The "Private driver in <town>" pages (data/town-pages.ts), each town as its page exists.
+        title: "Private driver",
+        links: Object.values(townPages).map(page => ({ href: page.path, label: page.serviceLabel })),
+      },
       {
         title: "Transfers from Nice",
         href: "/our-services/transfers",
@@ -140,6 +147,11 @@ export const NAV_PANELS_FR: NavPanel[] = [
     eyebrow: "Destinations",
     title: "De Nice à toute la Côte d'Azur",
     columns: [
+      {
+        // The French town pages (data/fr/towns.ts), each town as its page exists.
+        title: "Chauffeur privé",
+        links: Object.values(townPagesFr).map(page => ({ href: page.path, label: page.serviceLabel })),
+      },
       {
         title: "Transferts depuis Nice",
         href: fr("/our-services/transfers"),

@@ -159,7 +159,7 @@ function PanelContent({ panel, onNavigate, allServices }: { panel: NavPanel; onN
       )}
 
       {panel.key === "destinations" && (
-        <div className="mt-5 grid gap-8 border-t border-[var(--p-line)] pt-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-5 grid gap-8 border-t border-[var(--p-line)] pt-5 sm:grid-cols-2 lg:grid-cols-5">
           {panel.columns!.map(col => (
             <div key={col.title}>
               {col.href ? (
