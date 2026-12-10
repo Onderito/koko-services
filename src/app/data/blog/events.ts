@@ -126,7 +126,7 @@ export const eventPosts: BlogPost[] = [
       "Cannes Festival car service",
     ],
     intro:
-      "From 11 to 22 May 2027, the 80th Cannes Film Festival turns the Croisette into the centre of the film world: red-carpet premieres at the Palais, parties along the seafront and black-tie evenings that run late. Arriving in style, and moving through the crowds and closures, is where a private chauffeur comes in. Here is how to attend the Cannes Film Festival.",
+      "From 11 to 22 May 2027, the 80th Cannes Film Festival turns the Croisette into the centre of the film world: red-carpet premieres at the Palais, parties along the seafront and black-tie evenings that run late. Arriving in style, and moving through the crowds and closures, is where a [private chauffeur](/our-services/hourly-chauffeur) comes in. Here is how to attend the Cannes Film Festival.",
     sections: [
       {
         id: "the-centre-of-cinema",
@@ -677,7 +677,7 @@ export const eventPosts: BlogPost[] = [
         id: "getting-there-and-back",
         title: "Getting there and back",
         paragraphs: [
-          "Festival evenings bring crowds and some closures to the city centre, and taxis are stretched at the late finish. A private chauffeur drops you near the entrance and is waiting afterward, so a late night home is effortless.",
+          "Festival evenings bring crowds and some closures to the city centre, and taxis are stretched at the late finish. A [private chauffeur](/our-services/hourly-chauffeur) drops you near the entrance and is waiting afterward, so a late night home is effortless.",
           "It is the easy way to round off an evening of music.",
         ],
       },
@@ -879,7 +879,7 @@ export const eventPosts: BlogPost[] = [
         id: "getting-around-over-the-holidays",
         title: "Getting around over the holidays",
         paragraphs: [
-          "Festive evenings are cool after dark and the centres busy, with taxis stretched on the big nights. A private chauffeur carries you door to door between markets, dinners and the fireworks, warm and unhurried throughout.",
+          "Festive evenings are cool after dark and the centres busy, with taxis stretched on the big nights. A [private chauffeur](/our-services/hourly-chauffeur) carries you door to door between markets, dinners and the fireworks, warm and unhurried throughout.",
           "It is the easiest way to make the most of the season across the coast.",
         ],
       },

@@ -402,7 +402,7 @@ export const routePosts: BlogPost[] = [
       "Cap d'Antibes chauffeur from Nice Airport",
     ],
     intro:
-      "Cap d'Antibes is the Riviera at its most discreet: a green peninsula of walled estates, umbrella pines and legendary hotels, just west of Antibes and about 22 kilometres from Nice Côte d'Azur Airport. Guests here value privacy above all, and a private chauffeur delivers exactly that: a calm, door-to-door arrival at your villa or hotel gate with no fuss. Here is how the Nice Airport to Cap d'Antibes transfer works.",
+      "Cap d'Antibes is the Riviera at its most discreet: a green peninsula of walled estates, umbrella pines and legendary hotels, just west of Antibes and about 22 kilometres from Nice Côte d'Azur Airport. Guests here value privacy above all, and a [private chauffeur](/our-services/transfers/antibes-transfer) delivers exactly that: a calm, door-to-door arrival at your villa or hotel gate with no fuss. Here is how the Nice Airport to Cap d'Antibes transfer works.",
     sections: [
       {
         id: "distance-and-time",
@@ -422,7 +422,7 @@ export const routePosts: BlogPost[] = [
         id: "discretion",
         title: "Discreet arrivals for the Cap's hotels and villas",
         paragraphs: [
-          "Cap d'Antibes is home to the storied Hotel du Cap-Eden-Roc, Villa Eilenroc and some of the most private estates on the coast. During the Cannes Film Festival and the summer season, discretion matters as much as punctuality.",
+          "Cap d'Antibes is home to the storied Hotel du Cap-Eden-Roc, Villa Eilenroc and some of the most private estates on the coast. During the [Cannes Film Festival](/our-services/events/cannes-film-festival) and the summer season, discretion matters as much as punctuality.",
           "A professional chauffeur understands this: a quiet vehicle, a driver who knows the gates and access codes of the peninsula, and a low-key arrival that suits guests who prefer to stay out of the spotlight.",
         ],
         bullets: [
@@ -929,7 +929,7 @@ export const routePosts: BlogPost[] = [
       "Grasse chauffeur from Nice Airport",
     ],
     intro:
-      "Grasse is the perfume capital of the world, a medieval hill town above Cannes surrounded by the flower fields that feed its historic houses — Fragonard, Molinard and Galimard. About 30 kilometres from Nice Airport, it is an inland escape from the coast, and a private chauffeur turns the winding drive into an easy one. Here is what to know about the Nice Airport to Grasse transfer.",
+      "Grasse is the perfume capital of the world, a medieval hill town above Cannes surrounded by the flower fields that feed its historic houses — Fragonard, Molinard and Galimard. About 30 kilometres from Nice Airport, it is an inland escape from the coast, and a [private chauffeur](/our-services/transfers/nice-airport-transfer) turns the winding drive into an easy one. Here is what to know about the Nice Airport to Grasse transfer.",
     sections: [
       {
         id: "distance-and-time",
@@ -1031,7 +1031,7 @@ export const routePosts: BlogPost[] = [
       "helicopter transfer Monaco",
     ],
     intro:
-      "There are two classic ways to travel from Nice Côte d'Azur Airport to Monaco: a private chauffeur by road, or a helicopter that skims the coast in about seven minutes. Each has its moment. This guide compares the car and the helicopter — journey time, cost and comfort — and explains how a chauffeur fits into both, with a ground transfer at each end of a flight.",
+      "There are two classic ways to travel from [Nice Côte d'Azur Airport to Monaco](/our-services/transfers/monaco-airport-transfer): a private chauffeur by road, or a helicopter that skims the coast in about seven minutes. Each has its moment. This guide compares the car and the helicopter — journey time, cost and comfort — and explains how a chauffeur fits into both, with a ground transfer at each end of a flight.",
     sections: [
       {
         id: "car-vs-helicopter",
@@ -1513,7 +1513,7 @@ export const routePosts: BlogPost[] = [
       "ski transfer French Riviera",
     ],
     intro:
-      "One of the Riviera's best-kept secrets is how close the skiing is: from the beaches of Nice you can reach the slopes of Isola 2000 in around two hours. It is the nearest ski resort to the coast, high in the Maritime Alps, and a private chauffeur makes the mountain journey safe and comfortable — luggage, skis and all. Here is what to know about the Nice Airport to Isola 2000 transfer.",
+      "One of the Riviera's best-kept secrets is how close the skiing is: from the beaches of Nice you can reach the slopes of Isola 2000 in around two hours. It is the nearest ski resort to the coast, high in the Maritime Alps, and a [private chauffeur](/our-services/transfers/long-distance-transfer) makes the mountain journey safe and comfortable — luggage, skis and all. Here is what to know about the Nice Airport to Isola 2000 transfer.",
     sections: [
       {
         id: "distance-and-time",
@@ -1533,7 +1533,7 @@ export const routePosts: BlogPost[] = [
         id: "winter-driving",
         title: "Winter driving, skis and luggage",
         paragraphs: [
-          "A winter transfer to the mountains is not the same as a coastal run. The vehicle needs to be equipped for snow, and a spacious Mercedes V-Class is ideal for a group with ski bags, boots and suitcases.",
+          "A winter transfer to the mountains is not the same as a coastal run. The vehicle needs to be equipped for snow, and a spacious [Mercedes V-Class](/cars/class-v) is ideal for a group with ski bags, boots and suitcases.",
           "An experienced chauffeur handles the conditions, keeps to a schedule around your flight, and gets you to the resort door without the stress of driving an unfamiliar mountain road in the snow.",
         ],
         bullets: [
@@ -1607,7 +1607,7 @@ export const routePosts: BlogPost[] = [
       "corporate transfer French Riviera",
     ],
     intro:
-      "Sophia Antipolis is the largest technology park in Europe, a green campus of research centres and company headquarters in the hills between Antibes and Valbonne, about 20 kilometres from Nice Airport. For the business travellers who pass through it, punctuality is everything — which is exactly what a private chauffeur delivers. Here is what to know about the Nice Airport to Sophia Antipolis transfer.",
+      "Sophia Antipolis is the largest technology park in Europe, a green campus of research centres and company headquarters in the hills between Antibes and Valbonne, about 20 kilometres from Nice Airport. For the business travellers who pass through it, punctuality is everything — which is exactly what a [private chauffeur](/our-services/transfers/nice-airport-transfer) delivers. Here is what to know about the Nice Airport to Sophia Antipolis transfer.",
     sections: [
       {
         id: "distance-and-time",

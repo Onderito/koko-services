@@ -24,7 +24,7 @@ export const yachtPosts: BlogPost[] = [
       "Nice airport to marina",
     ],
     intro:
-      "Nice Côte d'Azur is the gateway to the world's densest concentration of superyachts. Its marinas (Antibes, Cannes, Monaco and, further west, Saint-Tropez) lie within a short drive of the terminals, and the smoothest way from the aircraft door to your gangway is a private chauffeur who meets you, handles the luggage and knows every quay. Here is how an airport-to-yacht transfer works.",
+      "Nice Côte d'Azur is the gateway to the world's densest concentration of superyachts. Its marinas (Antibes, Cannes, Monaco and, further west, Saint-Tropez) lie within a short drive of the terminals, and the smoothest way from the aircraft door to your gangway is a [private chauffeur](/our-services/yacht-transfers/nice-airport) who meets you, handles the luggage and knows every quay. Here is how an airport-to-[yacht transfer](/our-services/yacht-transfers) works.",
     sections: [
       {
         id: "the-riviera-yachting-gateway",
@@ -58,7 +58,7 @@ export const yachtPosts: BlogPost[] = [
         id: "which-marina",
         title: "Reaching each marina",
         paragraphs: [
-          "Prices follow the distance from the airport. A transfer to Port Vauban in Antibes starts from around €120 in an E-Class or €150 in a V-Class; Monaco's Port Hercule and Cannes from around €150 to €180; and Saint-Tropez, the longest run, from around €400.",
+          "Prices follow the distance from the airport. A [transfer to Port Vauban](/our-services/yacht-transfers/antibes) in Antibes starts from around €120 in an E-Class or €150 in a V-Class; Monaco's Port Hercule and Cannes from around €150 to €180; and Saint-Tropez, the longest run, from around €400.",
           "Whichever marina your yacht is berthed at, the chauffeur delivers you to the quay itself, coordinating with the crew on timing and access where needed.",
         ],
         bullets: [

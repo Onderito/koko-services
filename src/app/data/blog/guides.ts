@@ -1107,7 +1107,7 @@ export const guidePosts: BlogPost[] = [
       "private tour cruise Riviera",
     ],
     intro:
-      "A day in port on the French Riviera is short, and the sights are spread along the coast. So how you spend it matters. A private chauffeur turns a single day into a tailored tour of the highlights, back at the ship in good time. Here is how to make the most of a Riviera cruise port day.",
+      "A day in port on the French Riviera is short, and the sights are spread along the coast. So how you spend it matters. A [private chauffeur](/our-services/private-tours) turns a single day into a tailored tour of the highlights, back at the ship in good time. Here is how to make the most of a Riviera cruise port day.",
     sections: [
       {
         id: "the-riviera-cruise-ports",

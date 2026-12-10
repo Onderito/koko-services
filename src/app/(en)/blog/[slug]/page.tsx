@@ -11,6 +11,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { ArrowLeft, CalendarDays, Clock3 } from "lucide-react";
 
 import BlogCard from "@/app/blog/blog-card";
@@ -36,19 +37,34 @@ type BlogPostPageProps = {
   }>;
 };
 
-// **Marked** words in an article's intro and paragraphs show in bold, as on the Cannes post. Text
-// without a marker is returned as it is, so every other article renders exactly as before.
+// An article's intro, paragraphs and bullets: **marked** words show in bold, and [words](/a-page) is a link to that
+// page of the site. Text without a marker is returned as it is.
 function withBold(text: string) {
-  if (!text.includes("**")) return text;
-  return text.split(/\*\*(.+?)\*\*/g).map((part, index) =>
-    index % 2 === 1 ? (
-      <strong key={index} className="font-semibold text-[#101828]">
-        {part}
-      </strong>
-    ) : (
-      part
-    ),
-  );
+  if (!text.includes("**") && !text.includes("](/")) return text;
+  const parts: ReactNode[] = [];
+  const marker = /\[([^\]]+)\]\((\/[^)\s]*)\)|\*\*(.+?)\*\*/g;
+  let last = 0;
+  for (let match = marker.exec(text); match; match = marker.exec(text)) {
+    if (match.index > last) parts.push(text.slice(last, match.index));
+    parts.push(
+      match[1] ? (
+        <Link
+          key={match.index}
+          href={match[2]}
+          className="font-medium text-[#101828] underline decoration-[#d4b471] underline-offset-4 transition-colors hover:text-[#9a7a3e]"
+        >
+          {match[1]}
+        </Link>
+      ) : (
+        <strong key={match.index} className="font-semibold text-[#101828]">
+          {match[3]}
+        </strong>
+      ),
+    );
+    last = marker.lastIndex;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
 }
 
 export async function generateStaticParams() {
@@ -336,7 +352,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                       {section.bullets.map((bullet) => (
                         <li key={bullet} className="flex gap-3">
                           <span aria-hidden="true" className="mt-[10px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#e2b04a]" />
-                          <span>{bullet}</span>
+                          <span>{withBold(bullet)}</span>
                         </li>
                       ))}
                     </ul>

@@ -890,7 +890,7 @@ export const hotelPosts: BlogPost[] = [
         ],
         bullets: [
           "About 1h30–2h from Nice Airport by road",
-          "From around €420 by private chauffeur",
+          "From around €420 by [private chauffeur](/our-services/transfers)",
           "Or a boat crossing via Sainte-Maxime",
           "Timed around the summer peninsula traffic",
         ],
@@ -1356,7 +1356,7 @@ export const hotelPosts: BlogPost[] = [
         ],
         bullets: [
           "About 1h30–2h from Nice Airport by road",
-          "From around €400 by private chauffeur",
+          "From around €400 by [private chauffeur](/our-services/transfers)",
           "Or a boat crossing via Sainte-Maxime",
           "Timed around the summer gulf traffic",
         ],

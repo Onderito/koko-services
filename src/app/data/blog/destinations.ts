@@ -63,7 +63,7 @@ export const destinationPosts: BlogPost[] = [
       "things to see in Nice France",
     ],
     intro:
-      "Nice is the capital of the French Riviera and the perfect base for exploring the coast. It blends a grand seafront, a sun-baked old town, hilltop views and world-class art into a city that rewards both a flying visit and a long stay. Here are the best things to do in Nice and how a private chauffeur helps you see more of them in the time you have.",
+      "Nice is the capital of the French Riviera and the perfect base for exploring the coast. It blends a grand seafront, a sun-baked old town, hilltop views and world-class art into a city that rewards both a flying visit and a long stay. Here are the best things to do in Nice and how a [private chauffeur](/our-services/private-tours) helps you see more of them in the time you have.",
     sections: [
       {
         id: "promenade",
@@ -902,7 +902,7 @@ export const destinationPosts: BlogPost[] = [
         id: "chauffeur",
         title: "By private chauffeur for the hills and the coast",
         paragraphs: [
-          "Nice's museums at Cimiez, the Mont Boron viewpoints, and above all the day trips to Èze, Monaco, Cannes and the villages are far easier with a private chauffeur. A driver links sights that are awkward by tram or bus into a single, comfortable itinerary.",
+          "Nice's museums at Cimiez, the Mont Boron viewpoints, and above all the day trips to Èze, Monaco, Cannes and the villages are far easier with a [private chauffeur](/our-services/private-tours). A driver links sights that are awkward by tram or bus into a single, comfortable itinerary.",
           "It is also the most relaxed way to arrive from the airport and to explore the coast without parking, timetables or navigation.",
         ],
       },
