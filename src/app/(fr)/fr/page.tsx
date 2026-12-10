@@ -22,9 +22,10 @@ import { pageMetadata } from "@/app/data/page-metadata";
 import { businessGeo } from "@/app/data/site-config";
 import { startingPrices } from "@/app/data/vehicles";
 
-// Under 155 characters, with a no-break space before the colon; the starting prices come from the price list
-// (data/vehicles.tsx).
-const title = "Kokolimo, chauffeur privé de luxe à Nice, Cannes et Monaco";
+// Title: the service and the region first, the brand last, under 60 characters (the words of the French H1).
+// Description: under 155 characters, with a no-break space before the colon; the starting prices come from the price
+// list (data/vehicles.tsx).
+const title = "Chauffeur privé de luxe sur la Côte d'Azur | Kokolimo";
 const description =
   `Chauffeur privé à Nice, Cannes, Monaco et Saint-Tropez : transferts aéroport de Nice dès ${startingPrices.transfer("nice")} €, chauffeur à l'heure dès ${startingPrices.hourly} €. Mercedes, prix fixe, 24 h/24.`;
 
