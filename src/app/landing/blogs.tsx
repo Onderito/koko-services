@@ -35,7 +35,7 @@ export default function Blogs() {
       <AntiHeading
         id="blogs-title"
         dark
-        title="Luxury Travel Tips From Our Drivers"
+        title="Riviera guides from our private drivers"
         intro="Explore articles on premium transportation, airport transfers, and travel experiences along the French Riviera."
         action={<AntiOutlinePill href="/blog">View all articles</AntiOutlinePill>}
       />

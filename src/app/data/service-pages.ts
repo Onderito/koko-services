@@ -133,24 +133,21 @@ export const homeServiceCards = [
   {
     title: "Airport Transfers",
     kicker: "Airport & long-distance",
-    description:
-      "Our point-to-point chauffeur service covers airport arrivals, hotel pickups, events, and long-distance Riviera journeys, with precise timing and premium comfort.",
+    description: `From Nice Côte d'Azur Airport to Nice from €${startingPrices.transfer("nice")}, Antibes from €${startingPrices.transfer("antibes")}, Cannes or Monaco from €${Math.min(startingPrices.transfer("cannes"), startingPrices.transfer("monaco"))} and Saint-Tropez from €${startingPrices.transfer("st-tropez")}. Your driver tracks your flight, meets you in arrivals with a name board and waits up to an hour, at a price fixed before you book.`,
     image: "/assets/images/services/transfer.webp",
     link: "/our-services/transfers",
   },
   {
     title: "Hourly Chauffeur Service",
     kicker: "Flexible by destination",
-    description:
-      "Your dedicated chauffeur stays on standby for meetings, shopping, lunches, beach clubs, and multi-stop days in Nice, Cannes, Monaco and Saint-Tropez. In winter, we also cover selected Alpine destinations.",
+    description: `Your driver stays with you from €${startingPrices.hourly} an hour or €${startingPrices.fullDay} a day in Nice, Cannes, Monaco and Saint-Tropez, for meetings, shopping, lunches and beach clubs. In winter we also drive in Courchevel, Megève and Chamonix.`,
     image: "/assets/images/services/hourly.webp",
     link: "/our-services/hourly-chauffeur",
   },
   {
     title: "Private Tours",
     kicker: "Riviera & Alpine escapes",
-    description:
-      "Private chauffeur-led tours across the French Riviera and selected Alpine winter destinations, with flexible itineraries, local insight, and premium comfort.",
+    description: `Day tours with your own driver to Monaco and Èze, Cannes and Antibes, Saint-Paul-de-Vence or Saint-Tropez: a 4-hour Monaco tour or an 8-hour Monaco and Èze day, from €${startingPrices.hourly} an hour.`,
     image: "/assets/images/services/private-tour.webp",
     link: "/our-services/private-tours",
   },

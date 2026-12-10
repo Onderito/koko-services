@@ -28,6 +28,11 @@ const FLEET_FR: Record<string, { name: string; line: string; alt: string; short:
   "mercedes-maybach": { name: "Mercedes Maybach", line: "Limousine de prestige", alt: "Mercedes Maybach noire", short: "Maybach" },
 };
 
+// Seats for the homes' fleet intro (data/vehicles.tsx): the most a sedan (E-Class, S-Class, Maybach) takes, and the van.
+const seats = (id: string) => vehicles.find(v => v.id === id)!.passengers;
+const SEDAN_SEATS = Math.max(seats("mercedes-e"), seats("mercedes-s"), seats("mercedes-maybach"));
+const VAN_SEATS = seats("mercedes-v");
+
 const WORDS = {
   en: {
     guests: "Guests",
@@ -39,6 +44,7 @@ const WORDS = {
     title: "Find Your Perfect Ride",
     homeTitle: "Our Mercedes fleet, from the E-Class to the Maybach",
     intro: "Choose from our range of luxury vehicles. Curated for style, space, and performance.",
+    homeIntro: `E-Class, S-Class and Maybach for up to ${SEDAN_SEATS} passengers, V-Class for up to ${VAN_SEATS}, each with its driver from Nice Airport to Monaco, Cannes and Saint-Tropez.`,
   },
   // Labels short enough for the card's 51 px column (longer ones end in "…"); a no-break space before €, since the
   // rolling figure drops ordinary spaces.
@@ -52,6 +58,7 @@ const WORDS = {
     title: "Notre flotte Mercedes, de la Classe E à la Maybach",
     homeTitle: "Notre flotte Mercedes, de la Classe E à la Maybach",
     intro: "Quatre Mercedes, de la berline Classe E au van Classe V pour les groupes, jusqu'à la Maybach.",
+    homeIntro: `Classe E, Classe S et Maybach jusqu'à ${SEDAN_SEATS} passagers, Classe V jusqu'à ${VAN_SEATS}, chacune avec son chauffeur, de l'aéroport de Nice à Monaco, Cannes et Saint-Tropez.`,
   },
 };
 
@@ -97,7 +104,7 @@ export default function Cars({ locale, home }: { locale?: "fr"; home?: boolean }
   const w = WORDS[locale ?? "en"];
   return (
     <AntiSection tone="white" labelledBy="fleet-title">
-      <AntiHeading id="fleet-title" title={home ? w.homeTitle : w.title} intro={w.intro} />
+      <AntiHeading id="fleet-title" title={home ? w.homeTitle : w.title} intro={home ? w.homeIntro : w.intro} />
       <FleetCards locale={locale} />
     </AntiSection>
   );

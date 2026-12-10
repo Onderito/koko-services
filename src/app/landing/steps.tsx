@@ -1,7 +1,7 @@
 // "A Simple Process To Get You On The Road", cloned from Anti (IMG_8800, crop 07) at the user's request (21 Oct 2026):
 // four numbered steps in gold circles joined by a line, a handwritten "It's that simple!", and a photo panel with an
 // angled edge carrying a real client quote. The photo is a placeholder until the user sends a photo of Koko.
-// The step texts restate facts published elsewhere on the site (fixed fare, flight tracking, name sign, one hour of
+// The step texts restate facts published elsewhere on the site (fixed price, flight tracking, name sign, one hour of
 // waiting, driver in suit, water and chargers on board). The French home (/fr) passes locale="fr": the same steps in
 // French, and the client's quote translated and marked as such.
 
@@ -16,7 +16,7 @@ const TEXT = {
   en: {
     steps: [
       { icon: MapPinned, title: "Tell Us Your Trip", text: "Pickup, destination, date, time and passengers in the booking bar, or on WhatsApp." },
-      { icon: BadgeEuro, title: "Receive Your Fixed Fare", text: "Your chauffeur confirms the fixed fare before the ride. No payment online." },
+      { icon: BadgeEuro, title: "Receive Your Fixed Price", text: "Your chauffeur confirms the fixed price before the ride. No payment online." },
       { icon: PlaneLanding, title: "Meet Your Chauffeur", text: "Flight tracked, name sign at arrivals and one hour of waiting included." },
       { icon: Car, title: "Enjoy The Ride", text: "A Mercedes, a professional driver in suit, water and phone chargers on board." },
     ],

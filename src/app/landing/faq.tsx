@@ -105,15 +105,15 @@ const faqsFr: { question: string; answer: string }[] = frenchSpacing([
 const TEXT = {
   en: {
     faqs,
-    title: "Frequently Asked ",
-    accent: "Questions",
+    title: "Questions about your private driver ",
+    accent: "from Nice Airport",
     intro: "Find answers about airport pickups, waiting time, fixed prices and our vehicles. Something else? Ask us directly.",
     whatsapp: "WhatsApp us",
   },
   fr: {
     faqs: faqsFr,
-    title: "Questions ",
-    accent: "fréquentes",
+    title: "Vos questions sur le chauffeur privé ",
+    accent: "depuis l'aéroport de Nice",
     intro: "Voici nos réponses sur l'accueil à l'aéroport, l'attente, les prix fixes et nos voitures. Une autre question ? Posez-la-nous directement.",
     whatsapp: "Écrivez-nous sur WhatsApp",
   },

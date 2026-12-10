@@ -1,8 +1,8 @@
-// "Performance that speaks for itself", laid out as IMG_8794's "Your Trusted EV Partner" banner (user, 21 Oct 2026:
+// "Our record as private drivers on the Riviera", laid out as IMG_8794's "Your Trusted EV Partner" banner (user, 21 Oct 2026:
 // the banners of IMG_8794 inspire ours): the drone view of the van on the corniche, now at dusk in the art direction of
 // the S-Class banner, the title and "Discover All of Our Services" on the left, and the four facts in a translucent
-// panel with gold-circle icons on the right (the flags for the languages). The four facts keep their exact words; the
-// figures roll when they appear (ui/rolling-number.tsx). The French home (/fr) passes locale="fr": the same facts in
+// panel with gold-circle icons on the right (the flags for the languages). The four figures are unchanged; the first
+// fact names the places served. The figures roll when they appear (ui/rolling-number.tsx). The French home (/fr) passes locale="fr": the same facts in
 // French, with French number spacing.
 
 import { CalendarCheck, CarFront, Clock3, Languages } from "lucide-react";
@@ -47,19 +47,19 @@ const icon = { size: 20, strokeWidth: 1.8 };
 
 const TEXT = {
   en: {
-    title: "Performance that speaks for itself",
+    title: "Our record as private drivers on the Riviera",
     button: { text: "Discover All of Our Services", href: "/our-services" },
     imageAlt: "Drone view of a black chauffeur van on a coastal road above the Mediterranean at dusk",
-    transfers: { figure: "1,200+", label: "transfers completed", text: "Over a thousand successful journeys handled with precision, professionalism, and care, trusted by clients across the French Riviera." },
+    transfers: { figure: "1,200+", label: "transfers completed", text: "More than 1,200 transfers between Nice Airport, Monaco, Cannes and Saint-Tropez, with no missed pickup." },
     missed: { figure: "0", label: "missed pickups", text: "Never late, never absent. We’ve honored every reservation with punctuality and dedication, because your time matters." },
     onTime: { figure: "100%", label: "on-time arrivals", text: "Time is luxury. Our entire service is built to ensure you arrive precisely when you need to, no delays, no excuses." },
     languages: { label: "Multilingual service", text: "We speak English, French, Turkish and Russian, to make your experience smooth, seamless, and understood at every moment." },
   },
   fr: {
-    title: "Des résultats qui parlent d'eux-mêmes",
+    title: "Notre bilan de chauffeurs privés sur la Côte d'Azur",
     button: { text: "Découvrir tous nos services", href: frLink("/our-services") },
     imageAlt: "Vue de drone d'un van noir avec chauffeur sur une route côtière au-dessus de la Méditerranée, au crépuscule",
-    transfers: { figure: "1 200+", label: "transferts effectués", text: "Plus de mille trajets menés avec précision, sérieux et attention, pour des clients de toute la Côte d'Azur." },
+    transfers: { figure: "1 200+", label: "transferts effectués", text: "Plus de 1 200 transferts entre l'aéroport de Nice, Monaco, Cannes et Saint-Tropez, sans aucune prise en charge manquée." },
     missed: { figure: "0", label: "prise en charge manquée", text: "Jamais en retard, jamais absents : chaque réservation a été honorée à l'heure, parce que votre temps compte." },
     onTime: { figure: "100 %", label: "d'arrivées à l'heure", text: "Tout notre service est organisé pour que vous arriviez à l'heure prévue, sans retard ni excuse." },
     languages: { label: "Service multilingue", text: "Nous parlons anglais, français, turc et russe, pour que tout soit clair à chaque étape de votre trajet." },
