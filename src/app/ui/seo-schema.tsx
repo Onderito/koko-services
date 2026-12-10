@@ -144,8 +144,10 @@ export default function SeoSchema({ locale }: { locale?: "fr" }) {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${siteUrl}#localbusiness`,
-    // One name, "Kokolimo", with its trade-register number (RCS Nice 838 777 787) and its tax and VAT numbers.
+    // One name, "Kokolimo", with the address as its alternate name (the same pair as the site name below), its
+    // trade-register number (RCS Nice 838 777 787) and its tax and VAT numbers.
     name: businessName,
+    alternateName: "kokolimo.com",
     identifier: { "@type": "PropertyValue", propertyID: "RCS", value: "Nice 838 777 787" },
     taxID: "838777787",
     vatID: "FR16838777787",
@@ -200,13 +202,14 @@ export default function SeoSchema({ locale }: { locale?: "fr" }) {
     ],
   };
 
-  // The site itself, named as the brand.
+  // The site itself, named as the brand; the address is the alternate name Google may show instead.
   const website = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${siteUrl}#website`,
     url: siteUrl,
     name: businessName,
+    alternateName: "kokolimo.com",
     inLanguage: w.inLanguage,
     publisher: { "@id": `${siteUrl}#localbusiness` },
   };
