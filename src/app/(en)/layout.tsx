@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SiteHeader from "@/app/layout/site-header";
+import FrenchSuggestion from "@/app/layout/french-suggestion";
 import { archivo } from "@/app/fonts";
 
 import "@/app/globals.css";
@@ -58,6 +59,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         <SiteHeader fontClassName={archivo.className} />
+        <FrenchSuggestion />
         <ScrollMotion />
         <main id="main-content">
           <ClientWrapper>{children}</ClientWrapper>

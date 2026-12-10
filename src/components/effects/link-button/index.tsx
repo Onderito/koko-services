@@ -131,8 +131,6 @@ export default function LinkButton({
             {displayText}
           </span>
 
-          <span className="sr-only">About {href}</span>
-
           {showIcon && Icon && <Icon className={iconClassNames} />}
         </div>
       </a>

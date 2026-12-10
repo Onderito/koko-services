@@ -1170,7 +1170,7 @@ export const destinationPosts: BlogPost[] = [
       slug: "private-chauffeur-cannes",
       path: "/blog/private-chauffeur-cannes",
       metadata: {
-        title: "Private Chauffeur in Cannes: Rates and Tips | kokolimo",
+        title: "Private Chauffeur in Cannes: Rates and Tips | Kokolimo",
         description:
           "Book a private chauffeur in Cannes for the Croisette, the festivals and day trips: hourly rates from €90, Nice Airport times and how to get around Cannes.",
         keywords: ["private chauffeur Cannes", "private driver Cannes", "chauffeur in Cannes", "Cannes hourly chauffeur", "chauffeur privé Cannes", "service de chauffeur privé"],

@@ -13,11 +13,15 @@ import BreadcrumbJsonLd from "../ui/schema/breadcrumb-json-ld";
 // Posts whose structured data stays exactly as published: the protected terminals guide and the two test articles.
 export const KEEP_AS_PUBLISHED = new Set(["nice-cote-dazur-airport-terminals-guide", "nice-airport-private-driver", "private-chauffeur-cannes"]);
 
+// The protected terminals guide keeps its published head: the brand as "kokolimo" and its keywords tag.
+const TERMINALS_GUIDE = "nice-cote-dazur-airport-terminals-guide";
+const brandFor = (post: BlogPost) => (post.slug === TERMINALS_GUIDE ? "kokolimo" : businessName);
+
 export function postMetadata(post: BlogPost): Metadata {
   return {
-    title: `${post.title} | kokolimo`,
+    title: `${post.title} | ${brandFor(post)}`,
     description: post.description,
-    keywords: post.keywords,
+    ...(post.slug === TERMINALS_GUIDE ? { keywords: post.keywords } : {}),
     alternates: {
       canonical: `${siteUrl}/blog/${post.slug}`,
     },
@@ -25,7 +29,7 @@ export function postMetadata(post: BlogPost): Metadata {
       title: post.title,
       description: post.description,
       url: `${siteUrl}/blog/${post.slug}`,
-      siteName: "kokolimo",
+      siteName: brandFor(post),
       type: "article",
       locale: "en_GB",
       publishedTime: post.publishedAt,

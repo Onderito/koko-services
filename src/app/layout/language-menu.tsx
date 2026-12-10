@@ -2,7 +2,7 @@
 
 // The header's language menu: a round flag of the current language; a click opens English / Français, each going to
 // the same page in that language (or to that language's home when the page has none). The choice is kept a year in the
-// `lang` cookie, which the browser-language redirect respects (src/middleware.ts). Languages switch with a full page
+// `lang` cookie, which the French suggestion respects (layout/french-suggestion.tsx). Languages switch with a full page
 // load, since each language has its own root layout. `variant="list"` shows the two choices as links (phone menu).
 
 import { useEffect, useId, useRef, useState } from "react";
@@ -13,7 +13,7 @@ import { englishTwin, frenchTwin, frLink } from "../data/i18n/addresses";
 type Lang = "en" | "fr";
 
 const YEAR = 60 * 60 * 24 * 365;
-const remember = (lang: Lang) => {
+export const rememberLanguage = (lang: Lang) => {
   document.cookie = `lang=${lang}; path=/; max-age=${YEAR}; samesite=lax`;
 };
 
@@ -52,7 +52,7 @@ function Tricolore() {
   );
 }
 
-function Flag({ lang, size = 20 }: { lang: Lang; size?: number }) {
+export function Flag({ lang, size = 20 }: { lang: Lang; size?: number }) {
   const id = useId().replace(/:/g, "");
   return (
     <span
@@ -107,7 +107,7 @@ export default function LanguageMenu({ variant = "menu", className = "" }: { var
       lang={lang}
       role={variant === "menu" ? "menuitem" : undefined}
       aria-current={lang === current ? "true" : undefined}
-      onClick={() => remember(lang)}
+      onClick={() => rememberLanguage(lang)}
       className={
         variant === "menu"
           ? "flex items-center gap-3 rounded-control px-3 py-2.5 text-[15px] font-medium transition-colors hover:bg-[var(--p-hover)]"
