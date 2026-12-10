@@ -7,11 +7,14 @@ import { pageMetadata } from "@/app/data/page-metadata";
 import { siteUrl } from "@/app/data/site-config";
 import CarPageTemplate from "@/app/cars/car-page-template";
 import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
+import { vehicles } from "@/app/data/vehicles";
+
+// The description gives the car's starting prices from the price list.
+const car = vehicles.find((v) => v.id === "mercedes-e")!;
 
 export const metadata: Metadata = pageMetadata({
   title: "Mercedes E-Class Private Driver in Nice & Monaco | Kokolimo",
-  description:
-    "Book our Mercedes-Benz E-Class with a private driver for business travel and airport transfers across the French Riviera, for up to 3 passengers.",
+  description: `Mercedes E-Class with a private driver for up to ${car.passengers} passengers: Nice Airport transfers from €${car.prices.nice.transfer}, by the hour from €${car.prices.nice.hourly}, in Nice, Cannes and Monaco.`,
   path: "/cars/class-e",
   image: "/assets/images/cars/class-e/class-e.webp",
   imageAlt: "A black Mercedes E-Class on a road lined with plane trees above the Riviera hills",

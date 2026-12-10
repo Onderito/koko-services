@@ -721,7 +721,7 @@ export const transferPagesFr = frenchSpacing<Record<string, ServicePageConfig>>(
     metadata: {
       title: "Transfert longue distance | Chauffeur privé | Kokolimo",
       description:
-        "Transferts privés longue distance depuis Nice, Monaco et la Côte d'Azur vers les villes, stations, villas et aéroports, à prix fixe confirmé à l'avance.",
+        `Transferts privés longue distance vers l'Italie, les stations de ski et les aéroports, à prix fixe : Sanremo dès ${eur(startingPrice("sanremo"))}, Isola 2000 dès ${eur(startingPrice("isola-2000"))}.`,
       keywords: [
         "transfert longue distance Côte d'Azur",
         "chauffeur privé longue distance",

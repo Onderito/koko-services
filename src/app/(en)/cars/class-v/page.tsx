@@ -3,11 +3,14 @@ import { pageMetadata } from "@/app/data/page-metadata";
 import { siteUrl } from "@/app/data/site-config";
 import CarPageTemplate from "@/app/cars/car-page-template";
 import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
+import { vehicles } from "@/app/data/vehicles";
+
+// The description gives the car's starting prices from the price list.
+const car = vehicles.find((v) => v.id === "mercedes-v")!;
 
 export const metadata: Metadata = pageMetadata({
   title: "Mercedes V-Class Private Driver in Nice & Monaco | Kokolimo",
-  description:
-    "Travel in comfort with our spacious Mercedes-Benz Class-V. Ideal for families, business teams or group transfers from Nice to Monaco, Cannes and beyond.",
+  description: `Mercedes V-Class with a private driver for up to ${car.passengers} passengers, for families and groups: Nice Airport transfers from €${car.prices.nice.transfer}, by the hour from €${car.prices.nice.hourly}.`,
   path: "/cars/class-v",
   image: "/assets/images/cars/class-v/class-v-mercedes.webp",
   imageAlt: "A black Mercedes V-Class with its sliding door open on the quay of Port Hercule, Monaco, at dusk",

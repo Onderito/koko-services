@@ -791,7 +791,7 @@ export const transferPages: Record<string, ServicePageConfig> = {
     metadata: {
       title: "Long-Distance Private Transfer | Kokolimo",
       description:
-        "Long-distance private transfers from Nice, Monaco and the Riviera to cities, resorts, villas and airports, at a fixed price confirmed before you book.",
+        `Long-distance private transfers from Nice and Monaco to Italy, ski resorts, villas and airports at a fixed price: Sanremo from ${eur(startingPrice("sanremo"))}, Isola 2000 from ${eur(startingPrice("isola-2000"))}.`,
       keywords: [
         "long distance transfer Riviera",
         "private chauffeur long distance",
