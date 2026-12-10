@@ -1,6 +1,6 @@
-// Blog articles taken off the site on 18 Nov 2026. Each moved article now redirects (301) to the service page that
-// sells the same ride; each gone article answers 410. The article pages' 301s are in next.config.ts (handled before
-// any code runs); the middleware uses this file for the 410s and for the articles' Markdown twins (.md).
+// Blog articles taken off the site on 18 Nov 2026. Each one redirects (301) to the service page that sells the same
+// ride, or to the live article closest to its subject. The article pages' 301s are in next.config.ts (handled before
+// any code runs); the middleware uses this file for the articles' Markdown twins (.md).
 
 /** Moved articles, by slug: the page each one redirects to. */
 export const MOVED_POSTS: Record<string, string> = {
@@ -29,20 +29,16 @@ export const MOVED_POSTS: Record<string, string> = {
   "menton-day-trip-guide": "/our-services/transfers/menton-transfer",
   "corporate-chauffeur-service": "/our-services/hourly-chauffeur",
   "multi-day-chauffeur-hire": "/our-services/hourly-chauffeur",
+  "french-riviera-hidden-gems": "/blog/most-beautiful-villages-french-riviera",
+  "best-french-riviera-gardens": "/blog/most-beautiful-villages-french-riviera",
+  "best-beaches-french-riviera": "/blog/best-things-to-do-in-saint-tropez",
+  "french-riviera-with-kids-family": "/blog/child-seats-family-transfers",
+  "french-riviera-5-day-itinerary": "/blog/french-riviera-3-day-itinerary",
+  "how-to-plan-a-french-riviera-trip": "/blog/french-riviera-3-day-itinerary",
+  "best-time-to-visit-french-riviera": "/blog/what-to-pack-french-riviera",
+  "french-riviera-luxury-vs-budget": "/blog/nice-cannes-monaco-where-to-stay",
+  "french-riviera-michelin-dining": "/blog/chevre-dor-eze-transfer",
+  "chauffeur-vs-limousine-vs-taxi": "/blog/chauffeur-vs-taxi-vs-rental-car-riviera",
+  "cannes-taxi-vs-private-driver": "/blog/private-chauffeur-cannes",
+  "monaco-business-chauffeur": "/private-driver/monaco",
 };
-
-/** Gone articles, by slug: they answer 410. The same list is in the middleware's matcher, which must be static. */
-export const GONE_POSTS = new Set([
-  "french-riviera-hidden-gems",
-  "best-beaches-french-riviera",
-  "best-french-riviera-gardens",
-  "french-riviera-with-kids-family",
-  "french-riviera-5-day-itinerary",
-  "how-to-plan-a-french-riviera-trip",
-  "best-time-to-visit-french-riviera",
-  "french-riviera-luxury-vs-budget",
-  "french-riviera-michelin-dining",
-  "chauffeur-vs-limousine-vs-taxi",
-  "cannes-taxi-vs-private-driver",
-  "monaco-business-chauffeur",
-]);

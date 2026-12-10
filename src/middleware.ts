@@ -1,15 +1,14 @@
 // Markdown twins, as in Claude's docs: every page is also readable as Markdown at its address + ".md"
 // (/our-services/transfers.md, /blog/<slug>.md; /index.md for the home page); the page path travels in the URL
-// (/api/md/<page>) so nothing depends on query strings. The blog articles taken off the site (data/removed-posts.ts)
-// come here too: a gone article answers 410, and a moved article's Markdown twin redirects to its new page's twin (the
-// moved article pages themselves redirect in next.config.ts).
+// (/api/md/<page>) so nothing depends on query strings. The Markdown twin of a blog article taken off the site
+// (data/removed-posts.ts) redirects to its new page's twin (the article pages themselves redirect in next.config.ts).
 //
 // Browser language: a visitor whose browser puts French first, with no `lang` cookie (the header's language menu sets
 // it), who asks for an English page that has a live French twin, is sent there (307). Crawlers, prefetches, in-app
 // navigations and anything but a page are never redirected, so search engines and AI crawlers read both languages.
 
 import { NextResponse, type NextRequest } from "next/server";
-import { GONE_POSTS, MOVED_POSTS } from "./app/data/removed-posts";
+import { MOVED_POSTS } from "./app/data/removed-posts";
 import { frenchTwin } from "./app/data/i18n/addresses";
 
 // Crawlers, AI fetchers, link previews and scripts: never redirected. Broad on purpose (a visitor taken for a crawler
@@ -46,26 +45,12 @@ function frenchRedirect(req: NextRequest) {
   return res;
 }
 
-const GONE_PAGE =
-  '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Article removed | Kokolimo</title></head>' +
-  '<body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 16px;color:#101828;background:#fff">' +
-  '<h1 style="font-size:24px">This article has been removed</h1><p><a href="/blog">Read our other articles</a> or <a href="/#book">get a quote</a> for your private chauffeur.</p></body></html>';
-
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
   const french = frenchRedirect(req);
   if (french) return french;
-  const post = /^\/blog\/([a-z0-9-]+)(\.md)?$/.exec(pathname);
-  if (post) {
-    const [, slug, md] = post;
-    if (GONE_POSTS.has(slug)) {
-      return new NextResponse(md ? "Gone\n" : GONE_PAGE, {
-        status: 410,
-        headers: { "Content-Type": md ? "text/plain; charset=utf-8" : "text/html; charset=utf-8", "X-Robots-Tag": "noindex" },
-      });
-    }
-    if (md && MOVED_POSTS[slug]) return NextResponse.redirect(new URL(`${MOVED_POSTS[slug]}.md`, req.url), 301);
-  }
+  const post = /^\/blog\/([a-z0-9-]+)\.md$/.exec(pathname);
+  if (post && MOVED_POSTS[post[1]]) return NextResponse.redirect(new URL(`${MOVED_POSTS[post[1]]}.md`, req.url), 301);
   if (!pathname.endsWith(".md")) return NextResponse.next();
   const page = pathname === "/index.md" ? "" : pathname.slice(0, -3);
   const url = req.nextUrl.clone();
@@ -79,7 +64,5 @@ export const config = {
     "/((?!_next/|api/).*\\.md)",
     // Pages (no file extension), outside /fr, for the browser-language redirect.
     "/((?!_next/|api/|fr(?:/|$))[^.]*)",
-    // The gone articles of data/removed-posts.ts, written out because a matcher must be static.
-    "/blog/(french-riviera-hidden-gems|best-beaches-french-riviera|best-french-riviera-gardens|french-riviera-with-kids-family|french-riviera-5-day-itinerary|how-to-plan-a-french-riviera-trip|best-time-to-visit-french-riviera|french-riviera-luxury-vs-budget|french-riviera-michelin-dining|chauffeur-vs-limousine-vs-taxi|cannes-taxi-vs-private-driver|monaco-business-chauffeur)",
   ],
 };

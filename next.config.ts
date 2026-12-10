@@ -1,3 +1,40 @@
+// Addresses of the former site, koko-services.com (Webflow; 74 addresses read in the Wayback Machine, 10 Nov 2026).
+// That domain redirects to kokolimo.com with the path kept (Vercel domain redirect); each old address then redirects
+// here to the closest page of this site. None of these paths is a page of this site. The first match wins.
+const oldSite: [string, string][] = [
+  ["/contact-us", "/contact-me"],
+  ["/pricing", "/blog/french-riviera-chauffeur-prices"],
+  ["/service/transfer", "/our-services/transfers"],
+  ["/service/hourly-services", "/our-services/hourly-chauffeur"],
+  ["/service/private-tour", "/our-services/private-tours"],
+  ["/service/:rest*", "/our-services"],
+  ["/fleet/berline", "/cars/class-e"],
+  ["/fleet/limousine", "/cars/class-s"],
+  ["/fleet/van", "/cars/class-v"],
+  ["/fleet/:rest*", "/cars"],
+  ["/mentions-legales", "/legal-privacy"],
+  ["/politique-de-confidentialite", "/legal-privacy"],
+  ["/checkout", "/contact-me"],
+  ["/paypal-checkout", "/contact-me"],
+  ["/order-confirmation", "/contact-me"],
+  // Old blog posts, by subject, then the blog.
+  ["/post/:slug(.*french-riviera-beyond.*)", "/blog/most-beautiful-villages-french-riviera"],
+  ["/post/:slug(.*cannes-lions.*)", "/blog/cannes-lions-chauffeur"],
+  ["/post/:slug(.*cannes-yachting.*)", "/blog/cannes-yachting-festival-transfers"],
+  ["/post/:slug(.*cannes-(?:film-)?festival.*)", "/blog/cannes-film-festival-chauffeur"],
+  ["/post/:slug(.*monaco-yacht-show.*)", "/blog/monaco-yacht-show-transfers"],
+  ["/post/:slug(.*grand-prix.*)", "/blog/monaco-grand-prix-chauffeur"],
+  ["/post/:slug(.*les-voiles.*)", "/blog/les-voiles-de-saint-tropez"],
+  ["/post/:slug(.*saint-tropez.*)", "/blog/best-things-to-do-in-saint-tropez"],
+  ["/post/:slug(.*monaco.*)", "/blog/monaco-in-one-day"],
+  ["/post/:slug(.*(?:ironman|nice-with).*)", "/blog/best-things-to-do-in-nice"],
+  ["/post/:slug(.*antibes.*)", "/blog/antibes-juan-les-pins-guide"],
+  ["/post/:slug(.*nice-airport.*)", "/blog/airport-transfer-service-explained"],
+  ["/post/:slug(.*visit-cannes.*)", "/blog/best-things-to-do-in-cannes"],
+  ["/post/:slug(.*(?:rugby|tfwa).*)", "/our-services/events"],
+  ["/post/:rest*", "/blog"],
+];
+
 const nextConfig = {
   // The live preview (next dev) can write to its own folder, so production builds can run beside it.
   distDir: process.env.NEXT_DIST_DIR || ".next",
@@ -64,6 +101,20 @@ const nextConfig = {
       { source: "/blog/menton-day-trip-guide", destination: "/our-services/transfers/menton-transfer", statusCode: 301 },
       { source: "/blog/corporate-chauffeur-service", destination: "/our-services/hourly-chauffeur", statusCode: 301 },
       { source: "/blog/multi-day-chauffeur-hire", destination: "/our-services/hourly-chauffeur", statusCode: 301 },
+      // The other articles taken off the blog on 18 Nov 2026, each to the live page closest to its subject.
+      { source: "/blog/french-riviera-hidden-gems", destination: "/blog/most-beautiful-villages-french-riviera", statusCode: 301 },
+      { source: "/blog/best-french-riviera-gardens", destination: "/blog/most-beautiful-villages-french-riviera", statusCode: 301 },
+      { source: "/blog/best-beaches-french-riviera", destination: "/blog/best-things-to-do-in-saint-tropez", statusCode: 301 },
+      { source: "/blog/french-riviera-with-kids-family", destination: "/blog/child-seats-family-transfers", statusCode: 301 },
+      { source: "/blog/french-riviera-5-day-itinerary", destination: "/blog/french-riviera-3-day-itinerary", statusCode: 301 },
+      { source: "/blog/how-to-plan-a-french-riviera-trip", destination: "/blog/french-riviera-3-day-itinerary", statusCode: 301 },
+      { source: "/blog/best-time-to-visit-french-riviera", destination: "/blog/what-to-pack-french-riviera", statusCode: 301 },
+      { source: "/blog/french-riviera-luxury-vs-budget", destination: "/blog/nice-cannes-monaco-where-to-stay", statusCode: 301 },
+      { source: "/blog/french-riviera-michelin-dining", destination: "/blog/chevre-dor-eze-transfer", statusCode: 301 },
+      { source: "/blog/chauffeur-vs-limousine-vs-taxi", destination: "/blog/chauffeur-vs-taxi-vs-rental-car-riviera", statusCode: 301 },
+      { source: "/blog/cannes-taxi-vs-private-driver", destination: "/blog/private-chauffeur-cannes", statusCode: 301 },
+      { source: "/blog/monaco-business-chauffeur", destination: "/private-driver/monaco", statusCode: 301 },
+      ...oldSite.map(([source, destination]) => ({ source, destination, statusCode: 301 as const })),
     ];
   },
 };
