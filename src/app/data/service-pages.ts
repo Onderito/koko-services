@@ -1888,7 +1888,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
     slug: "cannes",
     path: "/our-services/hourly-chauffeur/cannes",
     metadata: {
-      title: "Private Driver in Cannes | Hourly Chauffeur Service | Kokolimo",
+      title: "Cannes Hourly Chauffeur Service | kokolimo",
       description:
         `Private driver in Cannes by the hour, starting from ${eur(E_CLASS.prices.cannes.hourly)} an hour or ${eur(E_CLASS.prices.cannes.fullDay)} a full day, for congresses, Croisette hotels, shopping and dinners.`,
       keywords: [
@@ -1900,7 +1900,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Cannes",
-    heroTitle: "Private Driver in Cannes by the Hour",
+    heroTitle: "Hourly Chauffeur Service in Cannes",
     heroDescription:
       "A dedicated chauffeur for Croisette stays, congress schedules, shopping, dinners, and multi-stop days in Cannes.",
     heroImageSrc: "/assets/images/services/cannes-transfer.webp",
