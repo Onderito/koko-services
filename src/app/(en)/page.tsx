@@ -19,10 +19,10 @@ import { AntiSection } from "@/app/ui/anti";
 import BookingReasons from "@/app/ui/booking-reasons";
 import HomePageJsonLd from "@/app/ui/schema/home-page-json-ld";
 
-// Home title and description: the brand first, the areas served, and the phrase people search ("private driver nice");
-// the description gives the starting prices of the price list (data/vehicles.tsx); the same text in the sharing tags,
-// plus the business's map location. The description stays under 155 characters.
-const homeTitle = "Kokolimo - Luxury Private Driver in Nice, Cannes & Monaco";
+// Home title and description: the service people search and the region first, the brand last; the description names
+// the towns and gives the starting prices of the price list (data/vehicles.tsx); the same text in the sharing tags,
+// plus the business's map location. The title stays under 60 characters, the description under 155.
+const homeTitle = "Private Driver & Chauffeur on the French Riviera | Kokolimo";
 const homeDescription = `Private driver in Nice, Cannes, Antibes, Monaco and Saint-Tropez: Nice Airport transfers from €${startingPrices.transfer("nice")}, hourly chauffeur from €${startingPrices.hourly}. Mercedes, fixed prices, 24/7.`;
 
 export const metadata: Metadata = {

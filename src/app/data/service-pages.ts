@@ -2143,7 +2143,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
     slug: "saint-tropez",
     path: "/our-services/hourly-chauffeur/saint-tropez",
     metadata: {
-      title: "Private Driver in Saint-Tropez | Hourly Chauffeur | Kokolimo",
+      title: "Saint-Tropez Hourly Chauffeur Service | Kokolimo",
       description:
         "Hire a private chauffeur in Saint-Tropez by the hour, starting from €90 an hour or €750 a full day, for villas, yachts, beach clubs and restaurants.",
       keywords: [
@@ -2155,7 +2155,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Saint-Tropez",
-    heroTitle: "Private Driver in Saint-Tropez by the Hour",
+    heroTitle: "Hourly Chauffeur Service in Saint-Tropez",
     heroDescription:
       "One chauffeur stays with you between villas, beach clubs, lunch and shopping, and adapts as summer plans change.",
     heroImageSrc: "/assets/images/services/saint-tropez.webp",
