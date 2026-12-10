@@ -302,4 +302,141 @@ export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     },
     bookingReasons: true,
   },
+  "chauffeur-prive-a-saint-tropez": {
+    slug: "chauffeur-prive-a-saint-tropez",
+    path: "/fr/chauffeur-prive-a-saint-tropez",
+    enPath: townPages["saint-tropez"].path,
+    locale: "fr",
+    metadata: {
+      title: "Chauffeur privé à Saint-Tropez | Kokolimo",
+      description: `Chauffeur privé à Saint-Tropez. Aéroport de Nice dès ${eur(E_CLASS.prices["st-tropez"].transfer)}, à l'heure dès ${eur(E_CLASS.prices["st-tropez"].hourly)}. Vieux port, Pampelonne, villas, Les Voiles. Mercedes, 24 h/24.`,
+      keywords: [
+        "chauffeur privé Saint-Tropez",
+        "chauffeur Saint-Tropez",
+        "transfert aéroport Nice Saint-Tropez chauffeur",
+        "chauffeur Pampelonne",
+        "chauffeur à l'heure Saint-Tropez",
+      ],
+    },
+    serviceLabel: "Saint-Tropez",
+    heroTitle: "Chauffeur privé à Saint-Tropez",
+    heroDescription:
+      "Saint-Tropez est à 110 kilomètres environ de l'aéroport Nice Côte d'Azur, au bout de sa presqu'île. Nous vous y conduisons en une heure et demie à deux heures, ou jusqu'à un bateau à Sainte-Maxime quand la circulation d'été est dense. Sur place, vous pouvez garder votre chauffeur à l'heure.",
+    heroImageSrc: townPages["saint-tropez"].heroImageSrc,
+    heroImageAlt: "Service de chauffeur privé à Saint-Tropez",
+    introTitle: "Un chauffeur privé pour tout votre séjour à Saint-Tropez",
+    introDescription:
+      "Le trajet depuis l'aéroport de Nice est assez long pour que la voiture et le chauffeur comptent. Une fois sur place, la plupart des journées passent par le vieux port, les clubs de plage de Pampelonne et les dîners sur les hauteurs. Nous prévoyons chaque trajet en fonction de la circulation, pour vous éviter les bouchons du golfe.",
+    panels: [
+      {
+        title: "De l'aéroport de Nice à Saint-Tropez",
+        text: `Le trajet fait environ 110 kilomètres et dure une heure et demie à deux heures, davantage en juillet et en août. Votre chauffeur vous attend aux arrivées et prend vos bagages. En Mercedes Classe E, un [transfert de l'aéroport de Nice à Saint-Tropez](${frLink("/our-services/transfers/saint-tropez-transfer")}) coûte à partir de ${eur(E_CLASS.prices["st-tropez"].transfer)}, première heure d'attente incluse.`,
+        theme: "dark",
+      },
+      {
+        title: "Un chauffeur à l'heure à Saint-Tropez",
+        text: `En été, réserver un [chauffeur à l'heure à Saint-Tropez](${frLink("/our-services/hourly-chauffeur/saint-tropez")}) est souvent plus simple que trouver un taxi. Il coûte ${eur(E_CLASS.prices["st-tropez"].hourly)} de l'heure, ou ${eur(E_CLASS.prices["st-tropez"].fullDay)} la journée. Votre chauffeur vous dépose au Club 55 ou au Nikki Beach et revient à la fin du déjeuner.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Saint-Tropez avec un chauffeur, de jour comme de nuit",
+      paragraphs: [
+        "Saint-Tropez est petite, et une seule route dessert toute la presqu'île. En pleine saison, la route du golfe peut rester bloquée. Votre chauffeur sait quand partir et par où passer. Quand la circulation est au plus fort, nous vous conduisons à Sainte-Maxime et organisons la traversée du golfe en bateau jusqu'au port.",
+        "La plupart de nos clients séjournent dans un hôtel ou une villa hors du vieux village. Nous venons vous chercher au Byblos, près de la place des Lices, à La Réserve Ramatuelle ou au Château de la Messardière. De là, votre chauffeur vous emmène aux clubs de plage de Pampelonne et vous ramène.",
+        `Beaucoup de clients arrivent par la mer ou passent leurs journées sur un yacht. Votre chauffeur vous attend sur le quai du vieux port. Nous proposons aussi un [transfert yacht à Saint-Tropez](${frLink("/our-services/yacht-transfers/saint-tropez")}) depuis l'aéroport de Nice. Chaque année, fin septembre et début octobre, Les Voiles de Saint-Tropez remplissent le golfe de voiliers classiques et modernes.`,
+        `Une [excursion privée au départ de Saint-Tropez](${frLink("/our-services/private-tours/saint-tropez")}) vous emmène dans les villages de Ramatuelle et de Gassin, ou le long de la côte jusqu'à Port-Grimaud. À la fin de votre séjour, nous vous ramenons à l'aéroport de Nice, ou nous vous conduisons à Cannes ou à Monaco.`,
+      ],
+    },
+    practicalTitle: "Où nous vous prenons en charge à Saint-Tropez",
+    practicalDescription: "Voici les adresses que nos clients demandent le plus, au bout de la presqu'île, à 110 kilomètres environ de l'aéroport de Nice.",
+    practicalDetails: [
+      { title: "Le vieux port", text: "Nous vous accueillons sur le quai, devant les yachts et les cafés du port." },
+      { title: "Le Byblos et la place des Lices", text: "Nous vous prenons en charge à l'hôtel, à quelques pas de la place, au cœur du village." },
+      { title: "Pampelonne", text: "Nous vous déposons à la porte de votre club de plage et revenons vous chercher quand vous êtes prêt." },
+      { title: "Ramatuelle et Gassin", text: "Nous vous conduisons dans les villages au-dessus de la baie, pour un déjeuner ou un dîner au coucher du soleil." },
+      { title: "Sainte-Maxime", text: "Quand la route du golfe est bloquée, nous vous attendons à l'embarcadère de Sainte-Maxime." },
+      { title: "L'aéroport de La Môle", text: "Nous accueillons les vols privés à l'aéroport de La Môle-Saint-Tropez et vous conduisons à votre villa." },
+    ],
+    audienceTitle: "Ils réservent",
+    audienceAccent: "un chauffeur à Saint-Tropez",
+    audienceDescription: "Les journées d'été finissent tard et les routes sont lentes : un seul chauffeur pour tout le séjour vous fait gagner des heures.",
+    audienceCards: [
+      {
+        title: "Séjours en villa",
+        text: "Vous séjournez dans une villa au-dessus de la baie. Votre chauffeur vous emmène au vieux port, à la plage et au restaurant, puis vous ramène après le dîner.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Icône des séjours en villa",
+      },
+      {
+        title: "Familles et groupes",
+        text: `La Classe V accueille jusqu'à ${V_CLASS.passengers} passagers avec leurs bagages. Sur la longue route depuis l'aéroport de Nice, tout le monde voyage dans la même voiture.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Icône des familles et des groupes",
+      },
+      {
+        title: "Yachts et régates",
+        text: "Nous vous accueillons sur le quai du vieux port, et nous organisons les journées des Voiles en fonction de la foule.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Icône des yachts et des régates",
+      },
+    ],
+    localLinksTitle: "Nos services à Saint-Tropez",
+    localLinksDescription: "Chaque service a sa page, avec ses prix et ses détails.",
+    localLinks: [
+      {
+        href: frLink("/our-services/transfers/saint-tropez-transfer"),
+        label: "Transfert de l'aéroport de Nice à Saint-Tropez",
+        description: `Aller simple dès ${eur(E_CLASS.prices["st-tropez"].transfer)}, par la route ou avec un bateau depuis Sainte-Maxime.`,
+      },
+      {
+        href: frLink("/our-services/hourly-chauffeur/saint-tropez"),
+        label: "Chauffeur privé à l'heure à Saint-Tropez",
+        description: `Dès ${eur(E_CLASS.prices["st-tropez"].hourly)} de l'heure ou ${eur(E_CLASS.prices["st-tropez"].fullDay)} la journée, pour les villas, les plages et les dîners.`,
+      },
+      {
+        href: frLink("/our-services/private-tours/saint-tropez"),
+        label: "Excursions privées au départ de Saint-Tropez",
+        description: "Ramatuelle, Gassin, Port-Grimaud et la côte.",
+      },
+      {
+        href: frLink("/our-services/yacht-transfers/saint-tropez"),
+        label: "Transfert yacht à Saint-Tropez",
+        description: "De l'aéroport de Nice au quai du vieux port.",
+      },
+    ],
+    faq: [
+      {
+        question: "Combien coûte un chauffeur privé de l'aéroport de Nice à Saint-Tropez ?",
+        answer: `Le prix commence à ${eur(E_CLASS.prices["st-tropez"].transfer)} l'aller simple en Mercedes Classe E. Comptez ${eur(V_CLASS.prices["st-tropez"].transfer)} en Classe V, ${eur(S_CLASS.prices["st-tropez"].transfer)} en Classe S et ${eur(MAYBACH.prices["st-tropez"].transfer)} en Maybach. Une heure d'attente aux arrivées est incluse, et nous confirmons le prix par écrit avant la réservation.`,
+      },
+      {
+        question: "Combien de temps dure le trajet de l'aéroport de Nice à Saint-Tropez ?",
+        answer: "Comptez une heure et demie à deux heures par la route, pour environ 110 kilomètres. En juillet et en août, la circulation autour du golfe peut rallonger nettement le trajet. Nous choisissons l'heure de départ pour éviter le pire.",
+      },
+      {
+        question: "Existe-t-il un trajet plus rapide que la route en été ?",
+        answer: "Oui. Nous pouvons vous conduire à Sainte-Maxime et organiser la traversée du golfe en bateau jusqu'au port. Le bateau évite les bouchons de l'été.",
+      },
+      {
+        question: "Puis-je garder le même chauffeur toute la journée à Saint-Tropez ?",
+        answer: `Oui. Le prix est de ${eur(E_CLASS.prices["st-tropez"].hourly)} de l'heure en Mercedes Classe E, pour quatre heures au minimum, ou de ${eur(E_CLASS.prices["st-tropez"].fullDay)} pour une journée de huit heures. Votre chauffeur vous emmène à la plage, au port et au dîner, et attend entre deux trajets.`,
+      },
+      {
+        question: "Accueillez-vous les vols à l'aéroport de La Môle ?",
+        answer: "Oui. Nous accueillons les vols privés à l'aéroport de La Môle-Saint-Tropez et vous conduisons à votre hôtel ou à votre villa. Nous vous donnons le prix à la réservation.",
+      },
+      {
+        question: "Quelle voiture choisir pour le long trajet depuis Nice ?",
+        answer: `La Classe E et la Classe S accueillent chacune jusqu'à ${E_CLASS.passengers} passagers. La Classe V accueille jusqu'à ${V_CLASS.passengers} passagers avec leurs bagages, ce qui convient aux familles et aux groupes. La Maybach est la plus confortable pour tout le trajet.`,
+      },
+    ],
+    cta: {
+      title: "Réservez votre chauffeur privé à Saint-Tropez",
+      description: "Indiquez-nous votre vol et votre adresse à Saint-Tropez. Nous confirmons la voiture, l'itinéraire et le prix fixe avant la réservation.",
+      buttonText: "Obtenir mon devis",
+      buttonHref: "/fr#book",
+    },
+    bookingReasons: true,
+  },
 });

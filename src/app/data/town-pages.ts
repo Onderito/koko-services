@@ -319,4 +319,147 @@ export const townPages: Record<string, ServicePageConfig> = {
     },
     bookingReasons: true,
   },
+  "saint-tropez": {
+    slug: "saint-tropez",
+    path: "/private-driver/saint-tropez",
+    metadata: {
+      title: "Private Driver in Saint-Tropez | Kokolimo",
+      description: `Private driver in Saint-Tropez. Nice Airport from ${eur(E_CLASS.prices["st-tropez"].transfer)}, by the hour from ${eur(E_CLASS.prices["st-tropez"].hourly)}. The old port, Pampelonne, villas, Les Voiles. Mercedes, 24/7.`,
+      keywords: [
+        "private driver Saint-Tropez",
+        "private chauffeur Saint-Tropez",
+        "chauffeur service Saint-Tropez",
+        "Nice Airport to Saint-Tropez private driver",
+        "driver Pampelonne",
+      ],
+    },
+    serviceLabel: "Saint-Tropez",
+    heroTitle: "Private Driver in Saint-Tropez",
+    heroDescription:
+      "Saint-Tropez is about 110 kilometres from Nice Côte d'Azur Airport, at the end of its own peninsula. The drive takes an hour and a half to two hours. When summer traffic is heavy, we can take you to a boat at Sainte-Maxime instead. Once you arrive, you can keep the same driver by the hour.",
+    heroImageSrc: "/assets/images/services/saint-tropez.webp",
+    heroImageAlt: "Private driver service in Saint-Tropez",
+    introTitle: "A private driver for your whole stay in Saint-Tropez",
+    introDescription:
+      "The trip from Nice Airport is long enough that the car and the driver matter. Once you are there, most days mix the old port, the beach clubs of Pampelonne and dinners in the hills. We plan every drive around the traffic, so you don't sit on the gulf road.",
+    panels: [
+      {
+        title: "From Nice Airport to Saint-Tropez",
+        text: `The drive covers about 110 kilometres and takes an hour and a half to two hours, more in July and August. Your driver meets you in arrivals and takes your luggage. In a Mercedes E-Class, a [Nice Airport to Saint-Tropez transfer](/our-services/transfers/saint-tropez-transfer) starts at ${eur(E_CLASS.prices["st-tropez"].transfer)}, including the first hour of waiting.`,
+        theme: "dark",
+      },
+      {
+        title: "A driver by the hour in Saint-Tropez",
+        text: `In summer, booking a [driver by the hour in Saint-Tropez](/our-services/hourly-chauffeur/saint-tropez) is often easier than finding a taxi. It costs from ${eur(E_CLASS.prices["st-tropez"].hourly)} an hour, or ${eur(E_CLASS.prices["st-tropez"].fullDay)} for a full day. Your driver drops you at Club 55 or Nikki Beach and comes back when lunch is over.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Saint-Tropez with a driver, day and night",
+      paragraphs: [
+        "Saint-Tropez is small, and one road serves the whole peninsula. In high season, traffic on the gulf road can come to a standstill. Your driver knows when to leave and which way to go. When the traffic is at its worst, we drive you to Sainte-Maxime and arrange [a boat across the gulf](/blog/nice-to-saint-tropez-road-vs-boat) into the port.",
+        "Most guests stay at a hotel or a villa outside the old town. Your driver collects you from the [Byblos](/blog/byblos-saint-tropez-transfer) near the Place des Lices, [La Réserve Ramatuelle](/blog/la-reserve-ramatuelle-transfer) or the [Château de la Messardière](/blog/chateau-messardiere-saint-tropez-transfer). From there, your driver takes you to the beach clubs of Pampelonne and back.",
+        "Many guests arrive by sea or spend their days on a yacht. Your driver meets you on the quay of the old port. We also offer a [yacht transfer to Saint-Tropez](/our-services/yacht-transfers/saint-tropez) from Nice Airport. Each year in late September and early October, [Les Voiles de Saint-Tropez](/blog/les-voiles-de-saint-tropez) fills the gulf with classic and modern sailing yachts.",
+        "A [private tour from Saint-Tropez](/our-services/private-tours/saint-tropez) takes you up to the villages of Ramatuelle and Gassin, or along the coast to Port Grimaud. At the end of your stay, we drive you back to Nice Airport, or on to Cannes or Monaco.",
+      ],
+    },
+    practicalTitle: "Where we pick you up in Saint-Tropez",
+    practicalDescription: "These are the places our clients ask for most, at the end of the peninsula, about 110 kilometres from Nice Airport.",
+    practicalDetails: [
+      { title: "The old port", text: "We meet you on the quay, in front of the yachts and the cafés of the harbour." },
+      { title: "The Byblos and the Place des Lices", text: "We pick you up at the hotel, a short walk from the square in the heart of the village." },
+      { title: "Pampelonne", text: "We drop you at the door of your beach club and collect you whenever you are ready." },
+      { title: "Ramatuelle and Gassin", text: "We drive you up to the villages above the bay for lunch or a dinner at sunset." },
+      { title: "Sainte-Maxime", text: "When the gulf road is jammed, we meet you at the boat landing in Sainte-Maxime." },
+      { title: "La Môle airport", text: "We meet private flights at the Saint-Tropez La Môle airport and drive you to your villa." },
+    ],
+    audienceTitle: "Who books",
+    audienceAccent: "a driver in Saint-Tropez",
+    audienceDescription: "Summer days in Saint-Tropez run late and the roads are slow, so one driver for the whole stay saves you hours.",
+    audienceCards: [
+      {
+        title: "Villa guests",
+        text: "You stay in a villa above the bay. Your driver brings you to the old port, the beach and the restaurants, and takes you home after dinner.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Villa guests icon",
+      },
+      {
+        title: "Families and groups",
+        text: `The V-Class takes up to ${V_CLASS.passengers} passengers and their luggage. On the long drive from Nice Airport, everyone travels in the same car.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Families and groups icon",
+      },
+      {
+        title: "Yacht guests and regattas",
+        text: "We meet you on the quay of the old port, and we plan the days of Les Voiles around the crowds.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Yacht and regatta icon",
+      },
+    ],
+    localLinksTitle: "Our Saint-Tropez services",
+    localLinksDescription: "Each service has its own page, with its prices and details.",
+    localLinks: [
+      {
+        href: "/our-services/transfers/saint-tropez-transfer",
+        label: "Nice Airport to Saint-Tropez transfer",
+        description: `One way from ${eur(E_CLASS.prices["st-tropez"].transfer)}, by road or with a boat from Sainte-Maxime.`,
+      },
+      {
+        href: "/our-services/hourly-chauffeur/saint-tropez",
+        label: "Hourly chauffeur in Saint-Tropez",
+        description: `From ${eur(E_CLASS.prices["st-tropez"].hourly)} an hour or ${eur(E_CLASS.prices["st-tropez"].fullDay)} a day, for villas, beach clubs and dinners.`,
+      },
+      {
+        href: "/our-services/private-tours/saint-tropez",
+        label: "Private tours from Saint-Tropez",
+        description: "Ramatuelle, Gassin, Port Grimaud and the coast.",
+      },
+      {
+        href: "/our-services/yacht-transfers/saint-tropez",
+        label: "Yacht transfer to Saint-Tropez",
+        description: "From Nice Airport to the quay of the old port.",
+      },
+    ],
+    relatedGuidesTitle: "Our drivers' guides to Saint-Tropez",
+    relatedGuidesDescription: "Our drivers wrote these guides to the long road from the airport, the boat option and the village.",
+    relatedGuides: [
+      { href: "/blog/nice-airport-to-saint-tropez", label: "Nice Airport to Saint-Tropez Transfer Guide", description: "The times, routes and prices from the airport to Saint-Tropez." },
+      { href: "/blog/nice-to-saint-tropez-road-vs-boat", label: "Nice to Saint-Tropez: Road or Boat?", description: "When the boat beats the road in summer, and when it doesn't." },
+      { href: "/blog/best-things-to-do-in-saint-tropez", label: "Best Things to Do in Saint-Tropez", description: "The old port, the Citadel, the Place des Lices and Pampelonne." },
+      { href: "/blog/les-voiles-de-saint-tropez", label: "Les Voiles de Saint-Tropez", description: "The regatta in late September and early October, and how to watch it." },
+    ],
+    faq: [
+      {
+        question: "How much is a private driver from Nice Airport to Saint-Tropez?",
+        answer: `It starts at ${eur(E_CLASS.prices["st-tropez"].transfer)} one way in a Mercedes E-Class. A V-Class costs ${eur(V_CLASS.prices["st-tropez"].transfer)}, an S-Class ${eur(S_CLASS.prices["st-tropez"].transfer)} and a Maybach ${eur(MAYBACH.prices["st-tropez"].transfer)}. One hour of waiting at arrivals is included, and we confirm the price in writing before you book.`,
+      },
+      {
+        question: "How long is the drive from Nice Airport to Saint-Tropez?",
+        answer: "It takes an hour and a half to two hours by road, over about 110 kilometres. In July and August, traffic around the gulf can make it much longer. We plan the time of departure to avoid the worst of it.",
+      },
+      {
+        question: "Is there a faster way than the road in summer?",
+        answer: "Yes. We can drive you to Sainte-Maxime and book you a boat across the gulf to the port. The crossing avoids the summer traffic.",
+      },
+      {
+        question: "Can I keep the same driver all day in Saint-Tropez?",
+        answer: `Yes. It costs ${eur(E_CLASS.prices["st-tropez"].hourly)} an hour in a Mercedes E-Class, for four hours or more, or ${eur(E_CLASS.prices["st-tropez"].fullDay)} for a full day of eight hours. Your driver takes you to the beach, the port and dinner, and waits for you in between.`,
+      },
+      {
+        question: "Do you meet flights at La Môle airport?",
+        answer: "Yes. We meet private flights at the Saint-Tropez La Môle airport and drive you to your hotel or villa. We give you the price when you book.",
+      },
+      {
+        question: "Which car is best for the long drive from Nice?",
+        answer: `The E-Class and the S-Class each take up to ${E_CLASS.passengers} passengers. The V-Class takes up to ${V_CLASS.passengers} passengers and their luggage, so it suits families and groups. The Maybach is the most comfortable car for a long trip.`,
+      },
+    ],
+    cta: {
+      title: "Book your private driver in Saint-Tropez",
+      description: "Send us your flight and your address in Saint-Tropez. We confirm the car, the route and the fixed price before you book.",
+      buttonText: "Get my quote",
+      buttonHref: "/#book",
+    },
+    bookingReasons: true,
+  },
 };

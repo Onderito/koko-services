@@ -24,6 +24,7 @@ export const CITY_PAGE: Record<string, string> = {
 const TOWN_PAGE: Record<string, string> = {
   monaco: "/private-driver/monaco",
   cannes: "/private-driver/cannes",
+  "st-tropez": "/private-driver/saint-tropez",
 };
 
 export const cityForPage = (path: string) => cities.find(c => CITY_PAGE[c.id] === path || TOWN_PAGE[c.id] === path);
