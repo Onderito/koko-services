@@ -5,6 +5,7 @@
 import { factsCheckedOn } from "../data/site-config";
 import { cities, vehicles } from "../data/vehicles";
 import { frenchServicePages } from "../data/service-pages-fr";
+import { townPages } from "../data/town-pages";
 
 export const dynamic = "force-static";
 
@@ -93,7 +94,13 @@ const FRENCH = [
   "- [Chauffeur privé de luxe à Nice, Cannes et Monaco (accueil)](https://kokolimo.com/fr)",
   ...Object.values(frenchServicePages).map(page => `- [${page.heroTitle}](https://kokolimo.com${page.path})`),
 ].join("\n");
-const FULL = BODY.replace("## Core pages", `${FARES}\n\n## Core pages`).replace("## Hourly chauffeur", `${FRENCH}\n\n## Hourly chauffeur`);
+// The town pages (data/town-pages.ts), each with its heading, address and description, after the transfers.
+const TOWNS = [
+  "## Private driver by town",
+  "",
+  ...Object.values(townPages).map(page => `- [${page.heroTitle}](https://kokolimo.com${page.path}): ${page.metadata.description}`),
+].join("\n");
+const FULL = BODY.replace("## Core pages", `${FARES}\n\n## Core pages`).replace("## Hourly chauffeur", `${TOWNS}\n\n${FRENCH}\n\n## Hourly chauffeur`);
 
 export function GET() {
   return new Response(FULL, {

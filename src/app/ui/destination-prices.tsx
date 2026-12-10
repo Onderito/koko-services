@@ -20,7 +20,12 @@ export const CITY_PAGE: Record<string, string> = {
   "st-tropez": "/our-services/transfers/saint-tropez-transfer",
 };
 
-export const cityForPage = (path: string) => cities.find(c => CITY_PAGE[c.id] === path);
+/** The "Private driver in <town>" pages (data/town-pages.ts) of a price-table town: they show its table too. */
+const TOWN_PAGE: Record<string, string> = {
+  monaco: "/private-driver/monaco",
+};
+
+export const cityForPage = (path: string) => cities.find(c => CITY_PAGE[c.id] === path || TOWN_PAGE[c.id] === path);
 
 const short = (name: string) => name.replace("Mercedes ", "");
 // On phones each row restacks: the name across, then each price as a labelled line (no sideways scrolling).
@@ -154,8 +159,9 @@ const TABLE = {
   },
 };
 
-/** A destination page: its one-way transfer, hourly and full-day starting prices by car, and the same as Offers. */
-export function RoutePrices({ cityId, path, locale }: { cityId: string; path: string; locale?: "fr" }) {
+/** A destination page: its one-way transfer, hourly and full-day starting prices by car, and the same as Offers. A
+ *  page whose own Service markup already carries these prices (a town page) passes `withMarkup={false}`. */
+export function RoutePrices({ cityId, path, locale, withMarkup = true }: { cityId: string; path: string; locale?: "fr"; withMarkup?: boolean }) {
   const city = cities.find(c => c.id === cityId);
   if (!city) return null;
   const t = TABLE[locale ?? "en"];
@@ -216,7 +222,7 @@ export function RoutePrices({ cityId, path, locale }: { cityId: string; path: st
       <p className="border-t border-[#f2f4f7] px-5 py-3 text-[13px] text-[#667085]">
         {t.note}
       </p>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(offers) }} />
+      {withMarkup && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(offers) }} />}
     </div>
   );
 }

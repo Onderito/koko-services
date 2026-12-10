@@ -59,6 +59,8 @@ export const TWINS: Twin[] = [
   { en: "/our-services/events/cannes-film-festival", fr: "/fr/chauffeur-festival-de-cannes", live: true },
   { en: "/our-services/events/monaco-yacht-show", fr: "/fr/chauffeur-monaco-yacht-show", live: true },
 
+  { en: "/private-driver/monaco", fr: "/fr/chauffeur-prive-a-monaco", live: true },
+
   { en: "/cars", fr: "/fr/flotte", live: false },
   { en: "/cars/class-e", fr: "/fr/flotte/mercedes-classe-e", live: false },
   { en: "/cars/class-s", fr: "/fr/flotte/mercedes-classe-s", live: false },

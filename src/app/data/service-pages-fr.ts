@@ -1,6 +1,6 @@
 // The French service pages, served at /fr/<slug> (app/(fr)/fr/[slug]/page.tsx) with the service page template: the
 // three airport routes below (Nice Airport, Nice Airport to Monaco, Nice Airport to Cannes) and the hubs, transfers,
-// hourly, tour, yacht and event pages of data/fr/. Each page names its English original (enPath): the two link to each
+// hourly, tour, yacht, event and town ("Chauffeur privé à <ville>") pages of data/fr/. Each page names its English original (enPath): the two link to each
 // other with hreflang tags, and the French page uses its original's photos and price table. Prices are read from the
 // price list (data/vehicles.tsx), written the French way ("150 €").
 
@@ -12,6 +12,7 @@ import { hourlyPagesFr } from "./fr/hourly";
 import { tourPagesFr } from "./fr/tours";
 import { yachtPagesFr } from "./fr/yacht";
 import { eventPagesFr } from "./fr/events";
+import { townPagesFr } from "./fr/towns";
 
 const eur = (amount: number) => `${amount.toLocaleString("fr-FR")} €`;
 const vehicle = (id: string) => vehicles.find(v => v.id === id)!;
@@ -440,6 +441,7 @@ export const frenchServicePages: Record<string, ServicePageConfig> = {
   ...tourPagesFr,
   ...yachtPagesFr,
   ...eventPagesFr,
+  ...townPagesFr,
 };
 
 const frenchPathByEnglishPath = new Map(Object.values(frenchServicePages).map(page => [page.enPath!, page.path]));

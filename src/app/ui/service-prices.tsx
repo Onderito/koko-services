@@ -2,7 +2,8 @@
 // transfer to a marina: one line under the hero description, and the same prices as Offers in the page's own
 // structured data, so the markup matches what the page shows. Prices: data/vehicles.tsx. Hourly hire is charged at
 // the same rates in every area served, the Alps included; a yacht transfer costs the one-way transfer from Nice
-// Airport to the marina's town. Pages not listed here (the route pages, which have RoutePrices) show no line. A French
+// Airport to the marina's town; a town page ("Private driver in <town>") gives the one-way transfer from Nice Airport and
+// the hourly rate. Pages not listed here (the route pages, which have RoutePrices) show no line. A French
 // page passes its own address: the same prices, with the line and the offer names in French. The pages of PLACE_ONLY
 // show no line either, and name their service and place in a Service block without offers (placeService).
 
@@ -14,7 +15,10 @@ import { ENGLISH_LEFT_AS_IS } from "../data/places";
 type Page =
   | { kind: "hourly"; service: string; area: string }
   | { kind: "transfer"; service: string; area: string; to: string[] }
-  | { kind: "route"; service: string; area: string; route: string };
+  | { kind: "route"; service: string; area: string; route: string }
+  // A town page (data/town-pages.ts): the one-way transfer from Nice Airport to the town (a town of the price table,
+  // `city`, or a route outside it, `route`) and the hourly rate.
+  | { kind: "town"; service: string; area: string; city?: string; route?: string };
 
 const TOWN: Record<string, string> = { antibes: "Antibes", cannes: "Cannes", monaco: "Monaco", "st-tropez": "Saint-Tropez" };
 const MARINAS = ["antibes", "cannes", "monaco", "st-tropez"];
@@ -46,6 +50,7 @@ const PAGES: Record<string, Page> = {
   "/our-services/yacht-transfers/saint-tropez": { kind: "transfer", service: "Yacht transfer to the old port", area: "Saint-Tropez", to: ["st-tropez"] },
   "/our-services/transfers/eze-transfer": { kind: "route", service: "Nice Airport to Èze transfer", area: "Èze", route: "eze" },
   "/our-services/transfers/saint-jean-cap-ferrat-transfer": { kind: "route", service: "Nice Airport to Saint-Jean-Cap-Ferrat transfer", area: "Saint-Jean-Cap-Ferrat", route: "cap-ferrat" },
+  "/private-driver/monaco": { kind: "town", service: "Private driver", area: "Monaco", city: "monaco" },
 };
 
 // The hourly and full-day rates are the same in every area, so they are read from one area of the price list.
@@ -114,6 +119,21 @@ function routeFromPrices(service: string, route: string) {
   return { line, offers };
 }
 
+/** A town page: the one-way transfer from Nice Airport to the town by car, then the hourly rate, in two plain
+ *  sentences; both as Offers. */
+function townPrices(service: string, page: { city?: string; route?: string }) {
+  const transfer = page.city ? transferPrices(service, [page.city]) : routeFromPrices(service, page.route!);
+  const hourly = hourlyPrices(service);
+  const byCar = page.city
+    ? vehicles.map(v => ({ name: v.name, price: v.prices[page.city!].transfer }))
+    : routeStartingPrices[page.route!].prices.map(p => ({ name: vehicles.find(v => v.id === p.vehicleId)?.name ?? E_CLASS.name, price: p.transfer }));
+  const [first, ...others] = byCar;
+  const article = (name: string) => (/^[ES]-/.test(name) ? "an" : "a");
+  const rest = others.map(o => `${eur(o.price)} in ${article(short(o.name))} ${short(o.name)}`);
+  const line = `One way from Nice Airport costs from ${eur(first.price)} in a ${first.name}${rest.length ? `, ${list(rest)}` : ""}. By the hour, it starts at ${eur(E_CLASS.prices[RATES_AREA].hourly)}.`;
+  return { line, offers: [...transfer.offers, ...hourly.offers] };
+}
+
 // The French words: each page's service, the areas, the cars and the euro amounts written the French way.
 const SERVICE_FR: Record<string, string> = {
   "/our-services/hourly-chauffeur/nice": "Chauffeur privé à l'heure",
@@ -141,6 +161,7 @@ const SERVICE_FR: Record<string, string> = {
   "/our-services/yacht-transfers/saint-tropez": "Transfert yacht vers le vieux port",
   "/our-services/transfers/eze-transfer": "Transfert de l'aéroport de Nice à Èze",
   "/our-services/transfers/saint-jean-cap-ferrat-transfer": "Transfert de l'aéroport de Nice à Saint-Jean-Cap-Ferrat",
+  "/private-driver/monaco": "Chauffeur privé",
 };
 const areaFr = (area: string) => (area === "French Riviera" ? "Côte d'Azur" : area);
 const eurFr = (n: number) => `${n.toLocaleString("fr-FR")} €`;
@@ -206,6 +227,13 @@ function routeFromPricesFr(service: string, route: string) {
   return { line, offers };
 }
 
+function townPricesFr(service: string, page: { city?: string; route?: string }) {
+  const transfer = page.city ? transferPricesFr(service, [page.city]) : routeFromPricesFr(service, page.route!);
+  const hourly = hourlyPricesFr(service);
+  const line = `${transfer.line} À l'heure, comptez à partir de ${eurFr(E_CLASS.prices[RATES_AREA].hourly)}.`;
+  return { line, offers: [...transfer.offers, ...hourly.offers] };
+}
+
 /** The page's starting-price line and its Service markup, or null for a page without one. A French page passes its
  *  English original's path and, in `french`, its own address. */
 export function servicePrices(path: string, french?: { url: string }): { line: string; schema: Record<string, unknown> } | null {
@@ -215,7 +243,13 @@ export function servicePrices(path: string, french?: { url: string }): { line: s
     const service = SERVICE_FR[path];
     const area = areaFr(page.area);
     const { line, offers } =
-      page.kind === "hourly" ? hourlyPricesFr(service) : page.kind === "route" ? routeFromPricesFr(service, page.route) : transferPricesFr(service, page.to);
+      page.kind === "hourly"
+        ? hourlyPricesFr(service)
+        : page.kind === "route"
+          ? routeFromPricesFr(service, page.route)
+          : page.kind === "town"
+            ? townPricesFr(service, page)
+            : transferPricesFr(service, page.to);
     const where = page.area === "French Riviera" ? " sur la Côte d'Azur" : service.includes(area) ? "" : ` à ${area}`;
     return {
       line,
@@ -232,7 +266,13 @@ export function servicePrices(path: string, french?: { url: string }): { line: s
     };
   }
   const { line, offers } =
-    page.kind === "hourly" ? hourlyPrices(page.service) : page.kind === "route" ? routeFromPrices(page.service, page.route) : transferPrices(page.service, page.to);
+    page.kind === "hourly"
+      ? hourlyPrices(page.service)
+      : page.kind === "route"
+        ? routeFromPrices(page.service, page.route)
+        : page.kind === "town"
+          ? townPrices(page.service, page)
+          : transferPrices(page.service, page.to);
   const where = page.area === "French Riviera" ? " on the French Riviera" : page.service.includes(page.area) ? "" : ` in ${page.area}`;
   return {
     line,

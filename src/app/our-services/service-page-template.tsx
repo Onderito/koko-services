@@ -1,5 +1,6 @@
 // Service pages (38 URLs: the protected hubs /our-services/transfers, /private-tours and /hourly-chauffeur, yacht
-// transfers, events and every city or route page), built from the "Anti" blocks of the approved home page
+// transfers, events and every city or route page) and the town pages (/private-driver/<town>, data/town-pages.ts,
+// which take the route pages' buttons and the town's price table), built from the "Anti" blocks of the approved home page
 // (koko/inspirations/IMG_8800): a dark photo hero with the header inside it, white and grey sections, a navy split card
 // with gold circles, white photo cards, the FAQ, the closing banner, then the site footer.
 // Server component; every text is in the HTML. Texts, heading levels, links and the hero photo come from
@@ -152,11 +153,35 @@ const AUDIENCE_ICONS: Record<string, typeof Plane> = {
   "mountain.webp": MountainSnow,
 };
 
-/** "**words**" in a story paragraph are shown in bold (user, 13 Nov 2026: a few important words, not only keywords). */
-function withBold(text: string) {
-  return text
-    .split(/\*\*(.+?)\*\*/g)
-    .map((part, index) => (index % 2 === 1 ? <strong key={index} className="font-semibold text-[#101828]">{part}</strong> : part));
+/** In the story paragraphs, the panels and the practical details: "**words**" in bold (user, 13 Nov 2026: a few
+ *  important words) and "[words](/path)" as a link to that page (user, 10 Dec 2026: links on the good keywords inside
+ *  the text), as in the articles. `dark`: the panel on the navy background, with light text. */
+function withBold(text: string, dark = false) {
+  if (!text.includes("**") && !text.includes("](/")) return text;
+  const parts: ReactNode[] = [];
+  const marker = /\[([^\]]+)\]\((\/[^)\s]*)\)|\*\*(.+?)\*\*/g;
+  let last = 0;
+  for (let match = marker.exec(text); match; match = marker.exec(text)) {
+    if (match.index > last) parts.push(text.slice(last, match.index));
+    parts.push(
+      match[1] ? (
+        <Link
+          key={match.index}
+          href={match[2]}
+          className={`font-medium underline decoration-[#d4b471] underline-offset-4 transition-colors ${dark ? "text-white hover:text-[#d4b471]" : "text-[#101828] hover:text-[#9a7a3e]"}`}
+        >
+          {match[1]}
+        </Link>
+      ) : (
+        <strong key={match.index} className={`font-semibold ${dark ? "text-white" : "text-[#101828]"}`}>
+          {match[3]}
+        </strong>
+      ),
+    );
+    last = marker.lastIndex;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
 }
 
 function audienceIcon(src: string) {
@@ -251,7 +276,7 @@ function Panels({ panels }: { panels: ServicePageConfig["panels"] }) {
         return (
           <article key={panel.title} data-nav-tone={dark ? "dark" : "light"} className={`p-8 md:p-10 ${dark ? "bg-[#0d1424] text-white" : "bg-[#f5f6f8] text-[#101828]"}`}>
             <h3 className="text-[22px] font-bold leading-tight tracking-[-0.02em] md:text-[26px]">{panel.title}</h3>
-            <p className={`mt-4 max-w-[46ch] text-[15px] leading-relaxed md:text-[16px] ${dark ? "text-white/70" : "text-[#667085]"}`}>{panel.text}</p>
+            <p className={`mt-4 max-w-[46ch] text-[15px] leading-relaxed md:text-[16px] ${dark ? "text-white/70" : "text-[#667085]"}`}>{withBold(panel.text, dark)}</p>
           </article>
         );
       })}
@@ -294,7 +319,7 @@ function Practical({ details }: { details: NonNullable<ServicePageConfig["practi
       {details.map(detail => (
         <article key={detail.title} className="bg-white p-6 md:p-7">
           <h3 className="text-[17px] font-semibold leading-snug tracking-[-0.01em] text-[#101828]">{detail.title}</h3>
-          <p className="mt-2.5 text-[15px] leading-relaxed text-[#667085]">{detail.text}</p>
+          <p className="mt-2.5 text-[15px] leading-relaxed text-[#667085]">{withBold(detail.text)}</p>
         </article>
       ))}
     </div>
@@ -377,9 +402,11 @@ export default function ServicePageTemplate({ config }: { config: ServicePageCon
   // photos, in its own words.
   const familyPath = config.enPath ?? config.path;
   const words = WORDS[config.locale ?? "en"];
-  // Route pages (Nice Airport to a destination): the main button opens the home's booking bar, and
-  // questions go to the contact page. The transfers hub and the other page families keep their buttons.
-  const isRoute = familyPath.startsWith("/our-services/transfers/") && !config.heroAction;
+  // Route pages (Nice Airport to a destination) and town pages ("Private driver in <town>"): the main button opens the
+  // home's booking bar, and questions go to the contact page. The transfers hub and the other page families keep their
+  // buttons.
+  const isTown = familyPath.startsWith("/private-driver/");
+  const isRoute = (familyPath.startsWith("/our-services/transfers/") || isTown) && !config.heroAction;
   const prices = servicePrices(familyPath, config.locale === "fr" ? { url: config.path } : undefined);
   // The page's Service block: with its offers when it shows a price line, else only its service and place.
   const serviceSchema = prices?.schema ?? placeService(familyPath, config.locale === "fr" ? { url: config.path } : undefined);
@@ -405,7 +432,7 @@ export default function ServicePageTemplate({ config }: { config: ServicePageCon
   // The closing banner's photo, by page family (dusk art direction of the banners, 21 Oct 2026).
   const ctaPhoto = config.ctaPhoto
     ? config.ctaPhoto
-    : familyPath.startsWith("/our-services/transfers")
+    : familyPath.startsWith("/our-services/transfers") || isTown
     ? "/assets/images/banners/svc-transfers.jpg"
     : familyPath.startsWith("/our-services/hourly-chauffeur")
       ? "/assets/images/banners/svc-hourly.jpg"
@@ -470,7 +497,7 @@ export default function ServicePageTemplate({ config }: { config: ServicePageCon
             intro={words.pricesIntro}
           />
           <div className="mt-8">
-            <RoutePrices cityId={priceCity.id} path={config.path} locale={config.locale} />
+            <RoutePrices cityId={priceCity.id} path={config.path} locale={config.locale} withMarkup={!isTown} />
           </div>
         </AntiSection>
       ),

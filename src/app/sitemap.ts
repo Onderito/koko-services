@@ -19,6 +19,7 @@ import {
   yachtTransfersPage,
 } from "./data/service-pages";
 import { frenchServicePages } from "./data/service-pages-fr";
+import { townPages } from "./data/town-pages";
 import { englishTwin, frenchTwin } from "./data/i18n/addresses";
 
 // The French home, once it is live (data/i18n/addresses.ts).
@@ -48,6 +49,7 @@ const staticRoutes = [
   ...Object.values(chauffeurTourPages).map((page) => page.path),
   ...Object.values(yachtTransferPages).map((page) => page.path),
   ...Object.values(eventPages).map((page) => page.path),
+  ...Object.values(townPages).map((page) => page.path),
   ...(frenchHome ? [frenchHome] : []),
   ...Object.values(frenchServicePages).map((page) => page.path),
 ];
