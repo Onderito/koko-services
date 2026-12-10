@@ -160,4 +160,146 @@ export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     },
     bookingReasons: true,
   },
+  "chauffeur-prive-a-cannes": {
+    slug: "chauffeur-prive-a-cannes",
+    path: "/fr/chauffeur-prive-a-cannes",
+    enPath: townPages.cannes.path,
+    locale: "fr",
+    metadata: {
+      title: "Chauffeur privé à Cannes | Kokolimo",
+      description: `Chauffeur privé à Cannes. Aéroport de Nice dès ${eur(E_CLASS.prices.cannes.transfer)}, à l'heure dès ${eur(E_CLASS.prices.cannes.hourly)}. Hôtels de la Croisette, port Canto, Festival de Cannes. Mercedes, 24 h/24.`,
+      keywords: [
+        "chauffeur privé Cannes",
+        "chauffeur Cannes",
+        "transfert aéroport Nice Cannes chauffeur",
+        "chauffeur Festival de Cannes",
+        "chauffeur à l'heure Cannes",
+      ],
+    },
+    serviceLabel: "Cannes",
+    heroTitle: "Chauffeur privé à Cannes",
+    heroDescription:
+      "Cannes est à 30 minutes environ de l'aéroport Nice Côte d'Azur. Nous vous accueillons aux arrivées et vous conduisons sur la Croisette, au Palais des Festivals ou sur le quai de votre yacht. Pendant un festival ou un congrès, le même chauffeur peut rester avec vous toute la journée.",
+    heroImageSrc: townPages.cannes.heroImageSrc,
+    heroImageAlt: "Service de chauffeur privé sur la Croisette à Cannes",
+    introTitle: "Votre chauffeur à Cannes, de l'aéroport à la Croisette",
+    introDescription:
+      "La plupart de nos clients atterrissent à Nice Côte d'Azur et séjournent sur la Croisette ou sur les hauteurs de Cannes. Nous assurons le trajet depuis l'aéroport, restons avec vous à l'heure pour vos rendez-vous et vos dîners, vous emmenons en excursion et vous conduisons jusqu'à votre yacht.",
+    panels: [
+      {
+        title: "De l'aéroport de Nice à Cannes",
+        text: `Votre chauffeur suit votre vol, vous attend dans le hall des arrivées, puis prend l'autoroute vers l'ouest. Vous arrivez sur la Croisette en 30 minutes environ quand la route est dégagée. Un [transfert de l'aéroport de Nice à Cannes](${frLink("/our-services/transfers/cannes-airport-transfer")}) coûte à partir de ${eur(E_CLASS.prices.cannes.transfer)} en Mercedes Classe E, avec une heure d'attente incluse.`,
+        theme: "dark",
+      },
+      {
+        title: "Un chauffeur à l'heure à Cannes",
+        text: `Un [chauffeur à l'heure à Cannes](${frLink("/our-services/hourly-chauffeur/cannes")}) coûte ${eur(E_CLASS.prices.cannes.hourly)} de l'heure, ou ${eur(E_CLASS.prices.cannes.fullDay)} la journée. Il vous suit pendant une journée de congrès au Palais, un dîner au Suquet ou du shopping sur la Croisette. La voiture attend tout près, et vous ne faites jamais la queue pour un taxi.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Une journée à Cannes avec un chauffeur",
+      paragraphs: [
+        "Cannes s'étire le long de sa baie, avec le Vieux-Port et la vieille ville du Suquet d'un côté, et le port Pierre Canto de l'autre. La Croisette les relie, et elle se remplit vite en saison. Votre chauffeur vous dépose à la porte du Carlton, du Martinez ou du Majestic, face au Palais des Festivals. Quand vous êtes prêt, un appel suffit pour qu'il revienne.",
+        `Cannes est aussi une ville de yachts. Nous accueillons les passagers sur le quai du Vieux-Port et au port Pierre Canto, où accostent souvent les plus grands yachts. Un [transfert yacht à Cannes](${frLink("/our-services/yacht-transfers/cannes")}) depuis l'aéroport de Nice prend environ 30 minutes. Les bateaux pour les îles de Lérins partent du vieux port, et nous pouvons vous attendre à votre retour.`,
+        `L'année à Cannes suit ses événements. Le [Festival de Cannes](${frLink("/our-services/events/cannes-film-festival")}) remplit la Croisette pendant deux semaines chaque mois de mai, et les Cannes Lions arrivent en juin. Le Cannes Yachting Festival occupe le port en septembre. Les rues autour du Palais ferment à ces dates, alors nous prévoyons chaque prise en charge en fonction des fermetures.`,
+        `Beaucoup de clients séjournent hors du centre. Nous venons vous chercher à Mougins, au Cannet, à Mandelieu ou à Théoule. Une [excursion privée au départ de Cannes](${frLink("/our-services/private-tours/cannes")}) vous emmène pour la journée à Antibes, à Saint-Paul-de-Vence ou au cap d'Antibes. Nous pouvons aussi vous conduire ensuite à Nice, à Monaco ou à [Saint-Tropez](${frLink("/our-services/transfers/saint-tropez-transfer")}).`,
+      ],
+    },
+    practicalTitle: "Où nous vous prenons en charge à Cannes",
+    practicalDescription: "La plupart de ces adresses sont sur la Croisette ou tout près, à 30 minutes environ de l'aéroport de Nice quand la route est dégagée.",
+    practicalDetails: [
+      { title: "Les hôtels de la Croisette", text: "Nous vous prenons en charge à l'entrée principale du Carlton, du Martinez, du Majestic ou de tout hôtel de la Croisette." },
+      { title: "Le Palais des Festivals", text: "Nous vous déposons aussi près du Palais que les fermetures du jour le permettent, pour un congrès, une projection ou le tapis rouge." },
+      { title: "Le Vieux-Port et le Suquet", text: "Nous vous accueillons sur le quai du vieux port, juste en dessous de la vieille ville et de ses restaurants." },
+      { title: "Le port Pierre Canto", text: "Les plus grands yachts y accostent, au bout de la Croisette. Nous vous attendons à l'entrée du port avec vos bagages." },
+      { title: "La gare de Cannes", text: "Nous vous attendons à la gare de Cannes, en centre-ville, à quelques minutes de la Croisette." },
+      { title: "Mougins et les hauteurs", text: "Nous vous prenons en charge à votre villa ou à votre hôtel de Mougins, du Cannet ou des hauteurs de la baie." },
+    ],
+    audienceTitle: "Ils réservent",
+    audienceAccent: "un chauffeur à Cannes",
+    audienceDescription: "Les semaines de festival, les congrès et les séjours d'été se passent mieux avec un chauffeur qui connaît les fermetures.",
+    audienceCards: [
+      {
+        title: "Congrès et festivals",
+        text: "Vous passez la journée au Palais, du MIPIM en mars aux Cannes Lions en juin. Votre chauffeur attend tout près et vous conduit au dîner après la dernière séance.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Icône des congrès et des festivals",
+      },
+      {
+        title: "Familles et groupes",
+        text: `La Classe V accueille jusqu'à ${V_CLASS.passengers} passagers avec leurs bagages. Elle emmène toute la famille de l'aéroport de Nice à une villa sur les hauteurs, en un seul trajet.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Icône des familles et des groupes",
+      },
+      {
+        title: "Propriétaires et invités de yachts",
+        text: "Nous vous conduisons de l'aéroport au quai du Vieux-Port ou du port Pierre Canto, et nous portons les bagages jusqu'à la passerelle.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Icône des yachts",
+      },
+    ],
+    localLinksTitle: "Nos services à Cannes",
+    localLinksDescription: "Chaque service a sa page, avec ses prix et ses détails.",
+    localLinks: [
+      {
+        href: frLink("/our-services/transfers/cannes-airport-transfer"),
+        label: "Transfert de l'aéroport de Nice à Cannes",
+        description: `Aller simple dès ${eur(E_CLASS.prices.cannes.transfer)}. Le trajet dure 30 minutes environ, et nous vous accueillons aux arrivées.`,
+      },
+      {
+        href: frLink("/our-services/hourly-chauffeur/cannes"),
+        label: "Chauffeur privé à l'heure à Cannes",
+        description: `Dès ${eur(E_CLASS.prices.cannes.hourly)} de l'heure ou ${eur(E_CLASS.prices.cannes.fullDay)} la journée, avec le même chauffeur.`,
+      },
+      {
+        href: frLink("/our-services/private-tours/cannes"),
+        label: "Excursions privées au départ de Cannes",
+        description: "Des journées à Antibes, à Saint-Paul-de-Vence et au cap d'Antibes.",
+      },
+      {
+        href: frLink("/our-services/yacht-transfers/cannes"),
+        label: "Transfert yacht à Cannes",
+        description: "De l'aéroport de Nice au Vieux-Port ou au port Pierre Canto.",
+      },
+      {
+        href: frLink("/our-services/events/cannes-film-festival"),
+        label: "Chauffeur pour le Festival de Cannes",
+        description: "Chaque mois de mai, nous organisons vos journées autour des fermetures de la Croisette.",
+      },
+    ],
+    faq: [
+      {
+        question: "Combien coûte un chauffeur privé de l'aéroport de Nice à Cannes ?",
+        answer: `Le prix commence à ${eur(E_CLASS.prices.cannes.transfer)} l'aller simple en Mercedes Classe E. Comptez ${eur(V_CLASS.prices.cannes.transfer)} en Classe V, ${eur(S_CLASS.prices.cannes.transfer)} en Classe S et ${eur(MAYBACH.prices.cannes.transfer)} en Maybach. Une heure d'attente aux arrivées est incluse, et nous confirmons le prix par écrit avant la réservation.`,
+      },
+      {
+        question: "Combien de temps dure le trajet de l'aéroport de Nice à Cannes ?",
+        answer: "Comptez 30 minutes environ par l'autoroute quand la route est dégagée. Pendant les festivals et les soirs d'été, prévoyez plus de temps. Votre chauffeur surveille la circulation et choisit le meilleur itinéraire.",
+      },
+      {
+        question: "Puis-je garder mon chauffeur toute la journée à Cannes ?",
+        answer: `Oui. Le prix est de ${eur(E_CLASS.prices.cannes.hourly)} de l'heure en Mercedes Classe E, pour quatre heures au minimum, ou de ${eur(E_CLASS.prices.cannes.fullDay)} pour une journée de huit heures. Votre chauffeur attend entre vos rendez-vous, vos déjeuners et vos dîners.`,
+      },
+      {
+        question: "Travaillez-vous pendant le Festival de Cannes ?",
+        answer: "Oui. Le festival dure deux semaines chaque mois de mai. Nous prévoyons chaque prise en charge en fonction des fermetures autour du Palais, et beaucoup de clients gardent le même chauffeur du matin au soir.",
+      },
+      {
+        question: "Accueillez-vous les jets privés à l'aéroport de Cannes-Mandelieu ?",
+        answer: "Oui. L'aéroport de Cannes-Mandelieu, juste à l'ouest de Cannes, reçoit les jets d'affaires. Nous vous accueillons à l'arrivée et vous donnons le prix du trajet à la réservation.",
+      },
+      {
+        question: "Quelle voiture choisir pour notre groupe à Cannes ?",
+        answer: `La Classe E et la Classe S accueillent jusqu'à ${E_CLASS.passengers} passagers. La Classe V accueille jusqu'à ${V_CLASS.passengers} passagers avec leurs bagages, ce qui convient aux familles et aux équipes de festival. La Maybach est réservée aux grandes soirées.`,
+      },
+    ],
+    cta: {
+      title: "Réservez votre chauffeur privé à Cannes",
+      description: "Indiquez-nous votre vol ou votre train et votre adresse à Cannes. Nous confirmons la voiture et le prix fixe avant la réservation.",
+      buttonText: "Obtenir mon devis",
+      buttonHref: "/fr#book",
+    },
+    bookingReasons: true,
+  },
 });

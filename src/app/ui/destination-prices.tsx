@@ -23,6 +23,7 @@ export const CITY_PAGE: Record<string, string> = {
 /** The "Private driver in <town>" pages (data/town-pages.ts) of a price-table town: they show its table too. */
 const TOWN_PAGE: Record<string, string> = {
   monaco: "/private-driver/monaco",
+  cannes: "/private-driver/cannes",
 };
 
 export const cityForPage = (path: string) => cities.find(c => CITY_PAGE[c.id] === path || TOWN_PAGE[c.id] === path);

@@ -171,4 +171,152 @@ export const townPages: Record<string, ServicePageConfig> = {
     },
     bookingReasons: true,
   },
+  cannes: {
+    slug: "cannes",
+    path: "/private-driver/cannes",
+    metadata: {
+      title: "Private Driver in Cannes | Kokolimo",
+      description: `Private driver in Cannes. Nice Airport from ${eur(E_CLASS.prices.cannes.transfer)}, by the hour from ${eur(E_CLASS.prices.cannes.hourly)}. Croisette hotels, Port Canto, Film Festival. Mercedes, 24/7.`,
+      keywords: [
+        "private driver Cannes",
+        "private chauffeur Cannes",
+        "chauffeur service Cannes",
+        "Nice Airport to Cannes private driver",
+        "driver Cannes Film Festival",
+      ],
+    },
+    serviceLabel: "Cannes",
+    heroTitle: "Private Driver in Cannes",
+    heroDescription:
+      "Cannes is about 30 minutes from Nice Côte d'Azur Airport. We meet you in arrivals and drive you to the Croisette, the Palais des Festivals or the quay where your yacht waits. During a festival or a congress, the same driver can stay with you all day.",
+    heroImageSrc: "/assets/images/services/cannes-transfer.webp",
+    heroImageAlt: "Private driver service on the Croisette in Cannes",
+    introTitle: "Your driver in Cannes, from the airport to the Croisette",
+    introDescription:
+      "Most of our guests land at Nice Côte d'Azur and stay on the Croisette or in the hills above Cannes. We drive the airport run, stay with you by the hour for meetings and dinners, take you on day tours and bring you to your yacht.",
+    panels: [
+      {
+        title: "From Nice Airport to Cannes",
+        text: `Your driver follows your flight and meets you in the arrivals hall, then takes the motorway west. You reach the Croisette in about 30 minutes when the roads are clear. In a Mercedes E-Class, a [Nice Airport to Cannes transfer](/our-services/transfers/cannes-airport-transfer) starts at ${eur(E_CLASS.prices.cannes.transfer)}, including the first hour of waiting.`,
+        theme: "dark",
+      },
+      {
+        title: "A driver by the hour in Cannes",
+        text: `Book a [driver by the hour in Cannes](/our-services/hourly-chauffeur/cannes) from ${eur(E_CLASS.prices.cannes.hourly)} an hour, or ${eur(E_CLASS.prices.cannes.fullDay)} for a full day. It works well for congress days at the Palais, dinners in Le Suquet and shopping on the Croisette. Your car waits close by, so you never queue for a taxi.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "How a day in Cannes works with a driver",
+      paragraphs: [
+        "Cannes runs along its bay, with the Vieux Port and the old town of Le Suquet at one end and Port Pierre Canto at the other. The Croisette links them, and it fills up fast in season. Your driver drops you at the door of the [Carlton](/blog/carlton-cannes-transfer), the [Martinez](/blog/hotel-martinez-cannes-transfer) or the Majestic, opposite the Palais des Festivals. When you are ready, one call brings the car back.",
+        "Cannes is also a yachting town. We meet guests on the quay at the [Vieux Port](/blog/cannes-vieux-port-yacht-transfer) and at Port Pierre Canto, where larger yachts often berth. From Nice Airport, a [yacht transfer in Cannes](/our-services/yacht-transfers/cannes) takes about 30 minutes. Boats to the Lérins Islands leave from the old harbour, and we can wait for you when you come back.",
+        "Big events fill the Cannes calendar. The [Cannes Film Festival](/our-services/events/cannes-film-festival) fills the Croisette for two weeks each May, and [Cannes Lions](/blog/cannes-lions-chauffeur) comes in June. The [Cannes Yachting Festival](/blog/cannes-yachting-festival-transfers) takes over the harbour in September. Roads close around the Palais on those dates, so we plan each pickup around the closures.",
+        "Many guests stay outside the town centre. We pick you up in [Mougins](/blog/nice-airport-to-mougins), Le Cannet, Mandelieu or Théoule. A [private tour from Cannes](/our-services/private-tours/cannes) takes you to Antibes, Saint-Paul-de-Vence or the Cap d'Antibes for the day. We can also drive you on to Nice, Monaco or [Saint-Tropez](/our-services/transfers/saint-tropez-transfer).",
+      ],
+    },
+    practicalTitle: "Where we pick you up in Cannes",
+    practicalDescription: "Most of these places are on or near the Croisette, about 30 minutes from Nice Airport in clear traffic.",
+    practicalDetails: [
+      { title: "The Croisette hotels", text: "Your driver waits at the main entrance of the Carlton, the Martinez, the Majestic or any other hotel on the Croisette." },
+      { title: "The Palais des Festivals", text: "We drop you as close to the Palais as the day's road closures allow, for a congress, a screening or the red carpet." },
+      { title: "The Vieux Port and Le Suquet", text: "We meet you on the quay of the old harbour, just below the old town and its restaurants." },
+      { title: "Port Pierre Canto", text: "Larger yachts berth here, at the far end of the Croisette. We meet you at the marina entrance with your luggage." },
+      { title: "Cannes station", text: "We meet your train at Cannes station, in the town centre, a few minutes from the Croisette." },
+      { title: "Mougins and the hills", text: "We pick you up at your villa or hotel in Mougins, Le Cannet or the hills above the bay." },
+    ],
+    audienceTitle: "Who books",
+    audienceAccent: "a driver in Cannes",
+    audienceDescription: "Festival weeks, congresses and summer stays all work better with one driver who knows the closures.",
+    audienceCards: [
+      {
+        title: "Congress and festival guests",
+        text: "You spend the day at the Palais, from MIPIM in March to Cannes Lions in June. Your driver waits nearby and takes you to dinner after the last session.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Congress and festival icon",
+      },
+      {
+        title: "Families and groups",
+        text: `The V-Class seats up to ${V_CLASS.passengers} passengers with their luggage. It takes the whole family from Nice Airport to a villa in the hills in one trip.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Families and groups icon",
+      },
+      {
+        title: "Yacht owners and guests",
+        text: "We drive you from the airport to the quay at the Vieux Port or Port Pierre Canto, and we carry the luggage to the gangway.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Yacht guests icon",
+      },
+    ],
+    localLinksTitle: "Our Cannes services",
+    localLinksDescription: "Each service has its own page, with its prices and details.",
+    localLinks: [
+      {
+        href: "/our-services/transfers/cannes-airport-transfer",
+        label: "Nice Airport to Cannes transfer",
+        description: `One way from ${eur(E_CLASS.prices.cannes.transfer)}. The drive takes about 30 minutes, and we meet you in arrivals.`,
+      },
+      {
+        href: "/our-services/hourly-chauffeur/cannes",
+        label: "Hourly chauffeur in Cannes",
+        description: `From ${eur(E_CLASS.prices.cannes.hourly)} an hour or ${eur(E_CLASS.prices.cannes.fullDay)} a day, with the same driver all day.`,
+      },
+      {
+        href: "/our-services/private-tours/cannes",
+        label: "Private tours from Cannes",
+        description: "Day trips to Antibes, Saint-Paul-de-Vence and the Cap d'Antibes.",
+      },
+      {
+        href: "/our-services/yacht-transfers/cannes",
+        label: "Yacht transfer in Cannes",
+        description: "From Nice Airport to the Vieux Port or Port Pierre Canto.",
+      },
+      {
+        href: "/our-services/events/cannes-film-festival",
+        label: "Cannes Film Festival chauffeur",
+        description: "Every May, we plan your days around the Croisette closures.",
+      },
+    ],
+    relatedGuidesTitle: "Our drivers' guides to Cannes",
+    relatedGuidesDescription: "Our drivers wrote these guides to the airport route, the town and its summer evenings.",
+    relatedGuides: [
+      { href: "/blog/nice-airport-to-cannes", label: "Nice Airport to Cannes Transfer Guide", description: "The times, routes and prices from the airport to Cannes." },
+      { href: "/blog/best-things-to-do-in-cannes", label: "Best Things to Do in Cannes", description: "The Croisette, Le Suquet, the Lérins Islands and the festivals." },
+      { href: "/blog/private-chauffeur-cannes", label: "Private Chauffeur in Cannes: Rates and Tips", description: "What a chauffeur costs in Cannes and how to plan festival days." },
+      { href: "/blog/cannes-fireworks-festival", label: "Cannes Fireworks Festival", description: "The summer fireworks over the bay of Cannes, and how to get there with a driver." },
+    ],
+    faq: [
+      {
+        question: "How much is a private driver from Nice Airport to Cannes?",
+        answer: `It starts at ${eur(E_CLASS.prices.cannes.transfer)} one way in a Mercedes E-Class. A V-Class costs ${eur(V_CLASS.prices.cannes.transfer)}, an S-Class ${eur(S_CLASS.prices.cannes.transfer)} and a Maybach ${eur(MAYBACH.prices.cannes.transfer)}. One hour of waiting at arrivals is included, and we confirm the price in writing before you book.`,
+      },
+      {
+        question: "How long does the drive from Nice Airport to Cannes take?",
+        answer: "It takes about 30 minutes on the motorway when the roads are clear. In festival weeks and on summer evenings, allow more time. Your driver watches the traffic and picks the best route.",
+      },
+      {
+        question: "Can I keep my driver for the whole day in Cannes?",
+        answer: `Yes. It costs ${eur(E_CLASS.prices.cannes.hourly)} an hour in a Mercedes E-Class, for four hours or more, or ${eur(E_CLASS.prices.cannes.fullDay)} for a full day of eight hours. Your driver waits for you between meetings, lunches and dinners.`,
+      },
+      {
+        question: "Do you drive during the Cannes Film Festival?",
+        answer: "Yes. The festival runs for two weeks each May. We plan each pickup around the closures near the Palais, and many guests keep the same driver from morning to night.",
+      },
+      {
+        question: "Can you meet my private jet at Cannes-Mandelieu airport?",
+        answer: "Yes. Cannes-Mandelieu, just west of Cannes, handles business jets. We meet you when you land and give you the price when you book.",
+      },
+      {
+        question: "Which car fits our group in Cannes?",
+        answer: `The E-Class and the S-Class each take up to ${E_CLASS.passengers} passengers. The V-Class takes up to ${V_CLASS.passengers} passengers and their luggage, so it suits families and festival teams. The Maybach is for special evenings.`,
+      },
+    ],
+    cta: {
+      title: "Book your private driver in Cannes",
+      description: "Send us your flight or train and your address in Cannes. We confirm the car and the fixed price before you book.",
+      buttonText: "Get my quote",
+      buttonHref: "/#book",
+    },
+    bookingReasons: true,
+  },
 };
