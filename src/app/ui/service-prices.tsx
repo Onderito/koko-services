@@ -53,6 +53,8 @@ const PAGES: Record<string, Page> = {
   "/private-driver/monaco": { kind: "town", service: "Private driver", area: "Monaco", city: "monaco" },
   "/private-driver/cannes": { kind: "town", service: "Private driver", area: "Cannes", city: "cannes" },
   "/private-driver/saint-tropez": { kind: "town", service: "Private driver", area: "Saint-Tropez", city: "st-tropez" },
+  "/private-driver/saint-jean-cap-ferrat": { kind: "town", service: "Private driver", area: "Saint-Jean-Cap-Ferrat", route: "cap-ferrat" },
+  "/private-driver/nice": { kind: "town", service: "Private driver", area: "Nice", city: "nice" },
 };
 
 // The hourly and full-day rates are the same in every area, so they are read from one area of the price list.
@@ -166,6 +168,8 @@ const SERVICE_FR: Record<string, string> = {
   "/private-driver/monaco": "Chauffeur privé",
   "/private-driver/cannes": "Chauffeur privé",
   "/private-driver/saint-tropez": "Chauffeur privé",
+  "/private-driver/saint-jean-cap-ferrat": "Chauffeur privé",
+  "/private-driver/nice": "Chauffeur privé",
 };
 const areaFr = (area: string) => (area === "French Riviera" ? "Côte d'Azur" : area);
 const eurFr = (n: number) => `${n.toLocaleString("fr-FR")} €`;

@@ -5,7 +5,7 @@
 // words that name another page ("[words](/path)" in the panels, story and pickup places). Rendered at
 // /private-driver/<town> by the service page template; the French twins are in data/fr/towns.ts.
 
-import { startingPrices, vehicles } from "./vehicles";
+import { routeStartingPrices, startingPrices, vehicles } from "./vehicles";
 import type { ServicePageConfig } from "./service-pages";
 
 const eur = (n: number) => `€${n.toLocaleString("en-GB")}`;
@@ -16,6 +16,8 @@ const S_CLASS = car("mercedes-s");
 const MAYBACH = car("mercedes-maybach");
 const HOURLY = startingPrices.hourly;
 const FULL_DAY = startingPrices.fullDay;
+// Cap-Ferrat has route prices for the E-Class and the V-Class only.
+const capFerrat = (vehicleId: string) => routeStartingPrices["cap-ferrat"].prices.find(p => p.vehicleId === vehicleId)!.transfer;
 
 export const townPages: Record<string, ServicePageConfig> = {
   monaco: {
@@ -457,6 +459,297 @@ export const townPages: Record<string, ServicePageConfig> = {
     cta: {
       title: "Book your private driver in Saint-Tropez",
       description: "Send us your flight and your address in Saint-Tropez. We confirm the car, the route and the fixed price before you book.",
+      buttonText: "Get my quote",
+      buttonHref: "/#book",
+    },
+    bookingReasons: true,
+  },
+  "saint-jean-cap-ferrat": {
+    slug: "saint-jean-cap-ferrat",
+    path: "/private-driver/saint-jean-cap-ferrat",
+    metadata: {
+      title: "Private Driver in Saint-Jean-Cap-Ferrat | Kokolimo",
+      description: `Private driver in Saint-Jean-Cap-Ferrat. Nice Airport from ${eur(capFerrat("mercedes-e"))}, by the hour from ${eur(HOURLY)}. Villas, the Grand-Hôtel, the port of Saint-Jean. Mercedes, 24/7.`,
+      keywords: [
+        "private driver Saint-Jean-Cap-Ferrat",
+        "private driver Cap Ferrat",
+        "private chauffeur Cap Ferrat",
+        "Nice Airport to Cap Ferrat private driver",
+        "chauffeur service Cap Ferrat",
+      ],
+    },
+    serviceLabel: "Cap-Ferrat",
+    heroTitle: "Private Driver in Saint-Jean-Cap-Ferrat",
+    heroDescription:
+      "Saint-Jean-Cap-Ferrat is about 25 minutes east of Nice Côte d'Azur Airport, past Villefranche. The peninsula is quiet and residential, with gated villas, a few hotels and yachts at anchor in its bays. We drive you to the door and keep your arrival discreet.",
+    heroImageSrc: "/assets/images/services/saint-jean-cap-ferrat-transfer.webp",
+    heroImageAlt: "Private driver service on the Cap-Ferrat peninsula",
+    introTitle: "A discreet driver on the Cap-Ferrat peninsula",
+    introDescription:
+      "Most of our Cap-Ferrat guests stay in a private villa or at one of the peninsula's hotels. We meet you at the airport and drive you along the coast. Then we stay with you by the hour for lunch in Beaulieu, dinner in Villefranche or a day in Monaco.",
+    panels: [
+      {
+        title: "From Nice Airport to Cap-Ferrat",
+        text: `The drive takes about 25 minutes along the coast, past Villefranche. Your driver meets you in arrivals and carries your luggage to the car. In a Mercedes E-Class, a [Nice Airport to Cap-Ferrat transfer](/our-services/transfers/saint-jean-cap-ferrat-transfer) starts at ${eur(capFerrat("mercedes-e"))}. A V-Class for up to ${V_CLASS.passengers} passengers costs ${eur(capFerrat("mercedes-v"))}.`,
+        theme: "dark",
+      },
+      {
+        title: "A driver by the hour from Cap-Ferrat",
+        text: `Monaco, Èze and Nice are all close to the peninsula. A [chauffeur by the hour](/our-services/hourly-chauffeur) costs from ${eur(HOURLY)} an hour, or ${eur(FULL_DAY)} for a full day. Your driver waits while you have lunch, shop or visit, then takes you home.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Getting around Cap-Ferrat",
+      paragraphs: [
+        "The roads on the peninsula are narrow, and there is very little parking. Most villas sit behind gates, often at the end of a quiet lane. Your driver knows the way and pulls up at your gate, so you never wait at the roadside.",
+        "We pick you up at the Grand-Hôtel du Cap-Ferrat, at La Voile d'Or above the little port of Saint-Jean, or at your villa. The Villa Ephrussi de Rothschild and its gardens are a few minutes away. Our [guide to the drive from Nice Airport to Cap-Ferrat](/blog/nice-airport-to-saint-jean-cap-ferrat) covers the route and the times.",
+        "Many yachts anchor in the bays around the peninsula, or in the deep bay of Villefranche next door. We drive you to the quay where your tender waits. Our [yacht transfers](/our-services/yacht-transfers) cover every port of the Riviera, from Monaco to Saint-Tropez.",
+        "Cap-Ferrat sits between Nice and Monaco. [Beaulieu-sur-Mer](/blog/beaulieu-sur-mer-guide) is next door, [Villefranche-sur-Mer](/our-services/transfers/villefranche-transfer) is on the other side of the bay, and [Èze](/our-services/transfers/eze-transfer) sits on the hill above. Monte-Carlo is a short drive east, and our [private driver in Monaco](/private-driver/monaco) can show you around for the day.",
+      ],
+    },
+    practicalTitle: "Where we pick you up on Cap-Ferrat",
+    practicalDescription: "The peninsula is small, and each of these places is about 25 minutes from Nice Airport.",
+    practicalDetails: [
+      { title: "The Grand-Hôtel du Cap-Ferrat", text: "We meet you at the hotel's entrance, above the sea." },
+      { title: "La Voile d'Or and the port of Saint-Jean", text: "We pick you up at the hotel or on the quay of the little port of Saint-Jean." },
+      { title: "Private villas", text: "We drive up to your gate and help with the luggage, wherever your villa is on the peninsula." },
+      { title: "The Villa Ephrussi de Rothschild", text: "We drop you at the villa for a visit of the house and gardens, and collect you when you are done." },
+      { title: "Paloma Beach", text: "We drop you close to the beach, a short walk from the port of Saint-Jean." },
+      { title: "Beaulieu-sur-Mer and Villefranche", text: "We also pick you up in the two towns on either side of the peninsula." },
+    ],
+    audienceTitle: "Who books",
+    audienceAccent: "a driver on Cap-Ferrat",
+    audienceDescription: "Guests on Cap-Ferrat want a quiet arrival and a driver who knows the lanes.",
+    audienceCards: [
+      {
+        title: "Villa owners and guests",
+        text: "You arrive at a private villa. Your driver meets you at the airport, drives you to the gate and comes back for your departure.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Villa guests icon",
+      },
+      {
+        title: "Families and groups",
+        text: `The V-Class takes up to ${V_CLASS.passengers} passengers and their luggage. From ${eur(capFerrat("mercedes-v"))}, it brings the whole family from Nice Airport in one car.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Families and groups icon",
+      },
+      {
+        title: "Hotel and yacht guests",
+        text: "We drive you to the Grand-Hôtel, to La Voile d'Or or to the quay where your tender waits.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Hotel and yacht guests icon",
+      },
+    ],
+    localLinksTitle: "Our services around Cap-Ferrat",
+    localLinksDescription: "Each service has its own page, with its prices and details.",
+    localLinks: [
+      {
+        href: "/our-services/transfers/saint-jean-cap-ferrat-transfer",
+        label: "Nice Airport to Cap-Ferrat transfer",
+        description: `One way from ${eur(capFerrat("mercedes-e"))}. The drive takes about 25 minutes along the coast.`,
+      },
+      {
+        href: "/our-services/transfers/villefranche-transfer",
+        label: "Nice Airport to Villefranche transfer",
+        description: "The town and its deep bay, next to the peninsula.",
+      },
+      {
+        href: "/our-services/transfers/eze-transfer",
+        label: "Nice Airport to Èze transfer",
+        description: "The hilltop village above Cap-Ferrat.",
+      },
+      {
+        href: "/our-services/hourly-chauffeur",
+        label: "Hourly chauffeur",
+        description: `From ${eur(HOURLY)} an hour or ${eur(FULL_DAY)} a day, with the same driver all day.`,
+      },
+      {
+        href: "/private-driver/monaco",
+        label: "Private driver in Monaco",
+        description: "A short drive east, for a day in Monte-Carlo.",
+      },
+    ],
+    relatedGuidesTitle: "Our drivers' guides to Cap-Ferrat and its neighbours",
+    relatedGuidesDescription: "Our drivers wrote these guides to the airport route and the towns around the peninsula.",
+    relatedGuides: [
+      { href: "/blog/nice-airport-to-saint-jean-cap-ferrat", label: "Nice Airport to Saint-Jean-Cap-Ferrat Guide", description: "The times, the route and the hotels of the peninsula." },
+      { href: "/blog/beaulieu-sur-mer-guide", label: "Beaulieu-sur-Mer Guide", description: "The town next to Cap-Ferrat, its villas and its seafront." },
+      { href: "/blog/villefranche-sur-mer-cruise-port-guide", label: "Villefranche-sur-Mer Cruise Port Guide", description: "The bay where cruise ships anchor and passengers come ashore by tender." },
+      { href: "/blog/villefranche-anchorage-yacht-transfer", label: "Villefranche Anchorage Yacht Transfer", description: "How we meet guests going out to a yacht in the bay." },
+    ],
+    faq: [
+      {
+        question: "How much is a private driver from Nice Airport to Cap-Ferrat?",
+        answer: `It starts at ${eur(capFerrat("mercedes-e"))} one way in a Mercedes E-Class, or ${eur(capFerrat("mercedes-v"))} in a V-Class for up to ${V_CLASS.passengers} passengers. One hour of waiting at arrivals is included, and we confirm the price in writing before you book.`,
+      },
+      {
+        question: "How long is the drive from Nice Airport to Cap-Ferrat?",
+        answer: "It takes about 25 minutes along the coast, past Villefranche. In summer traffic, allow a little more time.",
+      },
+      {
+        question: "Can you drive us right to our villa?",
+        answer: "Yes. We drive up to your gate, wherever your villa is on the peninsula, and help with the luggage.",
+      },
+      {
+        question: "Can I keep the driver for a whole day?",
+        answer: `Yes. It costs ${eur(HOURLY)} an hour in a Mercedes E-Class, for four hours or more, or ${eur(FULL_DAY)} for a full day of eight hours. Many guests use it for a day in Monaco or Èze.`,
+      },
+      {
+        question: "Do you take guests to yachts at anchor?",
+        answer: "Yes. We drive you to the quay where your tender waits, on Cap-Ferrat or in Villefranche.",
+      },
+      {
+        question: "Which car should we book for Cap-Ferrat?",
+        answer: `The E-Class takes up to ${E_CLASS.passengers} passengers, and the V-Class up to ${V_CLASS.passengers} with their luggage. Ask us if you would like the S-Class or the Maybach.`,
+      },
+    ],
+    cta: {
+      title: "Book your private driver on Cap-Ferrat",
+      description: "Send us your flight and the name of your villa or hotel. We confirm the car and the fixed price before you book.",
+      buttonText: "Get my quote",
+      buttonHref: "/#book",
+    },
+    bookingReasons: true,
+  },
+  nice: {
+    slug: "nice",
+    path: "/private-driver/nice",
+    metadata: {
+      title: "Private Driver in Nice | Kokolimo",
+      description: `Private driver in Nice. Airport to the city from ${eur(E_CLASS.prices.nice.transfer)}, by the hour from ${eur(E_CLASS.prices.nice.hourly)}. Promenade des Anglais hotels, the old town, day trips. Mercedes, 24/7.`,
+      keywords: [
+        "private driver Nice",
+        "private chauffeur Nice",
+        "chauffeur service Nice",
+        "Nice Airport private driver",
+        "driver in Nice France",
+      ],
+    },
+    serviceLabel: "Nice",
+    heroTitle: "Private Driver in Nice",
+    heroDescription:
+      "Nice Côte d'Azur Airport sits on the seafront, about 7 kilometres west of the city centre. Your driver meets you in arrivals and drives you along the Promenade des Anglais to your hotel or apartment. From there, the same driver can take you anywhere on the Riviera.",
+    heroImageSrc: "/assets/images/services/nice-transfer.jpeg",
+    heroImageAlt: "Private driver service on the Promenade des Anglais in Nice",
+    introTitle: "Your private driver in Nice, from the airport to the old town",
+    introDescription:
+      "Nice is the gateway to the Riviera, and most of our trips start here. We drive the short run from the airport, stay with you by the hour in town, take you on day trips along the coast and meet late flights.",
+    panels: [
+      {
+        title: "From Nice Airport to your hotel",
+        text: `The drive into Nice is about 7 kilometres along the seafront. Outside rush hour, it usually takes 15 to 20 minutes. Your driver tracks your flight and waits in the arrivals hall of Terminal 1 or 2. In a Mercedes E-Class, a [Nice Airport transfer](/our-services/transfers/nice-airport-transfer) to the city starts at ${eur(E_CLASS.prices.nice.transfer)}, including the first hour of waiting.`,
+        theme: "dark",
+      },
+      {
+        title: "A driver by the hour in Nice",
+        text: `A [driver by the hour in Nice](/our-services/hourly-chauffeur/nice) costs from ${eur(E_CLASS.prices.nice.hourly)} an hour, or ${eur(E_CLASS.prices.nice.fullDay)} for a full day. It works well for meetings, shopping on the Avenue Jean Médecin and dinners in the old town. Your driver waits nearby between stops.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "A day in Nice with a driver",
+      paragraphs: [
+        "Most of Nice's grand hotels line the Promenade des Anglais. We drop you at the door of the [Hôtel Negresco](/blog/hotel-negresco-nice-transfer), with its pink dome, or at any hotel on the seafront. Parking is hard to find in the centre, so your driver waits nearby or comes back when you call.",
+        "The old town, Vieux-Nice, is a maze of narrow lanes, and most of it is closed to cars. We drop you at its edge, near the Cours Saleya and [its markets](/blog/french-riviera-markets), and pick you up there after lunch. Port Lympia, the harbour, is a short walk to the east.",
+        "Nice has its own big dates. The [Nice Carnival](/blog/nice-carnival-guide) fills the city in February, and the [Nice Jazz Festival](/blog/nice-jazz-festival-guide) comes in July. We plan each pickup around the closed streets, and our guide to [getting around Nice](/blog/getting-around-nice) explains the trams and the traffic.",
+        "Many guests use Nice as a base. A [private tour from Nice](/our-services/private-tours/nice) takes you to Èze and [Monaco](/private-driver/monaco), or to Saint-Paul-de-Vence, for the day. We also drive you to [Cannes](/private-driver/cannes) and along the whole coast. If you land late, read our guide to a [late-night arrival](/blog/nice-airport-late-night-arrival-transfer).",
+      ],
+    },
+    practicalTitle: "Where we pick you up in Nice",
+    practicalDescription: "Nice is compact, and each of these places is a short drive from the airport.",
+    practicalDetails: [
+      { title: "Nice Côte d'Azur Airport", text: "We meet you in the arrivals hall of Terminal 1 or 2, with your name on a sign. Our [terminals guide](/blog/nice-cote-dazur-airport-terminals-guide) explains both." },
+      { title: "The Promenade des Anglais", text: "We pick you up at the Negresco or at any hotel along the seafront." },
+      { title: "Vieux-Nice and the Cours Saleya", text: "We meet you at the edge of the old town, where cars can still stop." },
+      { title: "Port Lympia", text: "We meet you at the harbour when you arrive by yacht or by ferry." },
+      { title: "Nice-Ville station", text: "We meet your train at the main station, in the city centre." },
+      { title: "The hills above Nice", text: "We pick you up at villas and residences on the hills around the city." },
+    ],
+    audienceTitle: "Who books",
+    audienceAccent: "a driver in Nice",
+    audienceDescription: "Most Riviera trips begin in Nice, and a driver makes the first hour of the stay easy.",
+    audienceCards: [
+      {
+        title: "Late and early flights",
+        text: "Your flight lands at midnight or leaves at dawn. Your driver is there, and we follow the flight if the time changes.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Late flights icon",
+      },
+      {
+        title: "Families and groups",
+        text: `The V-Class takes up to ${V_CLASS.passengers} passengers and their luggage. From the airport to the city, it costs from ${eur(V_CLASS.prices.nice.transfer)}.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Families and groups icon",
+      },
+      {
+        title: "Business visitors",
+        text: "You have meetings in the city or at Sophia Antipolis. One driver takes you everywhere and back to the airport.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Business visitors icon",
+      },
+    ],
+    localLinksTitle: "Our Nice services",
+    localLinksDescription: "Each service has its own page, with its prices and details.",
+    localLinks: [
+      {
+        href: "/our-services/transfers/nice-airport-transfer",
+        label: "Nice Airport transfer",
+        description: `To the city from ${eur(E_CLASS.prices.nice.transfer)}, with meet and greet in arrivals.`,
+      },
+      {
+        href: "/our-services/hourly-chauffeur/nice",
+        label: "Hourly chauffeur in Nice",
+        description: `From ${eur(E_CLASS.prices.nice.hourly)} an hour or ${eur(E_CLASS.prices.nice.fullDay)} a day, with the same driver all day.`,
+      },
+      {
+        href: "/our-services/private-tours/nice",
+        label: "Private tours from Nice",
+        description: "Èze and Monaco, Saint-Paul-de-Vence and the coast.",
+      },
+      {
+        href: "/our-services/yacht-transfers/nice-airport",
+        label: "Yacht transfers from Nice Airport",
+        description: "From your flight to the quay of any Riviera port.",
+      },
+    ],
+    relatedGuidesTitle: "Our drivers' guides to Nice",
+    relatedGuidesDescription: "Our drivers wrote these guides to the airport, the city and the time between flights.",
+    relatedGuides: [
+      { href: "/blog/getting-around-nice", label: "How to Get Around Nice", description: "How the trams, the taxis and the traffic work in Nice." },
+      { href: "/blog/best-things-to-do-in-nice", label: "Best Things to Do in Nice", description: "The Promenade des Anglais, the old town and the markets." },
+      { href: "/blog/nice-airport-layover-guide", label: "Nice Airport Layover Guide", description: "What you can see in Nice between two flights." },
+      { href: "/blog/airport-meet-and-greet-explained", label: "Airport Meet and Greet Explained", description: "How your driver meets you in arrivals." },
+    ],
+    faq: [
+      {
+        question: "How much is a private driver from Nice Airport to the city?",
+        answer: `It starts at ${eur(E_CLASS.prices.nice.transfer)} one way in a Mercedes E-Class. A V-Class costs ${eur(V_CLASS.prices.nice.transfer)}, an S-Class ${eur(S_CLASS.prices.nice.transfer)} and a Maybach ${eur(MAYBACH.prices.nice.transfer)}. One hour of waiting at arrivals is included, and we confirm the price in writing before you book.`,
+      },
+      {
+        question: "How long is the drive from the airport to the centre of Nice?",
+        answer: "It is about 7 kilometres along the seafront. Outside rush hour, it usually takes 15 to 20 minutes.",
+      },
+      {
+        question: "Can I book a driver for a whole day in Nice?",
+        answer: `Yes. It costs ${eur(E_CLASS.prices.nice.hourly)} an hour in a Mercedes E-Class, for four hours or more, or ${eur(E_CLASS.prices.nice.fullDay)} for a full day of eight hours. Your driver waits for you between meetings, shops and restaurants.`,
+      },
+      {
+        question: "Do you meet late-night flights?",
+        answer: "Yes. We follow your flight, and your driver waits in arrivals whatever the hour. One hour of waiting is included.",
+      },
+      {
+        question: "Can you take us from Nice to Monaco or Cannes for the day?",
+        answer: "Yes. Book a driver by the hour, or a private tour that takes you along the coast and back to your hotel in Nice.",
+      },
+      {
+        question: "Which car should we choose in Nice?",
+        answer: `The E-Class and the S-Class each take up to ${E_CLASS.passengers} passengers. The V-Class takes up to ${V_CLASS.passengers} passengers and their luggage, so it suits families and groups. The Maybach is for special occasions.`,
+      },
+    ],
+    cta: {
+      title: "Book your private driver in Nice",
+      description: "Send us your flight and your address in Nice. We confirm the car and the fixed price before you book.",
       buttonText: "Get my quote",
       buttonHref: "/#book",
     },

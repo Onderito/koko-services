@@ -3,7 +3,7 @@
 // prices read from the price list (data/vehicles.tsx) and written the French way ("150 €"); links inside the text
 // ("[mots](/chemin)") and the link cards go to the French pages (frLink), never to the English articles.
 
-import { startingPrices } from "../vehicles";
+import { routeStartingPrices, startingPrices } from "../vehicles";
 import { townPages } from "../town-pages";
 import type { ServicePageConfig } from "../service-pages";
 import { frLink } from "../i18n/addresses";
@@ -11,6 +11,8 @@ import { eur, E_CLASS, V_CLASS, S_CLASS, MAYBACH, frenchSpacing } from "../i18n/
 
 const HOURLY = startingPrices.hourly;
 const FULL_DAY = startingPrices.fullDay;
+// Le cap Ferrat a des prix de trajet pour la Classe E et la Classe V seulement.
+const capFerrat = (vehicleId: string) => routeStartingPrices["cap-ferrat"].prices.find(p => p.vehicleId === vehicleId)!.transfer;
 
 export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
   "chauffeur-prive-a-monaco": {
@@ -434,6 +436,284 @@ export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     cta: {
       title: "Réservez votre chauffeur privé à Saint-Tropez",
       description: "Indiquez-nous votre vol et votre adresse à Saint-Tropez. Nous confirmons la voiture, l'itinéraire et le prix fixe avant la réservation.",
+      buttonText: "Obtenir mon devis",
+      buttonHref: "/fr#book",
+    },
+    bookingReasons: true,
+  },
+  "chauffeur-prive-a-saint-jean-cap-ferrat": {
+    slug: "chauffeur-prive-a-saint-jean-cap-ferrat",
+    path: "/fr/chauffeur-prive-a-saint-jean-cap-ferrat",
+    enPath: townPages["saint-jean-cap-ferrat"].path,
+    locale: "fr",
+    metadata: {
+      title: "Chauffeur privé à Saint-Jean-Cap-Ferrat | Kokolimo",
+      description: `Chauffeur privé à Saint-Jean-Cap-Ferrat. Aéroport de Nice dès ${eur(capFerrat("mercedes-e"))}, à l'heure dès ${eur(HOURLY)}. Villas, Grand-Hôtel, port de Saint-Jean. Mercedes, 24 h/24.`,
+      keywords: [
+        "chauffeur privé Saint-Jean-Cap-Ferrat",
+        "chauffeur privé Cap Ferrat",
+        "chauffeur Cap Ferrat",
+        "transfert aéroport Nice Cap Ferrat chauffeur",
+        "chauffeur villa Cap Ferrat",
+      ],
+    },
+    serviceLabel: "Cap-Ferrat",
+    heroTitle: "Chauffeur privé à Saint-Jean-Cap-Ferrat",
+    heroDescription:
+      "Saint-Jean-Cap-Ferrat est à 25 minutes environ à l'est de l'aéroport Nice Côte d'Azur, après Villefranche. La presqu'île est calme et résidentielle, avec ses villas derrière leurs grilles, quelques hôtels et des yachts au mouillage dans ses baies. Nous vous conduisons jusqu'à la porte, en toute discrétion.",
+    heroImageSrc: townPages["saint-jean-cap-ferrat"].heroImageSrc,
+    heroImageAlt: "Service de chauffeur privé sur la presqu'île du cap Ferrat",
+    introTitle: "Un chauffeur discret sur la presqu'île du cap Ferrat",
+    introDescription:
+      "La plupart de nos clients au cap Ferrat séjournent dans une villa privée ou dans l'un des hôtels de la presqu'île. Nous vous accueillons à l'aéroport et vous conduisons par la côte. Nous restons ensuite avec vous à l'heure, pour un déjeuner à Beaulieu, un dîner à Villefranche ou une journée à Monaco.",
+    panels: [
+      {
+        title: "De l'aéroport de Nice au cap Ferrat",
+        text: `Le trajet dure 25 minutes environ par la côte, après Villefranche. Votre chauffeur vous attend aux arrivées et porte vos bagages jusqu'à la voiture. Un [transfert de l'aéroport de Nice au cap Ferrat](${frLink("/our-services/transfers/saint-jean-cap-ferrat-transfer")}) coûte à partir de ${eur(capFerrat("mercedes-e"))} en Mercedes Classe E, ou ${eur(capFerrat("mercedes-v"))} en Classe V pour ${V_CLASS.passengers} passagers au plus.`,
+        theme: "dark",
+      },
+      {
+        title: "Un chauffeur à l'heure depuis le cap Ferrat",
+        text: `Monaco, Èze et Nice sont tout près de la presqu'île. Un [chauffeur privé à l'heure](${frLink("/our-services/hourly-chauffeur")}) coûte ${eur(HOURLY)} de l'heure, ou ${eur(FULL_DAY)} la journée. Votre chauffeur attend pendant votre déjeuner, vos achats ou vos visites, puis vous ramène.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Se déplacer au cap Ferrat",
+      paragraphs: [
+        "Les routes de la presqu'île sont étroites, et il y a très peu de places pour se garer. La plupart des villas se trouvent derrière une grille, souvent au bout d'un chemin tranquille. Votre chauffeur connaît le chemin et s'arrête devant votre portail : vous n'attendez jamais au bord de la route.",
+        "Nous venons vous chercher au Grand-Hôtel du Cap-Ferrat, à La Voile d'Or au-dessus du petit port de Saint-Jean, ou à votre villa. La villa Ephrussi de Rothschild et ses jardins sont à quelques minutes.",
+        `Beaucoup de yachts mouillent dans les baies autour de la presqu'île, ou dans la rade de Villefranche, juste à côté. Nous vous conduisons jusqu'au quai où vous attend votre annexe. Nos [transferts yacht](${frLink("/our-services/yacht-transfers")}) desservent tous les ports de la Côte d'Azur, de Monaco à Saint-Tropez.`,
+        `Le cap Ferrat se trouve entre Nice et Monaco. Beaulieu-sur-Mer est juste à côté, [Villefranche-sur-Mer](${frLink("/our-services/transfers/villefranche-transfer")}) est de l'autre côté de la rade, et [Èze](${frLink("/our-services/transfers/eze-transfer")}) domine la côte depuis sa colline. Monte-Carlo est à courte distance vers l'est, et notre [chauffeur privé à Monaco](${frLink("/private-driver/monaco")}) peut vous y accompagner pour la journée.`,
+      ],
+    },
+    practicalTitle: "Où nous vous prenons en charge au cap Ferrat",
+    practicalDescription: "La presqu'île est petite, et chacune de ces adresses est à 25 minutes environ de l'aéroport de Nice.",
+    practicalDetails: [
+      { title: "Le Grand-Hôtel du Cap-Ferrat", text: "Nous vous attendons à l'entrée de l'hôtel, au-dessus de la mer." },
+      { title: "La Voile d'Or et le port de Saint-Jean", text: "Nous vous prenons en charge à l'hôtel ou sur le quai du petit port de Saint-Jean." },
+      { title: "Les villas privées", text: "Nous montons jusqu'à votre portail et vous aidons avec les bagages, où que soit votre villa sur la presqu'île." },
+      { title: "La villa Ephrussi de Rothschild", text: "Nous vous déposons à la villa pour visiter la maison et les jardins, et revenons vous chercher à la fin." },
+      { title: "La plage de la Paloma", text: "Nous vous déposons près de la plage, à quelques pas du port de Saint-Jean." },
+      { title: "Beaulieu-sur-Mer et Villefranche", text: "Nous venons aussi vous chercher dans les deux villes, de part et d'autre de la presqu'île." },
+    ],
+    audienceTitle: "Ils réservent",
+    audienceAccent: "un chauffeur au cap Ferrat",
+    audienceDescription: "Au cap Ferrat, nos clients veulent une arrivée discrète et un chauffeur qui connaît les petites routes.",
+    audienceCards: [
+      {
+        title: "Propriétaires et invités de villas",
+        text: "Vous arrivez dans une villa privée. Votre chauffeur vous accueille à l'aéroport, vous conduit jusqu'au portail et revient pour votre départ.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Icône des séjours en villa",
+      },
+      {
+        title: "Familles et groupes",
+        text: `La Classe V accueille jusqu'à ${V_CLASS.passengers} passagers avec leurs bagages. Dès ${eur(capFerrat("mercedes-v"))}, toute la famille vient de l'aéroport de Nice dans la même voiture.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Icône des familles et des groupes",
+      },
+      {
+        title: "Hôtels et yachts",
+        text: "Nous vous conduisons au Grand-Hôtel, à La Voile d'Or ou au quai où vous attend votre annexe.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Icône des hôtels et des yachts",
+      },
+    ],
+    localLinksTitle: "Nos services autour du cap Ferrat",
+    localLinksDescription: "Chaque service a sa page, avec ses prix et ses détails.",
+    localLinks: [
+      {
+        href: frLink("/our-services/transfers/saint-jean-cap-ferrat-transfer"),
+        label: "Transfert de l'aéroport de Nice au cap Ferrat",
+        description: `Aller simple dès ${eur(capFerrat("mercedes-e"))}. Le trajet dure 25 minutes environ par la côte.`,
+      },
+      {
+        href: frLink("/our-services/transfers/villefranche-transfer"),
+        label: "Transfert de l'aéroport de Nice à Villefranche",
+        description: "La ville et sa rade, à côté de la presqu'île.",
+      },
+      {
+        href: frLink("/our-services/transfers/eze-transfer"),
+        label: "Transfert de l'aéroport de Nice à Èze",
+        description: "Le village perché au-dessus du cap Ferrat.",
+      },
+      {
+        href: frLink("/our-services/hourly-chauffeur"),
+        label: "Chauffeur privé à l'heure",
+        description: `Dès ${eur(HOURLY)} de l'heure ou ${eur(FULL_DAY)} la journée, avec le même chauffeur.`,
+      },
+      {
+        href: frLink("/private-driver/monaco"),
+        label: "Chauffeur privé à Monaco",
+        description: "À courte distance vers l'est, pour une journée à Monte-Carlo.",
+      },
+    ],
+    faq: [
+      {
+        question: "Combien coûte un chauffeur privé de l'aéroport de Nice au cap Ferrat ?",
+        answer: `Le prix commence à ${eur(capFerrat("mercedes-e"))} l'aller simple en Mercedes Classe E, ou ${eur(capFerrat("mercedes-v"))} en Classe V pour ${V_CLASS.passengers} passagers au plus. Une heure d'attente aux arrivées est incluse, et nous confirmons le prix par écrit avant la réservation.`,
+      },
+      {
+        question: "Combien de temps dure le trajet de l'aéroport de Nice au cap Ferrat ?",
+        answer: "Comptez 25 minutes environ par la côte, après Villefranche. En été, prévoyez un peu plus de temps.",
+      },
+      {
+        question: "Pouvez-vous nous conduire jusqu'à notre villa ?",
+        answer: "Oui. Nous montons jusqu'à votre portail, où que soit votre villa sur la presqu'île, et nous vous aidons avec les bagages.",
+      },
+      {
+        question: "Puis-je garder le chauffeur toute une journée ?",
+        answer: `Oui. Le prix est de ${eur(HOURLY)} de l'heure en Mercedes Classe E, pour quatre heures au minimum, ou de ${eur(FULL_DAY)} pour une journée de huit heures. Beaucoup de clients s'en servent pour une journée à Monaco ou à Èze.`,
+      },
+      {
+        question: "Conduisez-vous les passagers jusqu'aux yachts au mouillage ?",
+        answer: "Oui. Nous vous conduisons jusqu'au quai où vous attend votre annexe, au cap Ferrat ou à Villefranche.",
+      },
+      {
+        question: "Quelle voiture réserver pour le cap Ferrat ?",
+        answer: `La Classe E accueille jusqu'à ${E_CLASS.passengers} passagers, et la Classe V jusqu'à ${V_CLASS.passengers} avec leurs bagages. Demandez-nous si vous souhaitez la Classe S ou la Maybach.`,
+      },
+    ],
+    cta: {
+      title: "Réservez votre chauffeur privé au cap Ferrat",
+      description: "Indiquez-nous votre vol et le nom de votre villa ou de votre hôtel. Nous confirmons la voiture et le prix fixe avant la réservation.",
+      buttonText: "Obtenir mon devis",
+      buttonHref: "/fr#book",
+    },
+    bookingReasons: true,
+  },
+  "chauffeur-prive-a-nice": {
+    slug: "chauffeur-prive-a-nice",
+    path: "/fr/chauffeur-prive-a-nice",
+    enPath: townPages.nice.path,
+    locale: "fr",
+    metadata: {
+      title: "Chauffeur privé à Nice | Kokolimo",
+      description: `Chauffeur privé à Nice. De l'aéroport au centre dès ${eur(E_CLASS.prices.nice.transfer)}, à l'heure dès ${eur(E_CLASS.prices.nice.hourly)}. Hôtels de la Promenade des Anglais, vieux Nice, excursions. Mercedes, 24 h/24.`,
+      keywords: [
+        "chauffeur privé Nice",
+        "chauffeur Nice",
+        "chauffeur privé aéroport Nice",
+        "chauffeur à l'heure Nice",
+      ],
+    },
+    serviceLabel: "Nice",
+    heroTitle: "Chauffeur privé à Nice",
+    heroDescription:
+      "L'aéroport Nice Côte d'Azur est en bord de mer, à 7 kilomètres environ à l'ouest du centre-ville. Votre chauffeur vous attend aux arrivées et vous conduit par la Promenade des Anglais jusqu'à votre hôtel ou votre appartement. Ensuite, le même chauffeur peut vous emmener partout sur la Côte d'Azur.",
+    heroImageSrc: townPages.nice.heroImageSrc,
+    heroImageAlt: "Service de chauffeur privé sur la Promenade des Anglais à Nice",
+    introTitle: "Votre chauffeur privé à Nice, de l'aéroport au vieux Nice",
+    introDescription:
+      "Nice est la porte d'entrée de la Côte d'Azur, et la plupart de nos trajets commencent ici. Nous assurons le court trajet depuis l'aéroport, restons avec vous à l'heure en ville, vous emmenons en excursion le long de la côte et accueillons les vols tardifs.",
+    panels: [
+      {
+        title: "De l'aéroport de Nice à votre hôtel",
+        text: `Le trajet jusqu'au centre fait 7 kilomètres environ par le bord de mer. En dehors des heures de pointe, comptez 15 à 20 minutes. Votre chauffeur suit votre vol et vous attend dans le hall des arrivées du terminal 1 ou 2. En Mercedes Classe E, un [transfert depuis l'aéroport de Nice](${frLink("/our-services/transfers/nice-airport-transfer")}) jusqu'en ville coûte à partir de ${eur(E_CLASS.prices.nice.transfer)}, première heure d'attente incluse.`,
+        theme: "dark",
+      },
+      {
+        title: "Un chauffeur à l'heure à Nice",
+        text: `Un [chauffeur à l'heure à Nice](${frLink("/our-services/hourly-chauffeur/nice")}) coûte ${eur(E_CLASS.prices.nice.hourly)} de l'heure, ou ${eur(E_CLASS.prices.nice.fullDay)} la journée. Il convient aux rendez-vous, au shopping avenue Jean-Médecin et aux dîners dans le vieux Nice. Votre chauffeur attend tout près entre deux arrêts.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Une journée à Nice avec un chauffeur",
+      paragraphs: [
+        "La plupart des grands hôtels de Nice bordent la Promenade des Anglais. Nous vous déposons à la porte du Negresco et de sa coupole rose, ou de n'importe quel hôtel du front de mer. Il est difficile de se garer dans le centre : votre chauffeur attend tout près ou revient dès que vous l'appelez.",
+        "Le vieux Nice est un dédale de ruelles, en grande partie fermées aux voitures. Nous vous déposons à son entrée, près du cours Saleya et de ses marchés, et revenons vous y chercher après le déjeuner. Le port Lympia est à quelques minutes à pied, vers l'est.",
+        "Nice a ses grands rendez-vous. Le Carnaval de Nice anime la ville en février, et le Nice Jazz Festival arrive en juillet. Nous prévoyons chaque prise en charge en fonction des rues fermées.",
+        `Beaucoup de clients font de Nice leur point de départ. Une [excursion privée au départ de Nice](${frLink("/our-services/private-tours/nice")}) vous emmène pour la journée à Èze et à [Monaco](${frLink("/private-driver/monaco")}), ou à Saint-Paul-de-Vence. Nous vous conduisons aussi à [Cannes](${frLink("/private-driver/cannes")}) et tout le long de la côte. Nos chauffeurs accueillent aussi les vols qui atterrissent tard.`,
+      ],
+    },
+    practicalTitle: "Où nous vous prenons en charge à Nice",
+    practicalDescription: "Nice est compacte, et chacune de ces adresses est à courte distance de l'aéroport.",
+    practicalDetails: [
+      { title: "L'aéroport Nice Côte d'Azur", text: "Nous vous attendons dans le hall des arrivées du terminal 1 ou 2, avec une pancarte à votre nom." },
+      { title: "La Promenade des Anglais", text: "Nous vous prenons en charge au Negresco ou dans n'importe quel hôtel du front de mer." },
+      { title: "Le vieux Nice et le cours Saleya", text: "Nous vous attendons à l'entrée du vieux Nice, là où les voitures peuvent encore s'arrêter." },
+      { title: "Le port Lympia", text: "Nous vous accueillons au port quand vous arrivez en yacht ou en ferry." },
+      { title: "La gare Nice-Ville", text: "Nous vous attendons à la gare principale, en centre-ville." },
+      { title: "Les collines de Nice", text: "Nous venons vous chercher dans les villas et les résidences des collines autour de la ville." },
+    ],
+    audienceTitle: "Ils réservent",
+    audienceAccent: "un chauffeur à Nice",
+    audienceDescription: "La plupart des séjours sur la Côte d'Azur commencent à Nice, et un chauffeur rend la première heure facile.",
+    audienceCards: [
+      {
+        title: "Vols tardifs et matinaux",
+        text: "Votre vol atterrit à minuit ou part à l'aube. Votre chauffeur est là, et nous suivons le vol si l'horaire change.",
+        icon: "/assets/icons/services/clock.webp",
+        iconAlt: "Icône des vols tardifs",
+      },
+      {
+        title: "Familles et groupes",
+        text: `La Classe V accueille jusqu'à ${V_CLASS.passengers} passagers avec leurs bagages. De l'aéroport au centre, elle coûte à partir de ${eur(V_CLASS.prices.nice.transfer)}.`,
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Icône des familles et des groupes",
+      },
+      {
+        title: "Voyages d'affaires",
+        text: "Vous avez des rendez-vous en ville ou à Sophia Antipolis. Un seul chauffeur vous conduit partout, puis vous ramène à l'aéroport.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Icône des voyages d'affaires",
+      },
+    ],
+    localLinksTitle: "Nos services à Nice",
+    localLinksDescription: "Chaque service a sa page, avec ses prix et ses détails.",
+    localLinks: [
+      {
+        href: frLink("/our-services/transfers/nice-airport-transfer"),
+        label: "Transfert depuis l'aéroport de Nice",
+        description: `Jusqu'au centre dès ${eur(E_CLASS.prices.nice.transfer)}, avec accueil aux arrivées.`,
+      },
+      {
+        href: frLink("/our-services/hourly-chauffeur/nice"),
+        label: "Chauffeur privé à l'heure à Nice",
+        description: `Dès ${eur(E_CLASS.prices.nice.hourly)} de l'heure ou ${eur(E_CLASS.prices.nice.fullDay)} la journée, avec le même chauffeur.`,
+      },
+      {
+        href: frLink("/our-services/private-tours/nice"),
+        label: "Excursions privées au départ de Nice",
+        description: "Èze et Monaco, Saint-Paul-de-Vence et la côte.",
+      },
+      {
+        href: frLink("/our-services/yacht-transfers/nice-airport"),
+        label: "Transferts yacht depuis l'aéroport de Nice",
+        description: "De votre vol jusqu'au quai de n'importe quel port de la Côte d'Azur.",
+      },
+    ],
+    faq: [
+      {
+        question: "Combien coûte un chauffeur privé de l'aéroport de Nice au centre-ville ?",
+        answer: `Le prix commence à ${eur(E_CLASS.prices.nice.transfer)} l'aller simple en Mercedes Classe E. Comptez ${eur(V_CLASS.prices.nice.transfer)} en Classe V, ${eur(S_CLASS.prices.nice.transfer)} en Classe S et ${eur(MAYBACH.prices.nice.transfer)} en Maybach. Une heure d'attente aux arrivées est incluse, et nous confirmons le prix par écrit avant la réservation.`,
+      },
+      {
+        question: "Combien de temps dure le trajet de l'aéroport au centre de Nice ?",
+        answer: "Il fait 7 kilomètres environ par le bord de mer. En dehors des heures de pointe, comptez 15 à 20 minutes.",
+      },
+      {
+        question: "Puis-je réserver un chauffeur pour toute une journée à Nice ?",
+        answer: `Oui. Le prix est de ${eur(E_CLASS.prices.nice.hourly)} de l'heure en Mercedes Classe E, pour quatre heures au minimum, ou de ${eur(E_CLASS.prices.nice.fullDay)} pour une journée de huit heures. Votre chauffeur vous attend entre vos rendez-vous, vos achats et vos restaurants.`,
+      },
+      {
+        question: "Accueillez-vous les vols qui arrivent tard le soir ?",
+        answer: "Oui. Nous suivons votre vol, et votre chauffeur vous attend aux arrivées quelle que soit l'heure. Une heure d'attente est incluse.",
+      },
+      {
+        question: "Pouvez-vous nous emmener de Nice à Monaco ou à Cannes pour la journée ?",
+        answer: "Oui. Réservez un chauffeur à l'heure, ou une excursion privée qui vous emmène le long de la côte et vous ramène à votre hôtel à Nice.",
+      },
+      {
+        question: "Quelle voiture choisir à Nice ?",
+        answer: `La Classe E et la Classe S accueillent chacune jusqu'à ${E_CLASS.passengers} passagers. La Classe V accueille jusqu'à ${V_CLASS.passengers} passagers avec leurs bagages, ce qui convient aux familles et aux groupes. La Maybach est réservée aux grandes occasions.`,
+      },
+    ],
+    cta: {
+      title: "Réservez votre chauffeur privé à Nice",
+      description: "Indiquez-nous votre vol et votre adresse à Nice. Nous confirmons la voiture et le prix fixe avant la réservation.",
       buttonText: "Obtenir mon devis",
       buttonHref: "/fr#book",
     },

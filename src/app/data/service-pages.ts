@@ -1777,7 +1777,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
     slug: "nice",
     path: "/our-services/hourly-chauffeur/nice",
     metadata: {
-      title: "Private Driver in Nice | Hourly Chauffeur Service | Kokolimo",
+      title: "Nice Hourly Chauffeur Service | Private Driver | Kokolimo",
       description:
         "Private hourly chauffeur in Nice, starting from €90 an hour or €750 a full day, for business meetings, luxury hotels, shopping and airport pickups.",
       keywords: [
@@ -1793,7 +1793,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Nice",
-    heroTitle: "Private Driver in Nice by the Hour",
+    heroTitle: "Hourly Chauffeur Service in Nice",
     heroDescription:
       "Your private chauffeur stays on standby to take you between seafront hotels, shops, appointments and meetings across Nice.",
     heroImageSrc: "/assets/images/services/nice-transfer.jpeg",
