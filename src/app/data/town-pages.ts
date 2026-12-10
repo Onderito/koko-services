@@ -565,9 +565,9 @@ export const townPages: Record<string, ServicePageConfig> = {
         description: `From ${eur(HOURLY)} an hour or ${eur(FULL_DAY)} a day, with the same driver all day.`,
       },
       {
-        href: "/private-driver/monaco",
-        label: "Private driver in Monaco",
-        description: "A short drive east, for a day in Monte-Carlo.",
+        href: "/our-services/private-tours/monaco",
+        label: "Private tour of Monaco and Èze",
+        description: "A day out a short drive east, with the same driver.",
       },
     ],
     relatedGuidesTitle: "Our drivers' guides to Cap-Ferrat and its neighbours",

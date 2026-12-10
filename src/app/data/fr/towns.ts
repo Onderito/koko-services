@@ -544,9 +544,9 @@ export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
         description: `Dès ${eur(HOURLY)} de l'heure ou ${eur(FULL_DAY)} la journée, avec le même chauffeur.`,
       },
       {
-        href: frLink("/private-driver/monaco"),
-        label: "Chauffeur privé à Monaco",
-        description: "À courte distance vers l'est, pour une journée à Monte-Carlo.",
+        href: frLink("/our-services/private-tours/monaco"),
+        label: "Excursion privée à Monaco et Èze",
+        description: "Une journée à courte distance vers l'est, avec le même chauffeur.",
       },
     ],
     faq: [
