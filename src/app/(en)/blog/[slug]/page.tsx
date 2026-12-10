@@ -1,7 +1,7 @@
 // Blog article in Kokolimo's Anti blocks:
 // - a dark photo hero with the header inside it (the article photo, or Anti's gallery mosaic for the two legacy tours
 //   that carry several photos), "Back to blog", the H1, its text and the meta line (kicker pill, read time, date,
-//   category pill; the kicker no longer sits above the title);
+//   the byline, category pill; the kicker no longer sits above the title);
 // - the article in one readable column, with a sticky table of contents card and the navy request card beside it;
 // - the questions as white cards that open (native <details>, answers in the HTML), Anti's dark CTA card, the related
 //   articles as Anti cards, then the footer columns.
@@ -29,7 +29,8 @@ import { AntiHeading, AntiSection, AntiTextLink, GoldArrow } from "@/app/ui/anti
 import FaqList from "@/app/ui/faq-list";
 import ArrowButton from "@/app/ui/arrow-button";
 // Metadata and JSON-LD live in ../post-seo.tsx, shared with the posts that have their own route (landing posts).
-import { PostSchemas, postMetadata } from "@/app/blog/post-seo";
+import { KEEP_AS_PUBLISHED, PostSchemas, postMetadata } from "@/app/blog/post-seo";
+import { businessName } from "@/app/data/site-config";
 
 type BlogPostPageProps = {
   params: Promise<{
@@ -124,6 +125,16 @@ function HeroText({ post, compact = false }: { post: BlogPost; compact?: boolean
             <CalendarDays size={16} strokeWidth={1.8} className="text-[#e2b04a]" aria-hidden="true" />
             <time dateTime={post.publishedAt}>{formatBlogDate(post.publishedAt)}</time>
           </span>
+          {/* Who wrote the article: the company, linked to its facts page; the articles kept as published have none. */}
+          {KEEP_AS_PUBLISHED.has(post.slug) ? null : (
+            <span>
+              By{" "}
+              <Link href="/ai-instructions" className="font-semibold text-white underline-offset-4 hover:underline">
+                {businessName}
+              </Link>
+              , private drivers in Nice
+            </span>
+          )}
           <span className="rounded-full border border-white/25 px-3.5 py-1 text-[13px] font-semibold text-white">
             {post.category}
           </span>

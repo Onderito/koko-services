@@ -11,7 +11,7 @@ import { cities, vehicles } from "../data/vehicles";
 import BreadcrumbJsonLd from "../ui/schema/breadcrumb-json-ld";
 
 // Posts whose structured data stays exactly as published: the protected terminals guide and the two test articles.
-const KEEP_AS_PUBLISHED = new Set(["nice-cote-dazur-airport-terminals-guide", "nice-airport-private-driver", "private-chauffeur-cannes"]);
+export const KEEP_AS_PUBLISHED = new Set(["nice-cote-dazur-airport-terminals-guide", "nice-airport-private-driver", "private-chauffeur-cannes"]);
 
 export function postMetadata(post: BlogPost): Metadata {
   return {
