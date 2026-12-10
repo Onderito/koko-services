@@ -63,7 +63,8 @@ export default function HomeHero({ locale }: { locale?: "fr" }) {
 
       <div className="mx-auto flex max-w-[1240px] flex-col justify-end px-4 pb-10 pt-[calc(var(--header-h)+3rem)] md:px-6 md:pb-12 lg:min-h-[760px] lg:pt-[calc(var(--header-h)+3.5rem)]">
         <h1 className="max-w-[760px] text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[64px]" style={{ textWrap: "balance" }}>
-          {t.title}<span className="text-[#d4b471] lg:block">{t.accent}</span>
+          {/* The three towns fade from the brand gold to a warm white; each line of a wrapped name gets the whole fade. */}
+          {t.title}<span className="bg-[linear-gradient(90deg,#d4b471_0%,#ead3a2_45%,#fffaf1_100%)] bg-clip-text text-transparent [-webkit-box-decoration-break:clone] [box-decoration-break:clone] lg:block lg:w-fit">{t.accent}</span>
         </h1>
         <div id="book" className="relative z-20 mt-9 scroll-mt-28">
           <BookingBar
