@@ -20,11 +20,13 @@ import BookingReasons from "@/app/ui/booking-reasons";
 import HomePageJsonLd from "@/app/ui/schema/home-page-json-ld";
 import { pageMetadata } from "@/app/data/page-metadata";
 import { businessGeo } from "@/app/data/site-config";
+import { startingPrices } from "@/app/data/vehicles";
 
-// Under 155 characters, with a no-break space before the colon.
+// Under 155 characters, with a no-break space before the colon; the starting prices come from the price list
+// (data/vehicles.tsx).
 const title = "Kokolimo, chauffeur privé de luxe à Nice, Cannes et Monaco";
 const description =
-  "Chauffeur privé à Nice, Cannes, Monaco et Saint-Tropez : transferts aéroport de Nice, chauffeur à l'heure, Alpes l'hiver. Mercedes, prix fixe, 24 h/24.";
+  `Chauffeur privé à Nice, Cannes, Monaco et Saint-Tropez : transferts aéroport de Nice dès ${startingPrices.transfer("nice")} €, chauffeur à l'heure dès ${startingPrices.hourly} €. Mercedes, prix fixe, 24 h/24.`;
 
 export const metadata: Metadata = {
   ...pageMetadata({ title, description, path: "/fr", locale: "fr" }),

@@ -97,3 +97,10 @@ export const vehicles: Vehicle[] = [
     prices: maybachPrices,
   },
 ];
+
+// The lowest prices across the fleet: one way from Nice Airport to an area of the table, by the hour, and for a day.
+export const startingPrices = {
+  transfer: (cityId: string) => Math.min(...vehicles.map((v) => v.prices[cityId].transfer)),
+  hourly: Math.min(...vehicles.flatMap((v) => Object.values(v.prices).map((p) => p.hourly))),
+  fullDay: Math.min(...vehicles.flatMap((v) => Object.values(v.prices).map((p) => p.fullDay))),
+};

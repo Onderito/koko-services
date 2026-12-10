@@ -160,7 +160,7 @@ export const hourlyPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     metadata: {
       title: "Chauffeur privé à l'heure à Cannes | Kokolimo",
       description:
-        "Chauffeur privé à l'heure à Cannes : congrès, hôtels de la Croisette, shopping et dîners, avec une voiture haut de gamme qui reste à votre disposition.",
+        `Chauffeur privé à Cannes dès ${eur(E_CLASS.prices.cannes.hourly)} de l'heure ou ${eur(E_CLASS.prices.cannes.fullDay)} la journée, pour les congrès, les hôtels de la Croisette, le shopping et les dîners.`,
       keywords: [
         "chauffeur privé Cannes",
         "chauffeur privé à l'heure Cannes",
@@ -292,7 +292,7 @@ export const hourlyPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     metadata: {
       title: "Chauffeur privé à l'heure à Monaco | Kokolimo",
       description:
-        "Réservez un chauffeur privé à l'heure à Monaco : rendez-vous d'affaires, visites de yachts, hôtels de luxe, shopping et trajets VIP sur la Côte d'Azur.",
+        `Chauffeur privé à Monaco dès ${eur(E_CLASS.prices.monaco.hourly)} de l'heure ou ${eur(E_CLASS.prices.monaco.fullDay)} la journée, pour vos rendez-vous d'affaires, visites de yachts, hôtels de luxe et trajets VIP.`,
       keywords: [
         "chauffeur privé Monaco",
         "chauffeur privé à l'heure Monaco",

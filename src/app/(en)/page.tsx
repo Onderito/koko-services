@@ -14,15 +14,16 @@ import Footer from "@/app/layout/footer";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/app/data/page-metadata";
 import { businessGeo } from "@/app/data/site-config";
+import { startingPrices } from "@/app/data/vehicles";
 import { AntiSection } from "@/app/ui/anti";
 import BookingReasons from "@/app/ui/booking-reasons";
 import HomePageJsonLd from "@/app/ui/schema/home-page-json-ld";
 
 // Home title and description: the brand first, the areas served, and the phrase people search ("private driver nice");
-// the same text in the sharing tags, plus the business's map location. The description stays under 155 characters.
+// the description gives the starting prices of the price list (data/vehicles.tsx); the same text in the sharing tags,
+// plus the business's map location. The description stays under 155 characters.
 const homeTitle = "Kokolimo - Luxury Private Driver in Nice, Cannes & Monaco";
-const homeDescription =
-  "Private driver in Nice, Cannes, Antibes, Monaco and Saint-Tropez: Nice Airport transfers, hourly chauffeur, Alps in winter. Mercedes, fixed prices, 24/7.";
+const homeDescription = `Private driver in Nice, Cannes, Antibes, Monaco and Saint-Tropez: Nice Airport transfers from €${startingPrices.transfer("nice")}, hourly chauffeur from €${startingPrices.hourly}. Mercedes, fixed prices, 24/7.`;
 
 export const metadata: Metadata = {
   ...pageMetadata({ title: homeTitle, description: homeDescription, path: "" }),
