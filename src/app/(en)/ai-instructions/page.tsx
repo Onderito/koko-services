@@ -10,6 +10,7 @@ import { pageMetadata } from "@/app/data/page-metadata";
 import { contactEmail, contactPhone, contactPhoneDisplay, factsCheckedOn, siteUrl, whatsappUrl } from "@/app/data/site-config";
 import { cities, vehicles } from "@/app/data/vehicles";
 import { getRatings } from "@/lib/reviews/ratings";
+import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 
 export const metadata: Metadata = pageMetadata({
   title: "Kokolimo Facts | Private Driver in Nice and on the Riviera",
@@ -86,6 +87,12 @@ export default async function AiInstructionsPage() {
 
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", url: siteUrl },
+          { name: "Kokolimo facts", url: `${siteUrl}/ai-instructions` },
+        ]}
+      />
       <section data-hero-tone="dark" data-nav-tone="dark" className="bg-[#0d1922] text-white">
         <div className="mx-auto max-w-[1240px] px-4 pb-14 pt-[calc(var(--header-h)+3.5rem)] md:px-6 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <h1 className="text-[38px] font-bold leading-[1.08] tracking-[-0.02em] md:text-[52px]">Kokolimo facts</h1>

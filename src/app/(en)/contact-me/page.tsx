@@ -8,12 +8,19 @@ import Footer from "@/app/layout/footer";
 import { AntiSection } from "@/app/ui/anti";
 import ArrowButton from "@/app/ui/arrow-button";
 import { Accent } from "@/app/ui/kit";
-import { contactPhone, contactPhoneDisplay, whatsappUrl } from "@/app/data/site-config";
+import { contactPhone, contactPhoneDisplay, siteUrl, whatsappUrl } from "@/app/data/site-config";
 import ContactForm from "@/app/contact-me/contact-form";
+import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 
 export default function ContactMe() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", url: siteUrl },
+          { name: "Contact", url: `${siteUrl}/contact-me` },
+        ]}
+      />
       <section data-hero-tone="dark" data-nav-tone="dark" className="bg-[#0d1922] text-white">
         <div className="mx-auto max-w-[1240px] px-4 pb-14 pt-[calc(var(--header-h)+3.5rem)] md:px-6 md:pb-16 lg:pb-20 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <h1 className="max-w-[760px] text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[64px]" style={{ textWrap: "balance" }}>

@@ -4,7 +4,9 @@
 
 import type { Metadata } from "next";
 import { pageMetadata } from "@/app/data/page-metadata";
+import { siteUrl } from "@/app/data/site-config";
 import CarPageTemplate from "@/app/cars/car-page-template";
+import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 
 export const metadata: Metadata = pageMetadata({
   title: "Mercedes E-Class Private Driver in Nice & Monaco | Kokolimo",
@@ -81,5 +83,16 @@ const classEContent = {
 };
 
 export default function ClassEPage() {
-  return <CarPageTemplate {...classEContent} />;
+  return (
+    <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", url: siteUrl },
+          { name: "Our Fleet", url: `${siteUrl}/cars` },
+          { name: "Mercedes E-Class", url: `${siteUrl}/cars/class-e` },
+        ]}
+      />
+      <CarPageTemplate {...classEContent} />
+    </>
+  );
 }

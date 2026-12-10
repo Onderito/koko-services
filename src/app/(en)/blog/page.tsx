@@ -6,6 +6,8 @@
 import type { Metadata } from "next";
 import { Check } from "lucide-react";
 import { pageMetadata } from "@/app/data/page-metadata";
+import { siteUrl } from "@/app/data/site-config";
+import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 
 import BlogCard from "@/app/blog/blog-card";
 import { BlogBandHero, CategoryPills } from "@/app/blog/blog-ui";
@@ -78,6 +80,12 @@ export default async function BlogIndexPage({
 
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", url: siteUrl },
+          { name: "Blog", url: `${siteUrl}/blog` },
+        ]}
+      />
       <BlogBandHero
         title="Private driver guides for smoother travel on the French Riviera"
         accent="French Riviera"

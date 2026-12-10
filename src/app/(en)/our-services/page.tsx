@@ -6,8 +6,9 @@ import Image from "next/image";
 import Link from "next/link";
 import Footer from "@/app/layout/footer";
 import { pageMetadata } from "@/app/data/page-metadata";
-import { whatsappUrl } from "@/app/data/site-config";
+import { siteUrl, whatsappUrl } from "@/app/data/site-config";
 import { chauffeurToursPage, eventsPage, hourlyChauffeurPage, serviceMenuLinks, transferPages, transfersPage, yachtTransfersPage } from "@/app/data/service-pages";
+import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 import { AntiCard, AntiHeading, AntiOutlinePill, AntiSection, AntiTextLink, GoldArrow } from "@/app/ui/anti";
 import ArrowButton from "@/app/ui/arrow-button";
 import { CtaBanner } from "@/app/ui/banner";
@@ -34,6 +35,12 @@ const routes = routeSlugs.map(s => transferPages[s]).filter(Boolean);
 export default function OurServicesPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", url: siteUrl },
+          { name: "Services", url: `${siteUrl}/our-services` },
+        ]}
+      />
       <section data-hero-tone="dark" data-nav-tone="dark" className="relative isolate bg-[#0d1922] text-white">
         <div className="absolute inset-0 -z-10 overflow-hidden">
           <Image src="/assets/images/hero/drone-corniche.jpg" alt="Drone view of a black chauffeur van on a coastal road above the Mediterranean" fill priority fetchPriority="high" sizes="100vw" className="object-cover object-[60%_45%]" />

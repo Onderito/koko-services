@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/app/data/page-metadata";
+import { siteUrl } from "@/app/data/site-config";
 import CarPageTemplate from "@/app/cars/car-page-template";
+import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 
 export const metadata: Metadata = pageMetadata({
   title: "Mercedes Maybach Chauffeur | French Riviera | Kokolimo",
@@ -72,5 +74,16 @@ const maybachContent = {
 };
 
 export default function MaybachPage() {
-  return <CarPageTemplate {...maybachContent} />;
+  return (
+    <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", url: siteUrl },
+          { name: "Our Fleet", url: `${siteUrl}/cars` },
+          { name: "Mercedes-Maybach", url: `${siteUrl}/cars/maybach` },
+        ]}
+      />
+      <CarPageTemplate {...maybachContent} />
+    </>
+  );
 }

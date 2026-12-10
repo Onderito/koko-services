@@ -5,8 +5,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Footer from "@/app/layout/footer";
 import { pageMetadata } from "@/app/data/page-metadata";
-import { whatsappUrl } from "@/app/data/site-config";
+import { siteUrl, whatsappUrl } from "@/app/data/site-config";
 import { AntiHeading, AntiOutlinePill, AntiSection } from "@/app/ui/anti";
+import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 import ArrowButton from "@/app/ui/arrow-button";
 import { CtaBanner } from "@/app/ui/banner";
 import { FleetCards } from "@/app/landing/cars";
@@ -22,6 +23,12 @@ export const metadata: Metadata = pageMetadata({
 export default function FleetPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", url: siteUrl },
+          { name: "Our Fleet", url: `${siteUrl}/cars` },
+        ]}
+      />
       <section data-hero-tone="dark" data-nav-tone="dark" className="relative isolate bg-[#0d1922] text-white">
         <div className="absolute inset-0 -z-10 overflow-hidden">
           <Image

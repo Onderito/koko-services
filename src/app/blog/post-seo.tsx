@@ -6,7 +6,12 @@ import type { Metadata } from "next";
 
 import { siteUrl, type BlogPost } from "../data/blog-posts";
 import { articleUpdatedAt } from "../data/page-dates";
+import { businessName } from "../data/site-config";
 import { cities, vehicles } from "../data/vehicles";
+import BreadcrumbJsonLd from "../ui/schema/breadcrumb-json-ld";
+
+// Posts whose structured data stays exactly as published: the protected terminals guide and the two test articles.
+const KEEP_AS_PUBLISHED = new Set(["nice-cote-dazur-airport-terminals-guide", "nice-airport-private-driver", "private-chauffeur-cannes"]);
 
 export function postMetadata(post: BlogPost): Metadata {
   return {
@@ -97,7 +102,7 @@ function bookingStructuredData(post: BlogPost) {
   return { "@context": "https://schema.org", "@graph": graph };
 }
 
-/** The post's JSON-LD: Article, FAQPage and, for posts with booking calls to action, the breadcrumb and the service. */
+/** The post's JSON-LD: Article, FAQPage, the breadcrumb and, for posts with booking calls to action, the service. */
 export function PostSchemas({ post }: { post: BlogPost }) {
   const rich = post.bookingCta !== undefined;
   const structuredData = {
@@ -113,11 +118,11 @@ export function PostSchemas({ post }: { post: BlogPost }) {
     dateModified: articleUpdatedAt[post.slug] ?? post.publishedAt,
     author: {
       "@type": "Organization",
-      name: "kokolimo",
+      name: KEEP_AS_PUBLISHED.has(post.slug) ? "kokolimo" : businessName,
     },
     publisher: {
       "@type": "Organization",
-      name: "kokolimo",
+      name: KEEP_AS_PUBLISHED.has(post.slug) ? "kokolimo" : businessName,
     },
     mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,
   };
@@ -148,6 +153,16 @@ export function PostSchemas({ post }: { post: BlogPost }) {
       />
       {booking ? (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(booking) }} />
+      ) : null}
+      {/* Posts without booking calls to action get the same breadcrumb as the others: Home, Blog, the post. */}
+      {!booking && !KEEP_AS_PUBLISHED.has(post.slug) ? (
+        <BreadcrumbJsonLd
+          items={[
+            { name: "Home", url: siteUrl },
+            { name: "Blog", url: `${siteUrl}/blog` },
+            { name: post.title, url: `${siteUrl}/blog/${post.slug}` },
+          ]}
+        />
       ) : null}
     </>
   );
