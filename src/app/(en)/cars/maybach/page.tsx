@@ -3,11 +3,14 @@ import { pageMetadata } from "@/app/data/page-metadata";
 import { siteUrl } from "@/app/data/site-config";
 import CarPageTemplate from "@/app/cars/car-page-template";
 import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
+import { vehicles } from "@/app/data/vehicles";
+
+// The description gives the car's starting prices from the price list.
+const car = vehicles.find((v) => v.id === "mercedes-maybach")!;
 
 export const metadata: Metadata = pageMetadata({
   title: "Mercedes Maybach Chauffeur | French Riviera | Kokolimo",
-  description:
-    "Enjoy the ultimate luxury ride with our Mercedes Maybach. Driver service for VIPs, weddings, or executive transfers across the French Riviera.",
+  description: `Mercedes Maybach with a private driver for up to ${car.passengers} passengers: Nice Airport transfers from €${car.prices.nice.transfer}, by the hour from €${car.prices.nice.hourly}, for VIPs, weddings and executives.`,
   path: "/cars/maybach",
   image: "/assets/images/cars/maybach/maybach.webp",
   imageAlt: "A black Mercedes-Maybach on a tree-lined road",

@@ -1,4 +1,4 @@
-import { routeStartingPrices, vehicles } from "./vehicles";
+import { routeStartingPrices, startingPrices, vehicles } from "./vehicles";
 
 export type ServiceCardLink = {
   href: string;
@@ -293,7 +293,7 @@ export const transfersPage: ServicePageConfig = {
   path: "/our-services/transfers",
   metadata: {
     title: "Private Transfers on the French Riviera | kokolimo",
-    description: "Private chauffeur transfers for Nice Airport arrivals, hotel pickups, Monaco rides, Cannes events, and long-distance journeys across the French Riviera.",
+    description: `Private chauffeur transfers at a fixed price: Nice Airport from €${startingPrices.transfer("nice")}, Cannes or Monaco from €${Math.min(startingPrices.transfer("cannes"), startingPrices.transfer("monaco"))}, Saint-Tropez from €${startingPrices.transfer("st-tropez")}, and long-distance rides.`,
     keywords: [
       "private transfers French Riviera",
       "Nice airport transfer",
@@ -403,7 +403,7 @@ export const hourlyChauffeurPage: ServicePageConfig = {
   metadata: {
     title: "Hourly Chauffeur Service on the French Riviera | kokolimo",
     description:
-      "Private hourly chauffeur service in Nice, Cannes, Monaco, and Saint-Tropez for business days, shopping, lunches, and flexible premium travel.",
+      `Private hourly chauffeur service in Nice, Cannes, Monaco and Saint-Tropez from €${startingPrices.hourly} an hour or €${startingPrices.fullDay} a day, for business days, shopping and lunches.`,
     keywords: [
       "hourly chauffeur service French Riviera",
       "private driver by the hour Nice",
@@ -517,7 +517,7 @@ export const chauffeurToursPage: ServicePageConfig = {
   path: "/our-services/private-tours",
   metadata: {
     title: "Chauffeur Tours on the French Riviera | kokolimo",
-    description: "Private chauffeur tours in Nice, Cannes, Monaco, and Saint-Tropez with luxury vehicles, flexible itineraries, and refined touring across the Riviera.",
+    description: `Private chauffeur tours in Nice, Cannes, Monaco and Saint-Tropez from €${startingPrices.hourly} an hour or €${startingPrices.fullDay} a day, with luxury vehicles and flexible itineraries.`,
     keywords: [
       "chauffeur tours French Riviera",
       "private tour Nice chauffeur",
@@ -1785,7 +1785,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
     slug: "nice",
     path: "/our-services/hourly-chauffeur/nice",
     metadata: {
-      title: "Nice Hourly Chauffeur Service | Private Driver | Kokolimo",
+      title: "Private Driver in Nice | Hourly Chauffeur Service | Kokolimo",
       description:
         "Private hourly chauffeur in Nice, starting from €90 an hour or €750 a full day, for business meetings, luxury hotels, shopping and airport pickups.",
       keywords: [
@@ -1801,7 +1801,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Nice",
-    heroTitle: "Hourly Chauffeur Service in Nice",
+    heroTitle: "Private Driver in Nice by the Hour",
     heroDescription:
       "Your private chauffeur stays on standby to take you between seafront hotels, shops, appointments and meetings across Nice.",
     heroImageSrc: "/assets/images/services/nice-transfer.jpeg",
@@ -1893,9 +1893,9 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
     slug: "cannes",
     path: "/our-services/hourly-chauffeur/cannes",
     metadata: {
-      title: "Cannes Hourly Chauffeur Service | kokolimo",
+      title: "Private Driver in Cannes | Hourly Chauffeur Service | Kokolimo",
       description:
-        "Private hourly chauffeur service in Cannes for congresses, Croisette hotels, shopping, dinners, and flexible premium travel.",
+        `Private driver in Cannes by the hour, starting from ${eur(E_CLASS.prices.cannes.hourly)} an hour or ${eur(E_CLASS.prices.cannes.fullDay)} a full day, for congresses, Croisette hotels, shopping and dinners.`,
       keywords: [
         "hourly chauffeur Cannes",
         "private driver Cannes by the hour",
@@ -1905,7 +1905,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Cannes",
-    heroTitle: "Hourly Chauffeur Service in Cannes",
+    heroTitle: "Private Driver in Cannes by the Hour",
     heroDescription:
       "A dedicated chauffeur for Croisette stays, congress schedules, shopping, dinners, and multi-stop days in Cannes.",
     heroImageSrc: "/assets/images/services/cannes-transfer.webp",
@@ -2025,7 +2025,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
     metadata: {
       title: "Monaco Hourly Chauffeur Service | kokolimo",
       description:
-         "Book a private hourly chauffeur in Monaco for business meetings, yacht visits, luxury hotels, shopping, and VIP travel across Monaco and the French Riviera.",
+         `Book a private hourly chauffeur in Monaco, starting from ${eur(E_CLASS.prices.monaco.hourly)} an hour or ${eur(E_CLASS.prices.monaco.fullDay)} a full day, for business meetings, yacht visits, luxury hotels and shopping.`,
       keywords: [
         "hourly chauffeur Monaco",
         "Monaco private driver by the hour",
@@ -2148,7 +2148,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
     slug: "saint-tropez",
     path: "/our-services/hourly-chauffeur/saint-tropez",
     metadata: {
-      title: "Saint-Tropez Hourly Chauffeur Service | Kokolimo",
+      title: "Private Driver in Saint-Tropez | Hourly Chauffeur | Kokolimo",
       description:
         "Hire a private chauffeur in Saint-Tropez by the hour, starting from €90 an hour or €750 a full day, for villas, yachts, beach clubs and restaurants.",
       keywords: [
@@ -2160,7 +2160,7 @@ export const hourlyChauffeurPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Saint-Tropez",
-    heroTitle: "Hourly Chauffeur Service in Saint-Tropez",
+    heroTitle: "Private Driver in Saint-Tropez by the Hour",
     heroDescription:
       "One chauffeur stays with you between villas, beach clubs, lunch and shopping, and adapts as summer plans change.",
     heroImageSrc: "/assets/images/services/saint-tropez.webp",

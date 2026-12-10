@@ -12,11 +12,14 @@ import ArrowButton from "@/app/ui/arrow-button";
 import { CtaBanner } from "@/app/ui/banner";
 import { FleetCards } from "@/app/landing/cars";
 import { PhoneLink } from "@/app/landing/cta-closer";
+import { vehicles } from "@/app/data/vehicles";
+
+// The description gives each car's starting price (one way from Nice Airport) from the price list.
+const from = (id: string) => vehicles.find((v) => v.id === id)!.prices.nice.transfer;
 
 export const metadata: Metadata = pageMetadata({
   title: "Our Fleet | Mercedes E-Class, S-Class, V-Class & Maybach | kokolimo",
-  description:
-    "Kokolimo's chauffeur-driven fleet on the French Riviera: Mercedes E-Class, S-Class, V-Class for up to 7 passengers, and Mercedes-Maybach, with fixed fares confirmed before the ride.",
+  description: `Kokolimo's chauffeur-driven Mercedes fleet on the French Riviera: E-Class from €${from("mercedes-e")}, V-Class for up to 7 from €${from("mercedes-v")}, S-Class from €${from("mercedes-s")} and Maybach from €${from("mercedes-maybach")}.`,
   path: "/cars",
 });
 
