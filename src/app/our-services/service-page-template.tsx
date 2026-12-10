@@ -254,7 +254,7 @@ function Hero({ config, actionLabel, actionHref, askHref, askLabel, priceLine }:
 
       <div className="mx-auto flex max-w-[1240px] flex-col justify-center px-4 pb-[268px] pt-[calc(var(--header-h)+3.5rem)] sm:pb-[300px] md:px-6 lg:min-h-[600px] lg:pb-20 lg:pt-[calc(var(--header-h)+4.5rem)]">
         <h1 className="max-w-[640px] text-[38px] font-bold leading-[1.06] tracking-[-0.025em] sm:text-[48px] lg:text-[56px]" style={{ textWrap: "balance" }}>
-          <Accent text={config.heroTitle} accent={heroAccent(config.heroTitle, config.locale)} tone="dark" />
+          <Accent text={config.heroTitle} accent={heroAccent(config.heroTitle, config.locale)} tone="dark" fade />
         </h1>
         <p className="mt-5 max-w-[540px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">{config.heroDescription}</p>
         {priceLine && <p className="mt-4 max-w-[540px] text-[15px] font-semibold leading-relaxed text-[#d4b471] md:text-[16px]">{priceLine}</p>}

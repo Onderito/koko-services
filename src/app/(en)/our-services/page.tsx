@@ -12,6 +12,7 @@ import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 import { AntiCard, AntiHeading, AntiOutlinePill, AntiSection, AntiTextLink, GoldArrow } from "@/app/ui/anti";
 import ArrowButton from "@/app/ui/arrow-button";
 import { CtaBanner } from "@/app/ui/banner";
+import { GOLD_FADE } from "@/app/ui/kit";
 import { PhoneLink } from "@/app/landing/cta-closer";
 
 export const metadata: Metadata = pageMetadata({
@@ -48,7 +49,7 @@ export default function OurServicesPage() {
         </div>
         <div className="mx-auto flex min-h-[560px] max-w-[1240px] flex-col justify-end px-4 pb-14 pt-[calc(var(--header-h)+3.5rem)] md:px-6 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <h1 className="max-w-[720px] text-[40px] font-bold leading-[1.05] tracking-[-0.025em] md:text-[60px]">
-            Our <span className="text-[#d4b471]">Services</span>
+            Our <span className={GOLD_FADE}>Services</span>
           </h1>
           <p className="mt-5 max-w-[600px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">
             We offer private chauffeur services across the French Riviera: Nice Airport and private transfers, hourly chauffeur hire, private tours, yacht transfers and

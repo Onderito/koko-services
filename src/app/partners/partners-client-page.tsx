@@ -275,7 +275,7 @@ export default function PartnersClientPage() {
           <div className="grid gap-y-6 lg:grid-cols-2 lg:gap-x-16">
             <div className="lg:col-start-1 lg:row-start-1">
               <h1 className="text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[68px]" style={{ textWrap: "balance" }}>
-                <Accent text={`Partner With ${businessName}`} accent={businessName} tone="dark" />
+                <Accent text={`Partner With ${businessName}`} accent={businessName} tone="dark" fade />
               </h1>
               <p className="mt-5 max-w-[520px] text-[18px] font-semibold leading-snug tracking-[-0.01em] md:text-[20px]">
                 The French Riviera&apos;s premium chauffeur service for travel

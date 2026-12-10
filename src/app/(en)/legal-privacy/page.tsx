@@ -72,7 +72,7 @@ export default function LegalNotice() {
       <header data-hero-tone="dark" data-nav-tone="dark" className="bg-[#0d1922] text-white">
         <div className="mx-auto max-w-[1240px] px-4 pb-14 pt-[calc(var(--header-h)+3.5rem)] md:px-6 md:pb-16 lg:pb-20 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <h1 className="max-w-[780px] text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[64px]" style={{ textWrap: "balance" }}>
-            <Accent text="Legal notice & privacy policy" accent="privacy policy" tone="dark" />
+            <Accent text="Legal notice & privacy policy" accent="privacy policy" tone="dark" fade />
           </h1>
           <p className="mt-5 text-[17px] text-white/70 md:text-[18px]">Updated 19 September 2026</p>
         </div>

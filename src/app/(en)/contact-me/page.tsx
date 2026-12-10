@@ -24,7 +24,7 @@ export default function ContactMe() {
       <section data-hero-tone="dark" data-nav-tone="dark" className="bg-[#0d1922] text-white">
         <div className="mx-auto max-w-[1240px] px-4 pb-14 pt-[calc(var(--header-h)+3.5rem)] md:px-6 md:pb-16 lg:pb-20 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <h1 className="max-w-[760px] text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[64px]" style={{ textWrap: "balance" }}>
-            <Accent text="Contact Me" accent="Me" tone="dark" />
+            <Accent text="Contact Me" accent="Me" tone="dark" fade />
           </h1>
           <p className="mt-5 max-w-[660px] text-[17px] leading-relaxed text-white/80 md:text-[18px]" style={{ textWrap: "pretty" }}>
             Tell us about your ride and we&apos;ll get back to you with a tailored quote as soon as possible.

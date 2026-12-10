@@ -14,6 +14,7 @@ import Footer from "../layout/footer";
 import FooterComponent from "../our-services/footer-component";
 import { AntiSection } from "../ui/anti";
 import ArrowButton from "../ui/arrow-button";
+import { GOLD_FADE } from "../ui/kit";
 
 type Feature = {
   name: string;
@@ -146,7 +147,7 @@ export default function CarPageTemplate({
           <div className="relative z-10 max-w-[600px] lg:max-w-[520px] xl:max-w-[600px]">
             <h1 className="text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[56px] xl:text-[64px]" style={{ textWrap: "balance" }}>
               {titlePrefix}
-              <span className="text-[#e2b04a]">{titleHighlight}</span>
+              <span className={GOLD_FADE}>{titleHighlight}</span>
             </h1>
             <p className="mt-5 max-w-[540px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">{heroDescription}</p>
             <div className="mt-8">

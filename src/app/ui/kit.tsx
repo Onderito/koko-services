@@ -11,6 +11,10 @@ export type Tone = "light" | "paper" | "dark";
 export const INK = "#0f1115";
 export const GOLD = "#e8ba64";
 export const GOLD_DEEP = "#9a7a3e"; // gold text on light backgrounds (contrast)
+/** The gold-to-warm-white fade of the page titles (the home hero's). Dark backgrounds only; each wrapped line gets the
+ *  whole fade. */
+export const GOLD_FADE =
+  "bg-[linear-gradient(90deg,#d4b471_0%,#ead3a2_45%,#fffaf1_100%)] bg-clip-text text-transparent [-webkit-box-decoration-break:clone] [box-decoration-break:clone]";
 
 const SECTION_BG: Record<Tone, string> = {
   light: "bg-white text-[#0f1115]",
@@ -43,14 +47,15 @@ export function Eyebrow({ children, tone = "light", className = "" }: { children
   );
 }
 
-/** Shows `accent` (a word or phrase already in `title`) in gold. The text itself never changes. */
-export function Accent({ text, accent, tone = "light" }: { text: string; accent?: string; tone?: Tone }) {
+/** Shows `accent` (a word or phrase already in `title`) in gold; `fade` (page titles on a dark hero) gives it the gold
+ *  fade. The text itself never changes. */
+export function Accent({ text, accent, tone = "light", fade = false }: { text: string; accent?: string; tone?: Tone; fade?: boolean }) {
   const i = accent ? text.lastIndexOf(accent) : -1;
   if (!accent || i < 0) return <>{text}</>;
   return (
     <>
       {text.slice(0, i)}
-      <span className={tone === "dark" ? "text-[#d4b471]" : "text-[#9a7a3e]"}>{accent}</span>
+      <span className={tone === "dark" ? (fade ? GOLD_FADE : "text-[#d4b471]") : "text-[#9a7a3e]"}>{accent}</span>
       {text.slice(i + accent.length)}
     </>
   );

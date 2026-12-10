@@ -34,7 +34,7 @@ export function BlogBandHero({
         <div>
           {before}
           <h1 className="max-w-[860px] text-[38px] font-bold leading-[1.06] tracking-[-0.025em] sm:text-[50px] lg:text-[60px]" style={{ textWrap: "balance" }}>
-            <Accent text={title} accent={accent} tone="dark" />
+            <Accent text={title} accent={accent} tone="dark" fade />
           </h1>
           <p className="mt-5 max-w-[640px] text-[17px] leading-relaxed text-white/75 md:text-[18px]">{intro}</p>
         </div>

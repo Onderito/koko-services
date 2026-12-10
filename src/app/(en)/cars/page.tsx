@@ -10,6 +10,7 @@ import { AntiHeading, AntiOutlinePill, AntiSection } from "@/app/ui/anti";
 import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 import ArrowButton from "@/app/ui/arrow-button";
 import { CtaBanner } from "@/app/ui/banner";
+import { GOLD_FADE } from "@/app/ui/kit";
 import { FleetCards } from "@/app/landing/cars";
 import { PhoneLink } from "@/app/landing/cta-closer";
 import { vehicles } from "@/app/data/vehicles";
@@ -47,7 +48,7 @@ export default function FleetPage() {
         </div>
         <div className="mx-auto flex min-h-[520px] max-w-[1240px] flex-col justify-end px-4 pb-14 pt-[calc(var(--header-h)+3.5rem)] md:px-6 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <h1 className="max-w-[720px] text-[40px] font-bold leading-[1.05] tracking-[-0.025em] md:text-[60px]">
-            Our Chauffeur <span className="text-[#d4b471]">Fleet</span>
+            Our Chauffeur <span className={GOLD_FADE}>Fleet</span>
           </h1>
           <p className="mt-5 max-w-[600px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">
             Four Mercedes, each driven by your private chauffeur: the E-Class and S-Class saloons, the V-Class for up to 7 passengers, and the Maybach for
