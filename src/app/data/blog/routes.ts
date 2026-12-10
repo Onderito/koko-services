@@ -250,7 +250,7 @@ export const routePosts: BlogPost[] = [
     ],
     ctaTitle: "Book your Nice Airport to Cannes transfer",
     ctaDescription:
-      "Reserve a private chauffeur for a smooth, door-to-door arrival in Cannes — ideal for the Film Festival, congresses and Croisette hotels.",
+      "Reserve a private chauffeur for a smooth, door-to-door arrival in Cannes: ideal for the Film Festival, congresses and Croisette hotels.",
     ctaHref: "/our-services/transfers/cannes-airport-transfer",
     ctaLabel: "See Cannes transfer details",
   },
@@ -402,7 +402,7 @@ export const routePosts: BlogPost[] = [
       "Cap d'Antibes chauffeur from Nice Airport",
     ],
     intro:
-      "Cap d'Antibes is the Riviera at its most discreet: a green peninsula of walled estates, umbrella pines and legendary hotels, just west of Antibes and about 22 kilometres from Nice Côte d'Azur Airport. Guests here value privacy above all, and a [private chauffeur](/our-services/transfers/antibes-transfer) delivers exactly that: a calm, door-to-door arrival at your villa or hotel gate with no fuss. Here is how the Nice Airport to Cap d'Antibes transfer works.",
+      "Cap d'[Antibes](/blog/antibes-juan-les-pins-guide) is the Riviera at its most discreet: a green peninsula of walled estates, umbrella pines and legendary hotels, just west of Antibes and about 22 kilometres from Nice Côte d'Azur Airport. Guests here value privacy above all, and a [private chauffeur](/our-services/transfers/antibes-transfer) delivers exactly that: a calm, door-to-door arrival at your villa or hotel gate with no fuss. Here is how the Nice Airport to Cap d'Antibes transfer works.",
     sections: [
       {
         id: "distance-and-time",
@@ -426,7 +426,7 @@ export const routePosts: BlogPost[] = [
           "A professional chauffeur understands this: a quiet vehicle, a driver who knows the gates and access codes of the peninsula, and a low-key arrival that suits guests who prefer to stay out of the spotlight.",
         ],
         bullets: [
-          "Direct arrival at Hotel du Cap-Eden-Roc and private villas",
+          "Direct arrival at [Hotel du Cap-Eden-Roc](/blog/hotel-du-cap-eden-roc-transfer) and private villas",
           "Discreet, professional service for high-profile guests",
           "Local knowledge of the Cap's narrow lanes and gates",
           "Return transfers and standby chauffeur hire available",
@@ -436,21 +436,21 @@ export const routePosts: BlogPost[] = [
         id: "prices",
         title: "How much is a Nice Airport to Cap d'Antibes transfer?",
         paragraphs: [
-          "Indicative guide prices from Nice Airport are shown below; the final quote adapts to timing, exact address and luggage.",
+          "Indicative guide prices from [Nice Airport](/our-services/transfers/nice-airport-transfer) are shown below; the final quote adapts to timing, exact address and luggage.",
         ],
         bullets: [
-          "Mercedes E-Class (up to 3 passengers): from €120",
-          "Mercedes V-Class van (up to 7 passengers): from €150",
-          "Mercedes S-Class (up to 3 passengers): from €190",
-          "Mercedes Maybach (up to 3 passengers): from €350",
+          "[Mercedes E-Class](/cars/class-e) (up to 3 passengers): from €120",
+          "[Mercedes V-Class van](/cars/class-v) (up to 7 passengers): from €150",
+          "[Mercedes S-Class](/cars/class-s) (up to 3 passengers): from €190",
+          "Mercedes [Maybach](/cars/maybach) (up to 3 passengers): from €350",
         ],
       },
       {
         id: "what-to-expect",
         title: "What to expect on arrival",
         paragraphs: [
-          "Your chauffeur meets you inside the Nice Airport arrivals hall, tracks the flight, and drives you straight to the Cap. Because the peninsula is compact, it pairs naturally with a wider day of chauffeur hire along the coast.",
-          "Whether you are checking in at Eden-Roc, arriving at a rented villa or visiting for lunch, the transfer is the same seamless, private experience from door to door.",
+          "Your chauffeur meets you inside the [Nice Airport](/our-services/transfers/nice-airport-transfer) arrivals hall, tracks the flight, and drives you straight to the Cap. Because the peninsula is compact, it pairs naturally with a wider day of chauffeur hire along the coast.",
+          "Whether you are checking in at [Eden-Roc](/blog/hotel-du-cap-eden-roc-transfer), arriving at a rented villa or visiting for lunch, the transfer is the same seamless, private experience from door to door.",
         ],
       },
     ],
@@ -489,7 +489,7 @@ export const routePosts: BlogPost[] = [
     slug: "nice-airport-to-saint-jean-cap-ferrat",
     title: "Nice Airport to Saint-Jean-Cap-Ferrat",
     description:
-      "Nice Airport to Saint-Jean-Cap-Ferrat by private chauffeur — route, journey time, guide prices and quiet, door-to-door arrivals on the peninsula.",
+      "Nice Airport to Saint-Jean-Cap-Ferrat by private chauffeur: route, journey time, guide prices and quiet, door-to-door arrivals on the peninsula.",
     excerpt:
       "Route, journey time, guide prices and quiet, door-to-door arrivals on the exclusive Saint-Jean-Cap-Ferrat peninsula.",
     category: "Airport Transfer",
@@ -514,7 +514,7 @@ export const routePosts: BlogPost[] = [
         title: "How far is Saint-Jean-Cap-Ferrat from Nice Airport?",
         paragraphs: [
           "Cap-Ferrat lies about 20 km east of Nice Airport, roughly 25 to 30 minutes away depending on traffic through and around Nice. The route runs east along the coast or the Basse Corniche past Villefranche-sur-Mer.",
-          "Once on the peninsula, the roads are quiet and residential, winding between hedged estates down to the port and the beaches — a place a chauffeur reaches far more easily than a visiting driver.",
+          "Once on the peninsula, the roads are quiet and residential, winding between hedged estates down to the port and the beaches: a place a chauffeur reaches far more easily than a visiting driver.",
         ],
         bullets: [
           "Distance: about 20 km east of the airport",
@@ -828,7 +828,7 @@ export const routePosts: BlogPost[] = [
       "Mougins chauffeur from Nice Airport",
     ],
     intro:
-      "Mougins is a perched village of art galleries and celebrated restaurants in the hills just above Cannes, about 25 kilometres west of Nice Airport. A haven for gourmets and collectors — and once Picasso's final home — it makes a refined alternative to the coast. A private chauffeur takes you straight to its cobbled gates. Here is what to know about the Nice Airport to Mougins transfer.",
+      "Mougins is a perched village of art galleries and celebrated restaurants in the hills just above Cannes, about 25 kilometres west of Nice Airport. A haven for gourmets and collectors, and once Picasso's final home, it makes a refined alternative to the coast. A private chauffeur takes you straight to its cobbled gates. Here is what to know about the Nice Airport to Mougins transfer.",
     sections: [
       {
         id: "distance-and-time",
@@ -929,13 +929,13 @@ export const routePosts: BlogPost[] = [
       "Grasse chauffeur from Nice Airport",
     ],
     intro:
-      "Grasse is the perfume capital of the world, a medieval hill town above Cannes surrounded by the flower fields that feed its historic houses — Fragonard, Molinard and Galimard. About 30 kilometres from Nice Airport, it is an inland escape from the coast, and a [private chauffeur](/our-services/transfers/nice-airport-transfer) turns the winding drive into an easy one. Here is what to know about the Nice Airport to Grasse transfer.",
+      "Grasse is the perfume capital of the world, a medieval hill town above [Cannes](/blog/best-things-to-do-in-cannes) surrounded by the flower fields that feed its historic houses: Fragonard, Molinard and Galimard. About 30 kilometres from Nice Airport, it is an inland escape from the coast, and a [private chauffeur](/our-services/transfers/nice-airport-transfer) turns the winding drive into an easy one. Here is what to know about the Nice Airport to Grasse transfer.",
     sections: [
       {
         id: "distance-and-time",
         title: "How far is Grasse from Nice Airport?",
         paragraphs: [
-          "Grasse is about 30 km from Nice Airport, roughly 35 to 40 minutes by road as you climb inland from the coast into the Provençal hills above Cannes.",
+          "Grasse is about 30 km from [Nice Airport](/our-services/transfers/nice-airport-transfer), roughly 35 to 40 minutes by road as you climb inland from the coast into the Provençal hills above Cannes.",
           "The old town is steep and medieval, so a chauffeur brings you as close as the streets allow, whether for a perfumery visit or a stay in the hills.",
         ],
         bullets: [
@@ -956,7 +956,7 @@ export const routePosts: BlogPost[] = [
           "Direct arrival at the perfume houses and old town",
           "Perfumery tours and workshops made easy",
           "A calm inland contrast to the coast",
-          "Simple to combine with Cannes and Mougins",
+          "Simple to combine with [Cannes](/our-services/hourly-chauffeur/cannes) and Mougins",
         ],
       },
       {
@@ -966,10 +966,10 @@ export const routePosts: BlogPost[] = [
           "Indicative guide prices from Nice Airport are shown below; the final quote adapts to timing, exact drop-off and luggage.",
         ],
         bullets: [
-          "Mercedes E-Class (up to 3 passengers): from €160",
-          "Mercedes V-Class van (up to 7 passengers): from €190",
-          "Mercedes S-Class (up to 3 passengers): from €230",
-          "Mercedes Maybach (up to 3 passengers): from €450",
+          "[Mercedes E-Class](/cars/class-e) (up to 3 passengers): from €160",
+          "[Mercedes V-Class van](/cars/class-v) (up to 7 passengers): from €190",
+          "[Mercedes S-Class](/cars/class-s) (up to 3 passengers): from €230",
+          "Mercedes [Maybach](/cars/maybach) (up to 3 passengers): from €450",
         ],
       },
       {
@@ -977,7 +977,7 @@ export const routePosts: BlogPost[] = [
         title: "What to expect on arrival",
         paragraphs: [
           "Your chauffeur meets you at the airport and drives inland to Grasse, handling the climbing roads while you take in the countryside. Drop-off can be a perfumery, a hotel or a villa in the hills.",
-          "Grasse pairs well with Mougins and Cannes for a chauffeur-driven day that mixes the coast and the backcountry.",
+          "Grasse pairs well with [Mougins](/blog/nice-airport-to-mougins) and Cannes for a chauffeur-driven day that mixes the coast and the backcountry.",
         ],
       },
     ],
@@ -1031,13 +1031,13 @@ export const routePosts: BlogPost[] = [
       "helicopter transfer Monaco",
     ],
     intro:
-      "There are two classic ways to travel from [Nice Côte d'Azur Airport to Monaco](/our-services/transfers/monaco-airport-transfer): a private chauffeur by road, or a helicopter that skims the coast in about seven minutes. Each has its moment. This guide compares the car and the helicopter — journey time, cost and comfort — and explains how a chauffeur fits into both, with a ground transfer at each end of a flight.",
+      "There are two classic ways to travel from [Nice Côte d'Azur Airport to Monaco](/our-services/transfers/monaco-airport-transfer): a private chauffeur by road, or a helicopter that skims the coast in about seven minutes. Each has its moment. This guide compares the car and the helicopter (journey time, cost and comfort) and explains how a chauffeur fits into both, with a ground transfer at each end of a flight.",
     sections: [
       {
         id: "car-vs-helicopter",
         title: "Car or helicopter: the quick comparison",
         paragraphs: [
-          "The private car is door-to-door: your chauffeur meets you in arrivals and drives you straight to your Monaco address in 30 to 45 minutes, with all your luggage and no changes. The helicopter is faster and unforgettable (roughly seven minutes in the air between Nice and the Monaco heliport in Fontvieille), but it needs a short transfer at each end.",
+          "The private car is door-to-door: your chauffeur meets you in arrivals and drives you straight to your Monaco address in 30 to 45 minutes, with all your luggage and no changes. The helicopter is faster and unforgettable (roughly seven minutes in the air between [Nice](/blog/getting-around-nice) and the Monaco heliport in Fontvieille), but it needs a short transfer at each end.",
           "For most arrivals, the car is the simplest and best-value choice. The helicopter comes into its own when time is tight, when traffic is heavy during the Grand Prix or Yacht Show, or when the flight itself is part of the experience.",
         ],
         bullets: [
@@ -1051,11 +1051,11 @@ export const routePosts: BlogPost[] = [
         id: "costs",
         title: "Indicative costs",
         paragraphs: [
-          "A private car transfer from Nice Airport to Monaco starts from around €150 in a Mercedes E-Class. A helicopter seat is typically from around €195 per person, plus the short chauffeur transfers between the heliports and your final address.",
+          "A private car [transfer from Nice Airport to Monaco](/our-services/transfers/monaco-airport-transfer) starts from around €150 in a [Mercedes E-Class](/cars/class-e). A helicopter seat is typically from around €195 per person, plus the short chauffeur transfers between the heliports and your final address.",
           "For a couple with light luggage in a hurry, the helicopter can be surprisingly competitive; for a family or anyone with several bags, the car is usually the clear choice.",
         ],
         bullets: [
-          "Private car: from €150 (E-Class), €220 (S-Class)",
+          "Private car: from €150 (E-Class), €220 ([S-Class](/cars/class-s))",
           "Helicopter: from around €195 per person (indicative)",
           "Helicopter also needs ground transfers at both ends",
           "Final pricing depends on timing, season and party size",
@@ -1065,7 +1065,7 @@ export const routePosts: BlogPost[] = [
         id: "how-we-help",
         title: "How a chauffeur fits into a helicopter transfer",
         paragraphs: [
-          "Even if you fly, you still need a car at each end — from the Nice Airport terminal to the helipad, and from the Monaco heliport to your hotel or yacht. A chauffeur handles both, timed to the flight, so the whole journey is seamless.",
+          "Even if you fly, you still need a car at each end, from the [Nice Airport](/our-services/transfers/nice-airport-transfer) terminal to the helipad and from the Monaco heliport to your hotel or yacht. A chauffeur handles both, timed to the flight, so the whole journey is seamless.",
           "We can arrange the complete door-to-door experience, whether you choose the road the whole way or add a helicopter leg for speed.",
         ],
       },
@@ -1271,7 +1271,7 @@ export const routePosts: BlogPost[] = [
       {
         question: "Is meet-and-greet worth it?",
         answer:
-          "For most travellers, yes — especially after long flights or with luggage, children or a tight schedule. It removes the stress from arrival.",
+          "For most travellers, yes, especially after long flights or with luggage, children or a tight schedule. It removes the stress from arrival.",
       },
       {
         question: "Do your Nice Airport transfers include meet-and-greet?",
@@ -1426,7 +1426,7 @@ export const routePosts: BlogPost[] = [
         id: "by-boat",
         title: "By boat across the bay",
         paragraphs: [
-          "In season, boats connect Saint-Tropez with ports along the coast such as Sainte-Maxime, Cannes and Nice, and a private boat transfer turns the approach into a scenic highlight — arriving at the old port by water, past the yachts.",
+          "In season, boats connect Saint-Tropez with ports along the coast such as Sainte-Maxime, Cannes and Nice, and a private boat transfer turns the approach into a scenic highlight, arriving at the old port by water, past the yachts.",
           "The catch is that a boat still needs a car at each end, to and from the ports, and it runs to a schedule and the weather. It is wonderful when it works, but less flexible than the road.",
         ],
         bullets: [
@@ -1513,7 +1513,7 @@ export const routePosts: BlogPost[] = [
       "ski transfer French Riviera",
     ],
     intro:
-      "One of the Riviera's best-kept secrets is how close the skiing is: from the beaches of Nice you can reach the slopes of Isola 2000 in around two hours. It is the nearest ski resort to the coast, high in the Maritime Alps, and a [private chauffeur](/our-services/transfers/long-distance-transfer) makes the mountain journey safe and comfortable — luggage, skis and all. Here is what to know about the Nice Airport to Isola 2000 transfer.",
+      "One of the Riviera's best-kept secrets is how close the skiing is: from the beaches of [Nice](/blog/best-things-to-do-in-nice) you can reach the slopes of Isola 2000 in around two hours. It is the nearest ski resort to the coast, high in the Maritime Alps, and a [private chauffeur](/our-services/transfers/long-distance-transfer) makes the mountain journey safe and comfortable (luggage, skis and all). Here is what to know about the Nice Airport to Isola 2000 transfer.",
     sections: [
       {
         id: "distance-and-time",
@@ -1548,7 +1548,7 @@ export const routePosts: BlogPost[] = [
         title: "Beaches and slopes in one trip",
         paragraphs: [
           "The proximity of Isola 2000 makes a rare combination possible: a morning on the Riviera and an afternoon on the slopes, or a stay that mixes both. A chauffeur is the thread that links the coast and the mountains without the logistics of a rental car.",
-          "Indicative pricing for the mountain transfer starts from around €350, with a V-Class recommended for groups; the final quote reflects the season, timing and vehicle.",
+          "Indicative pricing for the mountain transfer starts from around €350, with a [V-Class](/cars/class-v) recommended for groups; the final quote reflects the season, timing and vehicle.",
         ],
       },
     ],
@@ -1561,7 +1561,7 @@ export const routePosts: BlogPost[] = [
       {
         question: "Is Isola 2000 really close to the Riviera?",
         answer:
-          "Yes. At about 90 km from Nice, it is the nearest ski resort to the coast — close enough to combine beaches and slopes in one trip.",
+          "Yes. At about 90 km from Nice, it is the nearest ski resort to the coast, close enough to combine beaches and slopes in one trip.",
       },
       {
         question: "Which vehicle is best for a ski transfer?",
@@ -1607,13 +1607,13 @@ export const routePosts: BlogPost[] = [
       "corporate transfer French Riviera",
     ],
     intro:
-      "Sophia Antipolis is the largest technology park in Europe, a green campus of research centres and company headquarters in the hills between Antibes and Valbonne, about 20 kilometres from Nice Airport. For the business travellers who pass through it, punctuality is everything — which is exactly what a [private chauffeur](/our-services/transfers/nice-airport-transfer) delivers. Here is what to know about the Nice Airport to Sophia Antipolis transfer.",
+      "Sophia Antipolis is the largest technology park in Europe, a green campus of research centres and company headquarters in the hills between [Antibes](/blog/antibes-juan-les-pins-guide) and Valbonne, about 20 kilometres from Nice Airport. For the business travellers who pass through it, punctuality is everything, which is exactly what a [private chauffeur](/our-services/transfers/nice-airport-transfer) delivers. Here is what to know about the Nice Airport to Sophia Antipolis transfer.",
     sections: [
       {
         id: "distance-and-time",
         title: "How far is Sophia Antipolis from Nice Airport?",
         paragraphs: [
-          "Sophia Antipolis is about 20 km west of Nice Airport, roughly 30 minutes by road via the A8 and the roads inland from Antibes. The park is spread over a large wooded area, so knowing the right building and entrance saves time.",
+          "Sophia Antipolis is about 20 km west of Nice Airport, roughly 30 minutes by road via the A8 and the roads inland from [Antibes](/blog/antibes-juan-les-pins-guide). The park is spread over a large wooded area, so knowing the right building and entrance saves time.",
           "A chauffeur delivers you straight to your meeting, conference or hotel within the park, rather than hunting for an address across the campus.",
         ],
         bullets: [
@@ -1644,17 +1644,17 @@ export const routePosts: BlogPost[] = [
           "Indicative guide prices from Nice Airport are shown below; the final quote adapts to timing, exact building and luggage.",
         ],
         bullets: [
-          "Mercedes E-Class (up to 3 passengers): from €130",
-          "Mercedes V-Class van (up to 7 passengers): from €160",
-          "Mercedes S-Class (up to 3 passengers): from €200",
-          "Mercedes Maybach (up to 3 passengers): from €370",
+          "[Mercedes E-Class](/cars/class-e) (up to 3 passengers): from €130",
+          "[Mercedes V-Class van](/cars/class-v) (up to 7 passengers): from €160",
+          "[Mercedes S-Class](/cars/class-s) (up to 3 passengers): from €200",
+          "Mercedes [Maybach](/cars/maybach) (up to 3 passengers): from €370",
         ],
       },
       {
         id: "what-to-expect",
         title: "What to expect on arrival",
         paragraphs: [
-          "Your chauffeur meets you at the airport and drives inland to the park, delivering you to your building or hotel. Because Sophia Antipolis sits near Antibes, Cannes and the coast, it pairs easily with wider chauffeur-driven business travel on the Riviera.",
+          "Your chauffeur [meets you at the airport](/our-services/transfers/nice-airport-transfer) and drives inland to the park, delivering you to your building or hotel. Because Sophia Antipolis sits near Antibes, Cannes and the coast, it pairs easily with wider chauffeur-driven business travel on the Riviera.",
           "Return transfers and early-morning departures for flights home are simple to arrange.",
         ],
       },

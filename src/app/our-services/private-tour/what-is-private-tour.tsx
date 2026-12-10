@@ -31,8 +31,7 @@ export default function WhatIsPrivateTour() {
         <div className="relative overflow-hidden flex flex-col justify-center xl:justify-start items-center bg-[#F9FAFB] p-4 py-10 rounded-2xl border-[0.5px] border-[#E5E5E5] xl:max-w-3xl xl:h-[410px] ">
           <h3 className="heading-3 text-[#404040] ">Your Experience</h3>
           <p className="relative z-20 text-center mt-4 body-text ">
-            Tell us what you love—scenic drives, hidden villages, beaches, or
-            heritage—and we’ll adapt on the fly. Book by the hour or full day;
+            Tell us what you love (scenic drives, hidden villages, beaches, or heritage) and we’ll adapt on the fly. Book by the hour or full day;
             enjoy a quiet, comfortable ride with a knowledgeable local guide.
           </p>
           <Image

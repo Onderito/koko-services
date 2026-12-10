@@ -4000,7 +4000,7 @@ export const yachtTransferPages: Record<string, ServicePageConfig> = {
     heroImageAlt: "Private jet to yacht transfer at Nice with a black Mercedes and chauffeur",
     introTitle: "The Riviera's Yachting Gateway",
     introDescription:
-      "Nice Airport sits in the middle of the coast, so most marinas are a short drive away — the smoothest link from the aircraft to the gangway.",
+      "Nice Airport sits in the middle of the coast, so most marinas are a short drive away (the smoothest link from the aircraft to the gangway).",
     panels: [
       {
         title: "Met on Arrival",
@@ -4218,7 +4218,7 @@ export const eventsPage: ServicePageConfig = {
   heroImageAlt: "Luxury event chauffeur with a black Mercedes arriving at a Riviera event",
   introTitle: "Arrive Through the Crowds",
   introDescription:
-    "The Riviera's events fill the coast to capacity and close its roads — exactly when a chauffeur who knows the diversions is worth its place.",
+    "The Riviera's events fill the coast to capacity and close its roads: exactly when a chauffeur who knows the diversions is worth its place.",
   panels: [
     {
       title: "On Call Through the Event",

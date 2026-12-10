@@ -63,13 +63,13 @@ export const destinationPosts: BlogPost[] = [
       "things to see in Nice France",
     ],
     intro:
-      "Nice is the capital of the French Riviera and the perfect base for exploring the coast. It blends a grand seafront, a sun-baked old town, hilltop views and world-class art into a city that rewards both a flying visit and a long stay. Here are the best things to do in Nice and how a [private chauffeur](/our-services/private-tours) helps you see more of them in the time you have.",
+      "[Nice](/blog/getting-around-nice) is the capital of the French Riviera and the perfect base for exploring the coast. It blends a grand seafront, a sun-baked old town, hilltop views and world-class art into a city that rewards both a flying visit and a long stay. Here are the best things to do in Nice and how a [private chauffeur](/our-services/private-tours) helps you see more of them in the time you have.",
     sections: [
       {
         id: "promenade",
         title: "Stroll the Promenade des Anglais",
         paragraphs: [
-          "The Promenade des Anglais is Nice's signature: a sweeping seafront boulevard curving along the Baie des Anges, lined with palm trees, the famous blue chairs and belle-époque grand hotels like the Negresco. It is the place to walk, cycle or simply watch the sea.",
+          "The Promenade des Anglais is Nice's signature: a sweeping seafront boulevard curving along the Baie des Anges, lined with palm trees, the famous blue chairs and belle-époque grand hotels like the [Negresco](/blog/hotel-negresco-nice-transfer). It is the place to walk, cycle or simply watch the sea.",
           "At one end, the pebble beach and the port; at the other, the airport. A chauffeur can drop you at the quieter western stretch and collect you in the old town, so you enjoy the walk without doubling back.",
         ],
         bullets: [
@@ -83,7 +83,7 @@ export const destinationPosts: BlogPost[] = [
         id: "old-town",
         title: "Explore Vieux Nice and the Cours Saleya",
         paragraphs: [
-          "Old Nice is a warren of narrow lanes, ochre façades and baroque churches, alive with cafés and shops. At its heart, the Cours Saleya hosts a famous flower and produce market by day and restaurant tables by night.",
+          "Old [Nice](/blog/getting-around-nice) is a warren of narrow lanes, ochre façades and baroque churches, alive with cafés and shops. At its heart, the Cours Saleya hosts a famous flower and produce market by day and restaurant tables by night.",
           "This is the place to taste local specialities (socca, salade niçoise, pissaladière) and to lose an afternoon wandering. It is pedestrian, so a chauffeur drops you at the edge and meets you afterwards.",
         ],
         bullets: [
@@ -171,7 +171,7 @@ export const destinationPosts: BlogPost[] = [
       "Monaco day trip",
     ],
     intro:
-      "Monaco packs a great deal into two square kilometres: a fairytale palace, a legendary casino, world-class museums and a harbour full of superyachts. It is perfectly possible to see the best of it in a single day, especially with a chauffeur to bridge its steep hills and one-way streets. Here is a perfect one-day Monaco itinerary.",
+      "[Monaco](/our-services/private-tours/monaco) packs a great deal into two square kilometres: a fairytale palace, a legendary casino, world-class museums and a harbour full of superyachts. It is perfectly possible to see the best of it in a single day, especially with a chauffeur to bridge its steep hills and one-way streets. Here is a perfect one-day Monaco itinerary.",
     sections: [
       {
         id: "morning",
@@ -205,7 +205,7 @@ export const destinationPosts: BlogPost[] = [
         id: "afternoon",
         title: "Afternoon: Monte-Carlo and the Casino",
         paragraphs: [
-          "Cross to Monte-Carlo for the Place du Casino: the belle-époque Casino de Monte-Carlo, the Hôtel de Paris and the Café de Paris, framed by manicured gardens and, usually, a line-up of exceptional cars.",
+          "Cross to Monte-Carlo for the Place du Casino: the belle-époque Casino de Monte-Carlo, the [Hôtel de Paris](/blog/hotel-de-paris-monte-carlo-transfer) and the Café de Paris, framed by manicured gardens and, usually, a line-up of exceptional cars.",
           "Even without gambling, the square is worth seeing, and the surrounding streets trace part of the Grand Prix circuit, including the famous hairpin by the Fairmont.",
         ],
         bullets: [
@@ -219,8 +219,8 @@ export const destinationPosts: BlogPost[] = [
         id: "chauffeur",
         title: "Why a chauffeur makes the day",
         paragraphs: [
-          "Monaco is compact but vertical, built on steep terraces linked by tunnels, lifts and one-way streets. A chauffeur removes the strain of the climbs and the parking, moving you between the Rock, the museum and Monte-Carlo in minutes.",
-          "It also makes it easy to arrive from Nice or a nearby village in the morning and add Èze or the corniche viewpoints on the way home.",
+          "[Monaco](/our-services/private-tours/monaco) is compact but vertical, built on steep terraces linked by tunnels, lifts and one-way streets. A chauffeur removes the strain of the climbs and the parking, moving you between the Rock, the museum and Monte-Carlo in minutes.",
+          "It also makes it easy to arrive from [Nice](/blog/best-things-to-do-in-nice) or a nearby village in the morning and add Èze or the corniche viewpoints on the way home.",
         ],
       },
     ],
@@ -252,7 +252,7 @@ export const destinationPosts: BlogPost[] = [
     ],
     ctaTitle: "Discover Monaco with a private chauffeur",
     ctaDescription:
-      "Make the most of a day in Monaco with a private driver linking the Rock, the museum and Monte-Carlo — and Èze on the way.",
+      "Make the most of a day in Monaco with a private driver linking the Rock, the museum and Monte-Carlo, with Èze on the way.",
     ctaHref: "/our-services/private-tours/monaco",
     ctaLabel: "See the Monaco private tour",
   },
@@ -284,12 +284,12 @@ export const destinationPosts: BlogPost[] = [
         id: "croisette",
         title: "Walk La Croisette and the red carpet",
         paragraphs: [
-          "The Boulevard de la Croisette is Cannes at its most famous: a palm-lined seafront of grand hotels — the Carlton, the Martinez — private beaches and designer boutiques. At its heart stands the Palais des Festivals, where the red-carpet steps host the film festival each May.",
+          "The Boulevard de la Croisette is Cannes at its most famous: a palm-lined seafront of grand hotels (the [Carlton](/blog/carlton-cannes-transfer), the Martinez), private beaches and designer boutiques. At its heart stands the Palais des Festivals, where the red-carpet steps host the film festival each May.",
           "It is a place to stroll, people-watch and photograph the handprints of the stars along the Allée des Étoiles.",
         ],
         bullets: [
           "The Palais des Festivals and red-carpet steps",
-          "Grand hotels: the Carlton and the Martinez",
+          "Grand hotels: the Carlton and the [Martinez](/blog/hotel-martinez-cannes-transfer)",
           "Private beaches along the seafront",
           "The Allée des Étoiles handprints",
         ],
@@ -327,7 +327,7 @@ export const destinationPosts: BlogPost[] = [
         title: "Getting around Cannes",
         paragraphs: [
           "Cannes is compact but busy, and parking near the Croisette is difficult, especially during festivals and congresses. A chauffeur drops you where you want to be and is a call away when you are ready to move on.",
-          "It also makes Cannes a natural base for the western Riviera. Antibes, Mougins, Grasse and Saint-Tropez are all within easy reach by car.",
+          "It also makes Cannes a natural base for the western Riviera. [Antibes](/our-services/transfers/antibes-transfer), Mougins, Grasse and Saint-Tropez are all within easy reach by car.",
         ],
       },
     ],
@@ -391,7 +391,7 @@ export const destinationPosts: BlogPost[] = [
         id: "old-port",
         title: "The old port and La Ponche",
         paragraphs: [
-          "The old port is the heart of Saint-Tropez, where fishing boats and superyachts share the quay and café terraces spill onto the cobbles. Just behind it, the old fishermen's quarter of La Ponche is the village at its most authentic: narrow lanes, tiny squares and a small beach.",
+          "The old port is the heart of [Saint-Tropez](/our-services/private-tours/saint-tropez), where fishing boats and superyachts share the quay and café terraces spill onto the cobbles. Just behind it, the old fishermen's quarter of La Ponche is the village at its most authentic: narrow lanes, tiny squares and a small beach.",
           "Early morning and evening are the magic hours here, before and after the day-trippers.",
         ],
         bullets: [
@@ -419,7 +419,7 @@ export const destinationPosts: BlogPost[] = [
         id: "citadelle-and-art",
         title: "The Citadelle and the art",
         paragraphs: [
-          "Above the village, the 17th-century Citadelle offers the best views over the gulf and houses a maritime museum. Down by the port, the Musée de l'Annonciade holds an outstanding collection of post-impressionist and Fauvist paintings — many of Saint-Tropez itself.",
+          "Above the village, the 17th-century Citadelle offers the best views over the gulf and houses a maritime museum. Down by the port, the Musée de l'Annonciade holds an outstanding collection of post-impressionist and Fauvist paintings, many of Saint-Tropez itself.",
           "Together they tell the story of how a fishing village became a magnet for artists and, later, the jet set.",
         ],
         bullets: [
@@ -512,7 +512,7 @@ export const destinationPosts: BlogPost[] = [
         id: "picasso-and-port",
         title: "The Picasso Museum and Port Vauban",
         paragraphs: [
-          "Set in the seafront Château Grimaldi, where Picasso worked in 1946, the Picasso Museum holds paintings, ceramics and drawings from that prolific period. Just below, Port Vauban is the largest marina in the Mediterranean, its Quai des Milliardaires lined with some of the world's biggest yachts.",
+          "Set in the seafront Château Grimaldi, where Picasso worked in 1946, the Picasso Museum holds paintings, ceramics and drawings from that prolific period. Just below, [Port Vauban](/our-services/yacht-transfers/antibes) is the largest marina in the Mediterranean, its Quai des Milliardaires lined with some of the world's biggest yachts.",
           "The contrast (medieval castle, modern art, superyachts) is Antibes in a nutshell.",
         ],
         bullets: [
@@ -526,7 +526,7 @@ export const destinationPosts: BlogPost[] = [
         id: "juan-les-pins",
         title: "Juan-les-Pins and its beaches",
         paragraphs: [
-          "On the other side of the Cap, Juan-les-Pins is the livelier resort face of the commune: sandy beaches backed by pines, a buzzing evening scene, and the celebrated Jazz à Juan festival each July, one of Europe's oldest jazz gatherings.",
+          "On the other side of the Cap, Juan-les-Pins is the livelier resort face of the commune: sandy beaches backed by pines, a buzzing evening scene, and the celebrated [Jazz à Juan](/blog/jazz-a-juan-festival) festival each July, one of Europe's oldest jazz gatherings.",
           "It is the place to swim, dine by the water and enjoy the nightlife, a few minutes from the calm of the old town.",
         ],
         bullets: [
@@ -541,7 +541,7 @@ export const destinationPosts: BlogPost[] = [
       {
         question: "What is Antibes known for?",
         answer:
-          "Its walled Old Town and Marché Provençal, the Picasso Museum at Château Grimaldi, and Port Vauban — the largest marina in the Mediterranean.",
+          "Its walled Old Town and Marché Provençal, the Picasso Museum at Château Grimaldi, and Port Vauban, the largest marina in the Mediterranean.",
       },
       {
         question: "What is the difference between Antibes and Juan-les-Pins?",
@@ -589,14 +589,14 @@ export const destinationPosts: BlogPost[] = [
       "Beaulieu-sur-Mer France",
     ],
     intro:
-      "Beaulieu-sur-Mer is a sheltered pocket of belle-époque calm between Villefranche and Cap-Ferrat, blessed with a warm microclimate the locals call the Petite Afrique. It is small, elegant and easy to love, with one truly remarkable sight. Here is a travel guide to Beaulieu-sur-Mer.",
+      "Beaulieu-sur-Mer is a sheltered pocket of belle-époque calm between [Villefranche](/blog/villefranche-sur-mer-cruise-port-guide) and Cap-Ferrat, blessed with a warm microclimate the locals call the Petite Afrique. It is small, elegant and easy to love, with one truly remarkable sight. Here is a travel guide to Beaulieu-sur-Mer.",
     sections: [
       {
         id: "villa-kerylos",
         title: "The Villa Kérylos",
         paragraphs: [
           "Beaulieu's star attraction is the Villa Kérylos, a faithful recreation of an ancient Greek villa built on the seafront in the early 1900s by the scholar Théodore Reinach. Its columns, mosaics and painted rooms recreate the world of classical Greece, right at the water's edge.",
-          "It is one of the most unusual and beautiful house-museums on the coast, and a short, level visit a chauffeur can pair with the neighbouring Cap-Ferrat.",
+          "It is one of the most unusual and beautiful house-museums on the coast, and a short, level visit a chauffeur can pair with the neighbouring [Cap-Ferrat](/our-services/transfers/saint-jean-cap-ferrat-transfer).",
         ],
         bullets: [
           "A recreated ancient Greek seaside villa",
@@ -623,7 +623,7 @@ export const destinationPosts: BlogPost[] = [
         id: "base",
         title: "A quiet base on the eastern Riviera",
         paragraphs: [
-          "Beaulieu's central position makes it a calm base for the eastern Riviera: Villefranche, Cap-Ferrat, Èze and Monaco are all minutes away. It offers the elegance of the coast without the bustle of the bigger towns.",
+          "Beaulieu's central position makes it a calm base for the eastern Riviera: [Villefranche](/our-services/transfers/villefranche-transfer), Cap-Ferrat, Èze and Monaco are all minutes away. It offers the elegance of the coast without the bustle of the bigger towns.",
           "A chauffeur turns that position into an easy touring hub, linking the villages and viewpoints of this beautiful stretch of coast.",
         ],
       },
@@ -701,7 +701,7 @@ export const destinationPosts: BlogPost[] = [
         id: "old-town",
         title: "The old town and Rue Obscure",
         paragraphs: [
-          "The old town tumbles down to the water in tiers of ochre, pink and yellow houses. Its most curious feature is the Rue Obscure, a vaulted medieval street that runs, dark and cool, beneath the buildings — one of the oldest of its kind in France.",
+          "The old town tumbles down to the water in tiers of ochre, pink and yellow houses. Its most curious feature is the Rue Obscure, a vaulted medieval street that runs, dark and cool, beneath the buildings, one of the oldest of its kind in France.",
           "On the quay, the Chapelle Saint-Pierre, decorated by Jean Cocteau, and the citadel of Saint-Elme complete a compact, atmospheric wander.",
         ],
         bullets: [
@@ -715,7 +715,7 @@ export const destinationPosts: BlogPost[] = [
         id: "shore-excursion",
         title: "Shore excursions from Villefranche",
         paragraphs: [
-          "Villefranche's position makes it ideal for a private shore excursion: Monaco, Èze, Nice and Cap-Ferrat are all within easy reach for a half or full day, tailored to how long the ship is in port.",
+          "Villefranche's position makes it ideal for a private shore excursion: [Monaco](/our-services/private-tours/monaco), Èze, Nice and Cap-Ferrat are all within easy reach for a half or full day, tailored to how long the ship is in port.",
           "A chauffeur builds the day around your interests and the tender times, so you see the most without the stress of public transport or a fixed group tour.",
         ],
       },
@@ -734,7 +734,7 @@ export const destinationPosts: BlogPost[] = [
       {
         question: "What is the Rue Obscure?",
         answer:
-          "A vaulted medieval covered street running beneath the old town of Villefranche — dark, cool and one of the oldest of its kind in France.",
+          "A vaulted medieval covered street running beneath the old town of Villefranche. It is dark, cool and one of the oldest of its kind in France.",
       },
       {
         question: "How do I make sure I get back to my ship?",
@@ -808,7 +808,7 @@ export const destinationPosts: BlogPost[] = [
         id: "day-three",
         title: "Day 3: villages and the coast",
         paragraphs: [
-          "Spend the final day on the quieter side of the Riviera: the coastal walks and villa of Saint-Jean-Cap-Ferrat, the harbour of Villefranche, and the sunny old town of Menton on the Italian border — or strike out west for a longer run to Saint-Tropez.",
+          "Spend the final day on the quieter side of the Riviera: the coastal walks and villa of Saint-Jean-Cap-Ferrat, the harbour of Villefranche, and the sunny old town of Menton on the Italian border, or strike out west for a longer run to Saint-Tropez.",
           "Whichever way you turn, the villages reward an unhurried pace, and a chauffeur lets you set it.",
         ],
       },
@@ -868,13 +868,13 @@ export const destinationPosts: BlogPost[] = [
       "Nice without a car",
     ],
     intro:
-      "Nice is an easy city to explore, but the right mix of transport depends on how far you want to roam. The centre is walkable, the tram is quick and cheap, and a chauffeur unlocks the hills and the wider coast. Here is how to get around Nice and beyond.",
+      "[Nice](/blog/best-things-to-do-in-nice) is an easy city to explore, but the right mix of transport depends on how far you want to roam. The centre is walkable, the tram is quick and cheap, and a chauffeur unlocks the hills and the wider coast. Here is how to get around Nice and beyond.",
     sections: [
       {
         id: "on-foot-and-tram",
         title: "On foot and by tram",
         paragraphs: [
-          "Central Nice is best on foot: the Old Town, the Promenade des Anglais, the port and Place Masséna are all within walking distance of each other. For longer hops, the modern tram is fast and inexpensive: Line 1 crosses the centre, and Line 2 runs to the airport.",
+          "Central [Nice](/blog/best-things-to-do-in-nice) is best on foot: the Old Town, the Promenade des Anglais, the port and Place Masséna are all within walking distance of each other. For longer hops, the modern tram is fast and inexpensive: Line 1 crosses the centre, and Line 2 runs to the airport.",
           "Between them, walking and the tram cover most of what a visitor needs in the city itself.",
         ],
         bullets: [
@@ -944,7 +944,7 @@ export const destinationPosts: BlogPost[] = [
     slug: "most-scenic-drives-french-riviera",
     title: "Most Scenic Drives on the French Riviera",
     description:
-      "The most scenic drives on the French Riviera — the three Corniches, the Gorges du Loup and the Route des Crêtes — best enjoyed with a chauffeur.",
+      "The most scenic drives on the French Riviera (the three Corniches, the Gorges du Loup and the Route des Crêtes), best enjoyed with a chauffeur.",
     excerpt:
       "The three Corniches, the Gorges du Loup and the Route des Crêtes: the most scenic drives on the French Riviera.",
     category: "Destinations",
@@ -1037,9 +1037,9 @@ export const destinationPosts: BlogPost[] = [
     slug: "getting-around-monaco",
     title: "How to Get Around Monaco",
     description:
-      "How to get around Monaco — on foot, by public lift and bus, taxi and private chauffeur — plus the easy way to arrive from Nice and the airport.",
+      "How to get around Monaco (on foot, by public lift and bus, taxi and private chauffeur), plus the easy way to arrive from Nice and the airport.",
     excerpt:
-      "On foot, by public lift and bus, taxi or private chauffeur — how to get around Monaco with ease.",
+      "On foot, by public lift and bus, taxi or private chauffeur: how to get around Monaco with ease.",
     category: "Destinations",
     heroKicker: "Getting around Monaco",
     readTime: "6 min read",
@@ -1089,7 +1089,7 @@ export const destinationPosts: BlogPost[] = [
         id: "chauffeur",
         title: "By private chauffeur for arrivals and the coast",
         paragraphs: [
-          "Where a chauffeur earns its keep is the arrival and the day trips. Coming from Nice Airport or a hotel along the coast, a private car brings you to your Monaco door without parking, tunnels or timetables — and links Monaco with Èze, the corniches and the villages in one seamless day.",
+          "Where a chauffeur earns its keep is the arrival and the day trips. Coming from Nice Airport or a hotel along the coast, a private car brings you to your Monaco door without parking, tunnels or timetables, and links Monaco with Èze, the corniches and the villages in one seamless day.",
           "It is also the natural choice for the Grand Prix, gala evenings and restaurant dinners, when a driver drops you at the entrance and collects you when you are ready.",
         ],
       },
@@ -1447,8 +1447,8 @@ export const destinationPosts: BlogPost[] = [
           "Both are working markets first and photogenic second, which is exactly their charm.",
         ],
         bullets: [
-          "Cannes — Marché Forville, a covered produce hall",
-          "Antibes — the Marché Provençal on Cours Masséna",
+          "Cannes: Marché Forville, a covered produce hall",
+          "Antibes: the Marché Provençal on Cours Masséna",
           "Cheeses, fish, flowers and cured meats",
           "Where local chefs and residents shop",
         ],

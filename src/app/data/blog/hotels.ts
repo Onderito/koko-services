@@ -6,7 +6,7 @@ export const hotelPosts: BlogPost[] = [
     slug: "hotel-de-paris-monte-carlo-transfer",
     title: "Hôtel de Paris Monte-Carlo Transfer",
     description:
-      "Private chauffeur transfers to the Hôtel de Paris Monte-Carlo — from Nice Airport to the Casino Square door, in about 30 minutes.",
+      "Private chauffeur transfers to the Hôtel de Paris Monte-Carlo: from Nice Airport to the Casino Square door, in about 30 minutes.",
     excerpt:
       "A private chauffeur transfer to the Hôtel de Paris Monte-Carlo, the grande dame of the Casino Square.",
     category: "Luxury Hotels",
@@ -30,7 +30,7 @@ export const hotelPosts: BlogPost[] = [
         id: "the-grande-dame-of-monaco",
         title: "The grande dame of Monaco",
         paragraphs: [
-          "Opened in 1864, the Hôtel de Paris stands on the Place du Casino beside the Casino de Monte-Carlo and the Café de Paris — the heart of Monaco. Its opulent rooms, the legendary wine cellar and Alain Ducasse's Le Louis XV have drawn royalty and stars for generations.",
+          "Opened in 1864, the Hôtel de Paris stands on the Place du Casino beside the Casino de Monte-Carlo and the Café de Paris: the heart of Monaco. Its opulent rooms, the legendary wine cellar and Alain Ducasse's Le Louis XV have drawn royalty and stars for generations.",
           "It is the address against which every other Monaco hotel is measured.",
         ],
         bullets: [
@@ -58,7 +58,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-your-stay",
         title: "A chauffeur for your stay",
         paragraphs: [
-          "Beyond the arrival, a private chauffeur is the natural companion to a stay at the Hôtel de Paris — for dinners, galas and events in Monaco, and for day trips to Èze, the corniches and the villages beyond. The same discreet driver is on call throughout.",
+          "Beyond the arrival, a private chauffeur is the natural companion to a stay at the Hôtel de Paris: for dinners, galas and events in Monaco, and for day trips to Èze, the corniches and the villages beyond. The same discreet driver is on call throughout.",
           "It is the seamless ground service a hotel of this standing calls for.",
         ],
       },
@@ -152,7 +152,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-nice-and-beyond",
         title: "A chauffeur for Nice and beyond",
         paragraphs: [
-          "From the Negresco's door, a private chauffeur opens up the whole Riviera — the hill museums of Nice, and day trips to Monaco, Èze and the perched villages, all without parking or timetables. The same driver is on call for dinners and evenings out.",
+          "From the Negresco's door, a private chauffeur opens up the whole Riviera: the hill museums of Nice, and day trips to Monaco, Èze and the perched villages, all without parking or timetables. The same driver is on call for dinners and evenings out.",
           "It turns a stay on the Promenade into a base for the entire coast.",
         ],
       },
@@ -186,7 +186,7 @@ export const hotelPosts: BlogPost[] = [
     ],
     ctaTitle: "Transfer to the Hôtel Negresco",
     ctaDescription:
-      "Met at your flight, along the Promenade to the door — a private chauffeur for the Hôtel Negresco in Nice.",
+      "Met at your flight, along the Promenade to the door: a private chauffeur for the Hôtel Negresco in Nice.",
     ctaHref: "/our-services/transfers",
     ctaLabel: "See transfer options",
   },
@@ -212,13 +212,13 @@ export const hotelPosts: BlogPost[] = [
       "Antibes luxury hotel transfer",
     ],
     intro:
-      "Hidden in pine parkland at the very tip of Cap d'Antibes, the Hôtel du Cap-Eden-Roc has been a byword for discreet luxury since 1870. Its seclusion is part of the appeal and part of why a private chauffeur is the natural way to arrive. Here is what to know about transfers to the Hôtel du Cap.",
+      "Hidden in pine parkland at the very tip of [Cap d'Antibes](/blog/nice-airport-to-cap-dantibes), the Hôtel du Cap-Eden-Roc has been a byword for discreet luxury since 1870. Its seclusion is part of the appeal and part of why a private chauffeur is the natural way to arrive. Here is what to know about transfers to the Hôtel du Cap.",
     sections: [
       {
         id: "a-legend-on-the-cap",
         title: "A legend on the Cap",
         paragraphs: [
-          "Set in gardens of pine and cypress on the point of Cap d'Antibes, the hotel dates from 1870, with its famous Eden-Roc pavilion and seawater pool carved into the rock above the Mediterranean. Long a haunt of film stars and artists, it fills famously during the Cannes Film Festival.",
+          "Set in gardens of pine and cypress on the point of [Cap d'Antibes](/blog/nice-airport-to-cap-dantibes), the hotel dates from 1870, with its famous Eden-Roc pavilion and seawater pool carved into the rock above the Mediterranean. Long a haunt of film stars and artists, it fills famously during the [Cannes Film Festival](/our-services/events/cannes-film-festival).",
           "Few hotels anywhere carry quite the same aura of glamour and privacy.",
         ],
         bullets: [
@@ -232,12 +232,12 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the gates",
         paragraphs: [
-          "Cap d'Antibes lies around 25 to 30 minutes from Nice Airport. A private chauffeur meets your flight and brings you down the wooded lanes of the Cap to the hotel gates, from around €130 in an E-Class or €150 in a V-Class. A discreet arrival to match the setting.",
-          "For arrivals during the Cannes festival, when the roads are busy, a driver who knows the diversions is invaluable.",
+          "Cap d'Antibes lies around 25 to 30 minutes from Nice Airport. A private chauffeur meets your flight and brings you down the wooded lanes of the Cap to the hotel gates, from around €130 in an [E-Class](/cars/class-e) or €150 in a V-Class. A discreet arrival to match the setting.",
+          "For arrivals during the [Cannes](/our-services/hourly-chauffeur/cannes) festival, when the roads are busy, a driver who knows the diversions is invaluable.",
         ],
         bullets: [
           "About 25–30 minutes from Nice Airport",
-          "From €130 (E-Class) or €150 (V-Class)",
+          "From €130 (E-Class) or €150 ([V-Class](/cars/class-v))",
           "Delivered along the Cap to the gates",
           "Ideal for busy Cannes festival arrivals",
         ],
@@ -246,7 +246,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-the-cap",
         title: "A chauffeur for the Cap",
         paragraphs: [
-          "A stay at the Hôtel du Cap often means events in Cannes, dinners in Antibes and days along the coast. A private chauffeur ties them together from the hotel's gates, with the discretion the address is known for, and returns you to the quiet of the Cap each night.",
+          "A stay at the Hôtel du Cap often means events in [Cannes](/blog/best-things-to-do-in-cannes), dinners in Antibes and days along the coast. A private chauffeur ties them together from the hotel's gates, with the discretion the address is known for, and returns you to the quiet of the Cap each night.",
           "It is the seamless service such a retreat deserves.",
         ],
       },
@@ -286,7 +286,7 @@ export const hotelPosts: BlogPost[] = [
     slug: "carlton-cannes-transfer",
     title: "Carlton Cannes Hotel Transfer",
     description:
-      "Private chauffeur transfers to the Carlton Cannes on the Croisette — from Nice Airport to the iconic palace hotel in about 30 minutes.",
+      "Private chauffeur transfers to the Carlton Cannes on the Croisette. From Nice Airport to the iconic palace hotel in about 30 minutes.",
     excerpt:
       "A private chauffeur transfer to the Carlton Cannes, the twin-domed icon of the Croisette.",
     category: "Luxury Hotels",
@@ -338,7 +338,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-cannes",
         title: "A chauffeur for Cannes",
         paragraphs: [
-          "Beyond the arrival, a private chauffeur is the natural companion to a Carlton stay — for red-carpet evenings, dinners, the yachts in the bay and day trips along the coast. The same discreet driver is on call throughout.",
+          "Beyond the arrival, a private chauffeur is the natural companion to a Carlton stay: for red-carpet evenings, dinners, the yachts in the bay and day trips along the coast. The same discreet driver is on call throughout.",
           "It is the seamless service a stay on the Croisette calls for.",
         ],
       },
@@ -398,13 +398,13 @@ export const hotelPosts: BlogPost[] = [
       "Cannes palace hotel chauffeur",
     ],
     intro:
-      "The Hôtel Martinez is the grand Art Deco statement of the Croisette: the largest palace hotel in Cannes, opened in 1929, and home to the Michelin-starred La Palme d'Or. Arriving in keeping with it means a private chauffeur to the door. Here is what to know about transfers to the Martinez.",
+      "The Hôtel Martinez is the grand Art Deco statement of the Croisette: the largest palace hotel in [Cannes](/blog/best-things-to-do-in-cannes), opened in 1929, and home to the Michelin-starred La Palme d'Or. Arriving in keeping with it means a private chauffeur to the door. Here is what to know about transfers to the Martinez.",
     sections: [
       {
         id: "art-deco-on-the-croisette",
         title: "Art Deco on the Croisette",
         paragraphs: [
-          "Opened in 1929, the Martinez is the great Art Deco landmark of Cannes and its largest palace hotel, with a celebrated private beach and the Michelin-starred La Palme d'Or restaurant. Like its neighbours, it fills for the Film Festival each May.",
+          "Opened in 1929, the Martinez is the great Art Deco landmark of [Cannes](/blog/best-things-to-do-in-cannes) and its largest palace hotel, with a celebrated private beach and the Michelin-starred La Palme d'Or restaurant. Like its neighbours, it fills for the Film Festival each May.",
           "Its scale and style make it one of the defining addresses of the Croisette.",
         ],
         bullets: [
@@ -418,13 +418,13 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the door",
         paragraphs: [
-          "The Martinez is around 30 minutes from Nice Airport by road. A private chauffeur meets your flight and brings you to the Croisette entrance, from around €150 in an E-Class or €180 in a V-Class, with an S-Class or Maybach for a more formal arrival.",
+          "The Martinez is around 30 minutes from Nice Airport by road. A private chauffeur meets your flight and brings you to the Croisette entrance, from around €150 in an [E-Class](/cars/class-e) or €180 in a [V-Class](/cars/class-v), with an S-Class or Maybach for a more formal arrival.",
           "For festival arrivals, a driver who knows the road closures keeps the journey smooth.",
         ],
         bullets: [
           "About 30 minutes from Nice Airport",
           "From €150 (E-Class) or €180 (V-Class)",
-          "S-Class and Maybach for formal arrivals",
+          "[S-Class](/cars/class-s) and Maybach for formal arrivals",
           "Delivered to the Croisette entrance",
         ],
       },
@@ -432,7 +432,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-your-stay",
         title: "A chauffeur for your stay",
         paragraphs: [
-          "A private chauffeur suits a Martinez stay perfectly — for festival evenings, the yachts moored off the Croisette, dinners and days along the coast. The same discreet driver is on call from the hotel door throughout.",
+          "A private chauffeur suits a Martinez stay perfectly, for festival evenings, the yachts moored off the Croisette, dinners and days along the coast. The same discreet driver is on call from the hotel door throughout.",
           "It is the ground service a Cannes palace stay deserves.",
         ],
       },
@@ -492,13 +492,13 @@ export const hotelPosts: BlogPost[] = [
       "Saint-Tropez palace hotel",
     ],
     intro:
-      "The Byblos is the beating heart of Saint-Tropez glamour: a hotel built like a miniature Provençal village of colourful houses, opened in 1967, and home to the legendary Les Caves du Roy. Reaching it from Nice takes a little planning. Here is what to know about transfers to the Byblos.",
+      "The Byblos is the beating heart of [Saint-Tropez](/our-services/private-tours/saint-tropez) glamour: a hotel built like a miniature Provençal village of colourful houses, opened in 1967, and home to the legendary Les Caves du Roy. Reaching it from Nice takes a little planning. Here is what to know about transfers to the Byblos.",
     sections: [
       {
         id: "the-heart-of-saint-tropez-glamour",
         title: "The heart of Saint-Tropez glamour",
         paragraphs: [
-          "Opened in 1967 and designed as a cluster of ochre and pink houses around courtyards and a pool, the Byblos feels like a village within the village, moments from the Place des Lices. Its nightclub, Les Caves du Roy, has been the epicentre of Saint-Tropez nightlife for decades.",
+          "Opened in 1967 and designed as a cluster of ochre and pink houses around courtyards and a pool, the Byblos feels like a village within the village, moments from the Place des Lices. Its nightclub, Les Caves du Roy, has been the epicentre of [Saint-Tropez](/blog/best-things-to-do-in-saint-tropez) nightlife for decades.",
           "Few hotels are so completely woven into the identity of their town.",
         ],
         bullets: [
@@ -512,12 +512,12 @@ export const hotelPosts: BlogPost[] = [
         id: "getting-there-road-or-boat",
         title: "Getting there: road or boat",
         paragraphs: [
-          "Saint-Tropez sits at the end of its peninsula, around an hour and a half to two hours from Nice Airport by road. A private-chauffeur run from around €400 in an E-Class or €500 in a V-Class. Alternatively, a chauffeur can drive you to a boat landing at Sainte-Maxime and the crossing brings you into the port.",
+          "Saint-Tropez sits at the end of its peninsula, around an hour and a half to two hours from Nice Airport by road. A private-chauffeur run from around €400 in an [E-Class](/cars/class-e) or €500 in a V-Class. Alternatively, a chauffeur can drive you to a boat landing at Sainte-Maxime and the crossing brings you into the port.",
           "In peak summer, timing the run around the gulf traffic is key, and a driver who knows the roads plans around it.",
         ],
         bullets: [
           "About 1h30–2h from Nice Airport by road",
-          "From €400 (E-Class) or €500 (V-Class)",
+          "From €400 (E-Class) or €500 ([V-Class](/cars/class-v))",
           "Or a boat crossing from Sainte-Maxime",
           "Timed around the summer gulf traffic",
         ],
@@ -567,7 +567,7 @@ export const hotelPosts: BlogPost[] = [
     slug: "chevre-dor-eze-transfer",
     title: "Château de la Chèvre d'Or Transfer",
     description:
-      "Private chauffeur transfers to the Château de la Chèvre d'Or in Èze — from Nice Airport to the clifftop village hotel.",
+      "Private chauffeur transfers to the Château de la Chèvre d'Or in Èze: from Nice Airport to the clifftop village hotel.",
     excerpt:
       "A private chauffeur transfer to the Château de la Chèvre d'Or, the clifftop hotel in the village of Èze.",
     category: "Luxury Hotels",
@@ -605,7 +605,7 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the village",
         paragraphs: [
-          "Èze lies around 25 to 30 minutes from Nice Airport, high on the Moyenne Corniche between Nice and Monaco. The village itself is car-free, so a private chauffeur brings you to its entrance — from around €110 — where the hotel handles luggage into the lanes.",
+          "Èze lies around 25 to 30 minutes from Nice Airport, high on the Moyenne Corniche between Nice and Monaco. The village itself is car-free, so a private chauffeur brings you to its entrance (from around €110), where the hotel handles luggage into the lanes.",
           "The climb up the corniche is a beautiful arrival in itself, with the coast falling away below.",
         ],
         bullets: [
@@ -684,7 +684,7 @@ export const hotelPosts: BlogPost[] = [
         id: "elegance-in-the-carre-dor",
         title: "Elegance in the Carré d'Or",
         paragraphs: [
-          "The Métropole stands in the Carré d'Or (the golden square), Monaco's most exclusive shopping quarter, a short walk from the Casino and the Hôtel de Paris. Behind its Belle Époque facade lie an acclaimed spa, a garden pool and some of the finest dining in the principality.",
+          "The Métropole stands in the Carré d'Or (the golden square), Monaco's most exclusive shopping quarter, a short walk from the Casino and the [Hôtel de Paris](/blog/hotel-de-paris-monte-carlo-transfer). Behind its Belle Époque facade lie an acclaimed spa, a garden pool and some of the finest dining in the principality.",
           "It is elegance a little apart from the Casino Square bustle, yet moments from it.",
         ],
         bullets: [
@@ -698,12 +698,12 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the door",
         paragraphs: [
-          "Monaco is around 30 to 40 minutes from Nice Airport by road. A private chauffeur meets your flight and brings you to the hotel door in the Carré d'Or, from around €150 in an E-Class or €180 in a V-Class, without the tunnels and parking of a self-drive arrival.",
-          "Those short on time can take the Nice–Monaco helicopter, with a chauffeur waiting at the heliport.",
+          "[Monaco](/our-services/hourly-chauffeur/monaco) is around 30 to 40 minutes from [Nice Airport](/our-services/transfers/nice-airport-transfer) by road. A private chauffeur meets your flight and brings you to the hotel door in the Carré d'Or, from around €150 in an [E-Class](/cars/class-e) or €180 in a V-Class, without the tunnels and parking of a self-drive arrival.",
+          "Those short on time can take the [Nice](/blog/getting-around-nice)–Monaco helicopter, with a chauffeur waiting at the heliport.",
         ],
         bullets: [
           "About 30–40 minutes from Nice Airport",
-          "From €150 (E-Class) or €180 (V-Class)",
+          "From €150 (E-Class) or €180 ([V-Class](/cars/class-v))",
           "Delivered to the Carré d'Or door",
           "Pairs with the Monaco helicopter option",
         ],
@@ -712,7 +712,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-your-stay",
         title: "A chauffeur for your stay",
         paragraphs: [
-          "A private chauffeur is the natural companion to a Métropole stay — for dinners, galas and events across Monaco, and for day trips to Èze and the corniches. The same discreet driver is on call throughout.",
+          "A private chauffeur is the natural companion to a Métropole stay, for dinners, galas and events across [Monaco](/our-services/hourly-chauffeur/monaco), and for day trips to Èze and the corniches. The same discreet driver is on call throughout.",
           "It is the seamless ground service a Monaco palace stay calls for.",
         ],
       },
@@ -792,13 +792,13 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the hills",
         paragraphs: [
-          "The château lies around 35 to 40 minutes from Nice Airport, up into the hills behind the coast. A private chauffeur meets your flight and handles the winding roads to the gates, from around €130 in an E-Class or €160 in a V-Class.",
+          "The château lies around 35 to 40 minutes from [Nice Airport](/our-services/transfers/nice-airport-transfer), up into the hills behind the coast. A private chauffeur meets your flight and handles the winding roads to the gates, from around €130 in an [E-Class](/cars/class-e) or €160 in a V-Class.",
           "The climb into the hills, with the coast opening up behind, is a beautiful arrival.",
         ],
         bullets: [
           "About 35–40 minutes from Nice Airport",
           "Up into the hills behind the coast",
-          "From around €130 (E-Class) or €160 (V-Class)",
+          "From around €130 (E-Class) or €160 ([V-Class](/cars/class-v))",
           "A chauffeur for the winding hill roads",
         ],
       },
@@ -806,7 +806,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-the-hinterland",
         title: "A chauffeur for the hinterland",
         paragraphs: [
-          "From the château, a private chauffeur reaches the artists' village of Saint-Paul-de-Vence, the coast at Nice and Antibes, and the perched villages of the hinterland. The same driver is on call for dinners and day trips from the gates.",
+          "From the château, a private chauffeur reaches the artists' village of Saint-Paul-de-Vence, the coast at Nice and [Antibes](/blog/antibes-juan-les-pins-guide), and the perched villages of the hinterland. The same driver is on call for dinners and day trips from the gates.",
           "It is the easiest way to enjoy both the quiet hills and the coast below.",
         ],
       },
@@ -839,7 +839,7 @@ export const hotelPosts: BlogPost[] = [
     ],
     ctaTitle: "Transfer to the Château Saint-Martin",
     ctaDescription:
-      "Up into the hills above Vence to a château in the olive groves — a private chauffeur for the Château Saint-Martin.",
+      "A private chauffeur for the Château Saint-Martin, up in the hills above Vence among the olive groves.",
     ctaHref: "/our-services/transfers",
     ctaLabel: "See transfer options",
   },
@@ -865,14 +865,14 @@ export const hotelPosts: BlogPost[] = [
       "La Reserve chauffeur",
     ],
     intro:
-      "On the wooded hills above Ramatuelle, near Saint-Tropez, La Réserve is a contemporary clifftop hotel and spa of light, space and endless sea views. Reaching this quiet corner of the peninsula from Nice takes a little planning. Here is what to know about transfers to La Réserve Ramatuelle.",
+      "On the wooded hills above Ramatuelle, near [Saint-Tropez](/blog/best-things-to-do-in-saint-tropez), La Réserve is a contemporary clifftop hotel and spa of light, space and endless sea views. Reaching this quiet corner of the peninsula from Nice takes a little planning. Here is what to know about transfers to La Réserve Ramatuelle.",
     sections: [
       {
         id: "clifftop-calm-near-saint-tropez",
         title: "Clifftop calm near Saint-Tropez",
         paragraphs: [
           "A sleek, contemporary design hotel set on the hills above Ramatuelle, La Réserve looks out over pines and the open Mediterranean, with a celebrated spa and a sense of privacy that its famous neighbour lacks in high summer. The beaches of Pampelonne lie just below.",
-          "It is the calm, design-led counterpoint to the bustle of Saint-Tropez itself.",
+          "It is the calm, design-led counterpoint to the bustle of [Saint-Tropez](/blog/best-things-to-do-in-saint-tropez) itself.",
         ],
         bullets: [
           "A contemporary clifftop design hotel",
@@ -885,7 +885,7 @@ export const hotelPosts: BlogPost[] = [
         id: "getting-there-road-or-boat",
         title: "Getting there: road or boat",
         paragraphs: [
-          "Ramatuelle sits on the Saint-Tropez peninsula, around an hour and a half to two hours from Nice Airport by road — a private-chauffeur run from around €420. Alternatively, a chauffeur can bring you to a boat landing at Sainte-Maxime, with the crossing and a car onward to the hotel.",
+          "Ramatuelle sits on the Saint-Tropez peninsula, around an hour and a half to two hours from Nice Airport by road, a private-chauffeur run from around €420. Alternatively, a chauffeur can bring you to a boat landing at Sainte-Maxime, with the crossing and a car onward to the hotel.",
           "In peak summer, timing the peninsula roads around the traffic is key, and a driver who knows them plans around it.",
         ],
         bullets: [
@@ -957,13 +957,13 @@ export const hotelPosts: BlogPost[] = [
       "Monte-Carlo luxury hotel",
     ],
     intro:
-      "A Belle Époque palace poised above Port Hercule, the Hôtel Hermitage Monte-Carlo is celebrated for its glass-domed winter garden, designed in the Eiffel workshops, and its place among Monaco's grand hotels. Here is what to know about transfers to the Hôtel Hermitage.",
+      "A Belle Époque palace poised above [Port Hercule](/our-services/yacht-transfers/monaco), the Hôtel Hermitage Monte-Carlo is celebrated for its glass-domed winter garden, designed in the Eiffel workshops, and its place among Monaco's grand hotels. Here is what to know about transfers to the Hôtel Hermitage.",
     sections: [
       {
         id: "belle-epoque-above-the-harbour",
         title: "Belle Époque above the harbour",
         paragraphs: [
-          "Sister to the Hôtel de Paris and part of the same Monte-Carlo estate, the Hermitage crowns a rise above Port Hercule. Its pink-and-gold facade, the glass-domed Belle Époque room built in the Eiffel workshops, and a direct link to the Thermes Marins spa make it one of the principality's most romantic addresses.",
+          "Sister to the [Hôtel de Paris](/blog/hotel-de-paris-monte-carlo-transfer) and part of the same Monte-Carlo estate, the Hermitage crowns a rise above [Port Hercule](/our-services/yacht-transfers/monaco). Its pink-and-gold facade, the glass-domed Belle Époque room built in the Eiffel workshops, and a direct link to the Thermes Marins spa make it one of the principality's most romantic addresses.",
           "It has the grandeur of Monaco with a slightly quieter air than the Casino Square.",
         ],
         bullets: [
@@ -977,12 +977,12 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the door",
         paragraphs: [
-          "Monaco is around 30 to 40 minutes from Nice Airport by road. A private chauffeur meets your flight and brings you to the hotel entrance above the harbour, from around €150 in an E-Class or €180 in a V-Class, without the tunnels and parking of a self-drive arrival.",
-          "The Nice–Monaco helicopter is an option too, with a chauffeur waiting at the heliport.",
+          "[Monaco](/our-services/hourly-chauffeur/monaco) is around 30 to 40 minutes from [Nice Airport](/our-services/transfers/nice-airport-transfer) by road. A private chauffeur meets your flight and brings you to the hotel entrance above the harbour, from around €150 in an [E-Class](/cars/class-e) or €180 in a V-Class, without the tunnels and parking of a self-drive arrival.",
+          "The [Nice](/blog/getting-around-nice)–Monaco helicopter is an option too, with a chauffeur waiting at the heliport.",
         ],
         bullets: [
           "About 30–40 minutes from Nice Airport",
-          "From €150 (E-Class) or €180 (V-Class)",
+          "From €150 (E-Class) or €180 ([V-Class](/cars/class-v))",
           "Delivered to the entrance above the harbour",
           "Pairs with the Monaco helicopter option",
         ],
@@ -991,7 +991,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-your-stay",
         title: "A chauffeur for your stay",
         paragraphs: [
-          "As with any Monaco palace, a private chauffeur is the natural companion to a Hermitage stay — for dinners, events and galas, and for day trips to Èze and the corniches. The same discreet driver is on call throughout.",
+          "As with any [Monaco](/our-services/hourly-chauffeur/monaco) palace, a private chauffeur is the natural companion to a Hermitage stay, for dinners, events and galas, and for day trips to Èze and the corniches. The same discreet driver is on call throughout.",
           "It is the seamless ground service the principality expects.",
         ],
       },
@@ -1071,12 +1071,12 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the gate",
         paragraphs: [
-          "Èze-sur-Mer lies around 25 to 30 minutes from Nice Airport, along the coast road between Nice and Monaco. A private chauffeur meets your flight and brings you to the gate of the peninsula, from around €110. A discreet arrival to a discreet place.",
-          "The coastal run past Villefranche and Cap-Ferrat is a beautiful drive in itself.",
+          "[Èze-sur-Mer](/our-services/transfers/eze-transfer) lies around 25 to 30 minutes from Nice Airport, along the coast road between Nice and Monaco. A private chauffeur meets your flight and brings you to the gate of the peninsula, from around €110. A discreet arrival to a discreet place.",
+          "The coastal run past [Villefranche](/blog/villefranche-sur-mer-cruise-port-guide) and Cap-Ferrat is a beautiful drive in itself.",
         ],
         bullets: [
           "About 25–30 minutes from Nice Airport",
-          "Along the coast between Nice and Monaco",
+          "Along the coast between [Nice](/blog/best-things-to-do-in-nice) and Monaco",
           "Indicative transfers from around €110",
           "A discreet arrival to the gate",
         ],
@@ -1085,7 +1085,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-the-coast",
         title: "A chauffeur for the coast",
         paragraphs: [
-          "From Cap Estel, a private chauffeur reaches the village of Èze just above, Monaco a few minutes east, and the corniches and coast around it. The same driver is on call for dinners and day trips from the gate, in keeping with the hotel's privacy.",
+          "From Cap Estel, a private chauffeur reaches the village of [Èze](/our-services/transfers/eze-transfer) just above, Monaco a few minutes east, and the corniches and coast around it. The same driver is on call for dinners and [day trips](/our-services/private-tours) from the gate, in keeping with the hotel's privacy.",
           "It is the quiet, seamless service such a retreat calls for.",
         ],
       },
@@ -1104,7 +1104,7 @@ export const hotelPosts: BlogPost[] = [
       {
         question: "What makes Cap Estel special?",
         answer:
-          "It occupies an entire small peninsula at Èze-sur-Mer, with gardens running to the sea on three sides — a rare seclusion on the coast.",
+          "It occupies an entire small peninsula at Èze-sur-Mer, with gardens running to the sea on three sides: a rare seclusion on the coast.",
       },
       {
         question: "Can a chauffeur link Cap Estel with Monaco and Èze?",
@@ -1144,14 +1144,14 @@ export const hotelPosts: BlogPost[] = [
       "Mougins luxury hotel",
     ],
     intro:
-      "In the hills above Cannes, in the gastronomic village of Mougins, Le Mas Candille is a Provençal country house turned tranquil retreat — gardens, a spa and hilltop views away from the coastal crowds. Here is what to know about transfers to Le Mas Candille.",
+      "In the hills above [Cannes](/blog/best-things-to-do-in-cannes), in the gastronomic village of [Mougins](/blog/nice-airport-to-mougins), Le Mas Candille is a Provençal country house turned tranquil retreat: gardens, a spa and hilltop views away from the coastal crowds. Here is what to know about transfers to Le Mas Candille.",
     sections: [
       {
         id: "a-provencal-mas-in-the-hills",
         title: "A Provençal mas in the hills",
         paragraphs: [
-          "Set in gardens on a hillside in Mougins, the perched village famous for its gastronomy and its Picasso connection, Le Mas Candille is an old Provençal farmhouse reborn as a country-house hotel, with a spa, pools and views across the wooded hills toward the sea.",
-          "It is the calm, rural counterpoint to the glamour of Cannes just below.",
+          "Set in gardens on a hillside in [Mougins](/blog/nice-airport-to-mougins), the perched village famous for its gastronomy and its Picasso connection, Le Mas Candille is an old Provençal farmhouse reborn as a country-house hotel, with a spa, pools and views across the wooded hills toward the sea.",
+          "It is the calm, rural counterpoint to the glamour of [Cannes](/blog/best-things-to-do-in-cannes) just below.",
         ],
         bullets: [
           "A Provençal country house in Mougins",
@@ -1164,13 +1164,13 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the hills",
         paragraphs: [
-          "Mougins lies around 35 minutes from Nice Airport, in the hills above Cannes. A private chauffeur meets your flight and handles the roads up to the village and the hotel, from around €150 in an E-Class or €180 in a V-Class.",
+          "Mougins lies around 35 minutes from [Nice Airport](/our-services/transfers/nice-airport-transfer), in the hills above Cannes. A private chauffeur meets your flight and handles the roads up to the village and the hotel, from around €150 in an E-Class or €180 in a V-Class.",
           "The climb into the wooded hills, with Cannes and the coast below, is a gentle, scenic arrival.",
         ],
         bullets: [
           "About 35 minutes from Nice Airport",
           "In the hills above Cannes",
-          "From €150 (E-Class) or €180 (V-Class)",
+          "From €150 ([E-Class](/cars/class-e)) or €180 (V-Class)",
           "A chauffeur for the roads up to the village",
         ],
       },
@@ -1211,7 +1211,7 @@ export const hotelPosts: BlogPost[] = [
     ],
     ctaTitle: "Transfer to Le Mas Candille",
     ctaDescription:
-      "Up into the hills of Mougins to a Provençal country house — a private chauffeur for Le Mas Candille.",
+      "A private chauffeur for Le Mas Candille, a Provençal country house up in the hills of Mougins.",
     ctaHref: "/our-services/transfers",
     ctaLabel: "See transfer options",
   },
@@ -1257,13 +1257,13 @@ export const hotelPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the door",
         paragraphs: [
-          "Monaco is around 30 to 40 minutes from Nice Airport by road. A private chauffeur meets your flight and brings you to the resort entrance, from around €150 in an E-Class or €180 in a V-Class — a V-Class being ideal for families and luggage.",
-          "The Nice–Monaco helicopter is an option too, with a chauffeur waiting at the heliport.",
+          "[Monaco](/our-services/hourly-chauffeur/monaco) is around 30 to 40 minutes from [Nice Airport](/our-services/transfers/nice-airport-transfer) by road. A private chauffeur meets your flight and brings you to the resort entrance, from around €150 in an E-Class or €180 in a V-Class, a V-Class being ideal for families and luggage.",
+          "The [Nice](/blog/getting-around-nice)–Monaco helicopter is an option too, with a chauffeur waiting at the heliport.",
         ],
         bullets: [
           "About 30–40 minutes from Nice Airport",
-          "From €150 (E-Class) or €180 (V-Class)",
-          "V-Class ideal for families and luggage",
+          "From €150 ([E-Class](/cars/class-e)) or €180 (V-Class)",
+          "[V-Class](/cars/class-v) ideal for families and luggage",
           "Pairs with the Monaco helicopter option",
         ],
       },
@@ -1271,7 +1271,7 @@ export const hotelPosts: BlogPost[] = [
         id: "a-chauffeur-for-monaco",
         title: "A chauffeur for Monaco",
         paragraphs: [
-          "From the Monte-Carlo Bay, a private chauffeur reaches the Casino Square, the harbour and the events of Monaco, and the coast beyond to Èze and the corniches. The same driver is on call for dinners and day trips throughout the stay.",
+          "From the Monte-Carlo Bay, a private chauffeur reaches the Casino Square, the harbour and the events of [Monaco](/our-services/private-tours/monaco), and the coast beyond to Èze and the corniches. The same driver is on call for dinners and day trips throughout the stay.",
           "It is the easy way to combine resort days with the wider principality.",
         ],
       },
@@ -1331,13 +1331,13 @@ export const hotelPosts: BlogPost[] = [
       "Saint-Tropez palace hotel",
     ],
     intro:
-      "Crowning a hilltop in parkland above Saint-Tropez, the Château de la Messardière is a 19th-century château turned palace hotel, with sweeping views over the gulf and the vineyards toward Pampelonne. Reaching it from Nice takes a little planning. Here is what to know about transfers to the Messardière.",
+      "Crowning a hilltop in parkland above [Saint-Tropez](/our-services/private-tours/saint-tropez), the Château de la Messardière is a 19th-century château turned palace hotel, with sweeping views over the gulf and the vineyards toward Pampelonne. Reaching it from Nice takes a little planning. Here is what to know about transfers to the Messardière.",
     sections: [
       {
         id: "a-palace-above-the-gulf",
         title: "A palace above the gulf",
         paragraphs: [
-          "Set on one of the largest private estates above Saint-Tropez, the Château de la Messardière rises turreted from wooded parkland, commanding a panorama over the gulf, the vineyards and the beaches of Pampelonne beyond. A spa, gardens and fine dining complete a hilltop retreat above the town.",
+          "Set on one of the largest private estates above [Saint-Tropez](/blog/best-things-to-do-in-saint-tropez), the Château de la Messardière rises turreted from wooded parkland, commanding a panorama over the gulf, the vineyards and the beaches of Pampelonne beyond. A spa, gardens and fine dining complete a hilltop retreat above the town.",
           "It offers the glamour of Saint-Tropez with the calm and views of the hills above it.",
         ],
         bullets: [
@@ -1351,7 +1351,7 @@ export const hotelPosts: BlogPost[] = [
         id: "getting-there-road-or-boat",
         title: "Getting there: road or boat",
         paragraphs: [
-          "Saint-Tropez sits at the end of its peninsula, around an hour and a half to two hours from Nice Airport by road — a private-chauffeur run from around €400. Alternatively, a chauffeur can bring you to a boat landing at Sainte-Maxime, with the crossing and a car onward up to the château.",
+          "Saint-Tropez sits at the end of its peninsula, around an hour and a half to two hours from Nice Airport by road: a private-chauffeur run from around €400. Alternatively, a chauffeur can bring you to a boat landing at Sainte-Maxime, with the crossing and a car onward up to the château.",
           "In peak summer, a driver who knows the peninsula roads times the run around the worst of the traffic.",
         ],
         bullets: [

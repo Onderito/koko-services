@@ -7,7 +7,7 @@ export const eventPosts: BlogPost[] = [
     slug: "monaco-grand-prix-chauffeur",
     title: "Monaco Grand Prix Chauffeur Guide",
     description:
-      "How to attend the Monaco Grand Prix with a private chauffeur — around the road closures, grandstands and crowds of race week.",
+      "How to attend the Monaco Grand Prix with a private chauffeur (around the road closures, grandstands and crowds of race week).",
     excerpt:
       "Attending the Monaco Grand Prix: arriving, road closures and getting around race week with a private chauffeur.",
     category: "Events",
@@ -25,7 +25,7 @@ export const eventPosts: BlogPost[] = [
       "Monaco F1 chauffeur",
     ],
     intro:
-      "The Monaco Grand Prix is the jewel of the Formula 1 calendar: the 2027 edition runs from 4 to 6 June on the streets of Monte-Carlo, around Port Hercule and up through Casino Square. For that week the principality is at bursting point and its roads all but close, which makes a private chauffeur the only relaxed way to move. Here is how to attend the Monaco Grand Prix.",
+      "The Monaco Grand Prix is the jewel of the Formula 1 calendar: the 2027 edition runs from 4 to 6 June on the streets of [Monte-Carlo](/blog/monaco-in-one-day), around Port Hercule and up through Casino Square. For that week the principality is at bursting point and its roads all but close, which makes a private chauffeur the only relaxed way to move. Here is how to attend the Monaco Grand Prix.",
     sections: [
       {
         id: "the-jewel-of-formula-one",
@@ -45,7 +45,7 @@ export const eventPosts: BlogPost[] = [
         id: "arriving-for-the-grand-prix",
         title: "Arriving for the Grand Prix",
         paragraphs: [
-          "Most spectators arrive through Nice Airport, around 30 to 40 minutes from Monaco by road. Considerably longer in race-week traffic. A private chauffeur meets your flight and brings you toward the principality, while those short on time take the helicopter to the Monaco heliport with a car waiting.",
+          "Most spectators arrive through [Nice Airport](/our-services/transfers/nice-airport-transfer), around 30 to 40 minutes from [Monaco](/our-services/hourly-chauffeur/monaco) by road. Considerably longer in race-week traffic. A private chauffeur meets your flight and brings you toward the principality, while those short on time take the helicopter to the Monaco heliport with a car waiting.",
           "Because the whole coast runs at capacity that week, booking transfers and hotels far ahead is essential.",
         ],
         bullets: [
@@ -67,7 +67,7 @@ export const eventPosts: BlogPost[] = [
         id: "yachts-and-grandstands",
         title: "Yachts, terraces and grandstands",
         paragraphs: [
-          "The most coveted views are from the yachts moored in Port Hercule and the terraces overlooking the track, along with the grandstands ringing the circuit. A chauffeur links your hotel, the harbour and your seats, and coordinates with a yacht's crew where the day is spent aboard.",
+          "The most coveted views are from the yachts moored in [Port Hercule](/our-services/yacht-transfers/monaco) and the terraces overlooking the track, along with the grandstands ringing the circuit. A chauffeur links your hotel, the harbour and your seats, and coordinates with a yacht's crew where the day is spent aboard.",
           "However you watch the race, the ground logistics are handled while you enjoy it.",
         ],
       },
@@ -110,7 +110,7 @@ export const eventPosts: BlogPost[] = [
     description:
       "How to attend the Cannes Film Festival with a private chauffeur: the red carpet, the Croisette, road closures and black-tie evenings in May.",
     excerpt:
-      "Attending the Cannes Film Festival — the red carpet, the Croisette and black-tie evenings with a chauffeur.",
+      "Attending the Cannes Film Festival: the red carpet, the Croisette and black-tie evenings with a chauffeur.",
     category: "Events",
     heroKicker: "Cannes Film Festival",
     readTime: "6 min read",
@@ -126,13 +126,13 @@ export const eventPosts: BlogPost[] = [
       "Cannes Festival car service",
     ],
     intro:
-      "From 11 to 22 May 2027, the 80th Cannes Film Festival turns the Croisette into the centre of the film world: red-carpet premieres at the Palais, parties along the seafront and black-tie evenings that run late. Arriving in style, and moving through the crowds and closures, is where a [private chauffeur](/our-services/hourly-chauffeur) comes in. Here is how to attend the Cannes Film Festival.",
+      "From 11 to 22 May 2027, the 80th [Cannes Film Festival](/our-services/events/cannes-film-festival) turns the Croisette into the centre of the film world: red-carpet premieres at the Palais, parties along the seafront and black-tie evenings that run late. Arriving in style, and moving through the crowds and closures, is where a [private chauffeur](/our-services/hourly-chauffeur) comes in. Here is how to attend the Cannes Film Festival.",
     sections: [
       {
         id: "the-centre-of-cinema",
         title: "The centre of cinema",
         paragraphs: [
-          "The festival centres on the Palais des Festivals and its famous red-carpeted staircase, the Montée des Marches, where stars arrive each evening for the premieres. Around it, the Croisette fills with screenings, parties and the grand hotels — the Carlton, the Martinez — at the heart of it all.",
+          "The festival centres on the Palais des Festivals and its famous red-carpeted staircase, the Montée des Marches, where stars arrive each evening for the premieres. Around it, the Croisette fills with screenings and parties, and the grand hotels such as the [Carlton](/blog/carlton-cannes-transfer) and the Martinez are where much of it happens.",
           "It is glamorous, crowded and tightly scheduled; the 2027 edition runs from 11 to 22 May.",
         ],
         bullets: [
@@ -168,7 +168,7 @@ export const eventPosts: BlogPost[] = [
         id: "beyond-the-screenings",
         title: "Beyond the screenings",
         paragraphs: [
-          "Much of Cannes happens away from the Palais: villa parties in the hills, events aboard the yachts in the bay, and the legendary galas out on Cap d'Antibes. A chauffeur links them all, carrying guests between the town, the port and the Cap through the night.",
+          "Much of [Cannes](/blog/best-things-to-do-in-cannes) happens away from the Palais: villa parties in the hills, events aboard the yachts in the bay, and the legendary galas out on Cap d'Antibes. A chauffeur links them all, carrying guests between the town, the port and the Cap through the night.",
           "Wherever the invitations lead, the driving is handled.",
         ],
       },
@@ -202,7 +202,7 @@ export const eventPosts: BlogPost[] = [
     ],
     ctaTitle: "A chauffeur for the Cannes Film Festival",
     ctaDescription:
-      "Arrive in black-tie style and move through the crowds — a private chauffeur on call for the Cannes Film Festival.",
+      "Arrive in black-tie style and move through the crowds with a private chauffeur on call for the Cannes Film Festival.",
     ctaHref: "/our-services/hourly-chauffeur",
     ctaLabel: "See hourly chauffeur",
   },
@@ -372,7 +372,7 @@ export const eventPosts: BlogPost[] = [
         id: "getting-to-menton",
         title: "Getting to Menton",
         paragraphs: [
-          "Menton sits at the far eastern end of the coast, by the Italian border — around 40 minutes from Nice Airport and half an hour beyond Monaco. Parking is tight on festival days, so a private chauffeur that drops you in the centre and collects you later is by far the easiest approach.",
+          "Menton sits at the far eastern end of the coast, by the Italian border (around 40 minutes from Nice Airport and half an hour beyond Monaco). Parking is tight on festival days, so a private chauffeur that drops you in the centre and collects you later is by far the easiest approach.",
           "It leaves you free to wander the sculptures, the parades and the old town without a thought for the car.",
         ],
       },
@@ -415,7 +415,7 @@ export const eventPosts: BlogPost[] = [
     description:
       "A guide to the Rolex Monte-Carlo Masters tennis (the clay-court spectacle each April by the sea) and the easy way to reach the club.",
     excerpt:
-      "The Monte-Carlo Masters — top clay-court tennis by the sea each April, and the easy way to reach the club.",
+      "The Monte-Carlo Masters: top clay-court tennis by the sea each April, and the easy way to reach the club.",
     category: "Events",
     heroKicker: "Rolex Monte-Carlo Masters",
     readTime: "6 min read",
@@ -492,7 +492,7 @@ export const eventPosts: BlogPost[] = [
       {
         question: "How do I get to the Monte-Carlo Masters?",
         answer:
-          "A private chauffeur is easiest, dropping you at the gate of the cliffside club — around 30 to 40 minutes from Nice Airport.",
+          "A private chauffeur is easiest, dropping you at the gate of the cliffside club, around 30 to 40 minutes from Nice Airport.",
       },
       {
         question: "Is parking difficult at the Country Club?",
@@ -575,7 +575,7 @@ export const eventPosts: BlogPost[] = [
         id: "arriving-and-getting-around",
         title: "Arriving and getting around",
         paragraphs: [
-          "Cannes is around 30 minutes from Nice Airport, and a chauffeur meets your flight and handles the week from there. Because June brings the town to capacity, booking cars and hotels well ahead is essential.",
+          "[Cannes](/our-services/hourly-chauffeur/cannes) is around 30 minutes from [Nice Airport](/our-services/transfers/nice-airport-transfer), and a chauffeur meets your flight and handles the week from there. Because June brings the town to capacity, booking cars and hotels well ahead is essential.",
           "From arrival to departure, the ground side is handled.",
         ],
       },
@@ -617,9 +617,9 @@ export const eventPosts: BlogPost[] = [
     slug: "nice-jazz-festival-guide",
     title: "Nice Jazz Festival Guide",
     description:
-      "A guide to the Nice Jazz Festival — its summer evening concerts in the heart of the city, and the easy way there and back.",
+      "A guide to the Nice Jazz Festival: its summer evening concerts in the heart of the city, and the easy way there and back.",
     excerpt:
-      "The Nice Jazz Festival — summer evening concerts in the heart of the city, and the easy way to get there and back.",
+      "The Nice Jazz Festival: summer evening concerts in the heart of the city, and the easy way to get there and back.",
     category: "Events",
     heroKicker: "Nice Jazz Festival",
     readTime: "5 min read",
@@ -655,7 +655,7 @@ export const eventPosts: BlogPost[] = [
         id: "the-setting",
         title: "The setting",
         paragraphs: [
-          "The concerts take place in the heart of Nice, around the green Jardins Albert 1er and Place Masséna, with multiple stages so the evening flows from one act to the next. It is a short, easy walk from the Old Town and the Promenade.",
+          "The concerts take place in the heart of [Nice](/blog/best-things-to-do-in-nice), around the green Jardins Albert 1er and Place Masséna, with multiple stages so the evening flows from one act to the next. It is a short, easy walk from the Old Town and the Promenade.",
           "That central setting is part of the charm. Dinner nearby, then straight to the music.",
         ],
         bullets: [
@@ -843,7 +843,7 @@ export const eventPosts: BlogPost[] = [
         id: "festive-markets-and-lights",
         title: "Festive markets and lights",
         paragraphs: [
-          "Through December, the coast lights up. Nice sets a Christmas village and a Ferris wheel by Place Masséna, Monaco stages its own market and rink around Port Hercule, and the seafronts and old towns glow with illuminations. Chalets sell mulled wine and crafts under the palms.",
+          "Through December, the coast lights up. [Nice](/blog/best-things-to-do-in-nice) sets a Christmas village and a Ferris wheel by Place Masséna, [Monaco](/blog/monaco-in-one-day) stages its own market and rink around Port Hercule, and the seafronts and old towns glow with illuminations. Chalets sell mulled wine and crafts under the palms.",
           "It is a warmer, gentler take on the European Christmas market, with the sea always nearby.",
         ],
         bullets: [
@@ -857,7 +857,7 @@ export const eventPosts: BlogPost[] = [
         id: "new-years-eve-on-the-coast",
         title: "New Year's Eve on the coast",
         paragraphs: [
-          "New Year's Eve brings fireworks over the bays of Nice, Cannes and Monaco, along with gala dinners in the grand hotels and celebrations that run late. The coast fills for one of the most glamorous nights of its year.",
+          "New Year's Eve brings fireworks over the bays of [Nice](/blog/best-things-to-do-in-nice), Cannes and Monaco, along with gala dinners in the grand hotels and celebrations that run late. The coast fills for one of the most glamorous nights of its year.",
           "A chauffeur makes an evening of dinner, fireworks and a party effortless, whatever the hour it ends.",
         ],
         bullets: [
@@ -923,7 +923,7 @@ export const eventPosts: BlogPost[] = [
     description:
       "A guide to the Cannes Fireworks Festival (the summer pyrotechnic competition over the bay) and the easy way to enjoy the show.",
     excerpt:
-      "The Cannes Fireworks Festival — the summer pyrotechnic competition over the bay, and the easy way to enjoy it.",
+      "The Cannes Fireworks Festival: the summer pyrotechnic competition over the bay, and the easy way to enjoy it.",
     category: "Events",
     heroKicker: "Cannes Fireworks Festival",
     readTime: "5 min read",
@@ -939,13 +939,13 @@ export const eventPosts: BlogPost[] = [
       "fireworks Bay of Cannes",
     ],
     intro:
-      "On a handful of summer nights, the Bay of Cannes becomes a stage for one of the world's great pyrotechnic contests. The Festival d'Art Pyrotechnique pits international teams against each other in dazzling displays choreographed to music, watched by huge crowds along the Croisette. Here is a guide to the Cannes Fireworks Festival.",
+      "On a handful of summer nights, the Bay of [Cannes](/blog/best-things-to-do-in-cannes) becomes a stage for one of the world's great pyrotechnic contests. The Festival d'Art Pyrotechnique pits international teams against each other in dazzling displays choreographed to music, watched by huge crowds along the Croisette. Here is a guide to the Cannes Fireworks Festival.",
     sections: [
       {
         id: "fireworks-over-the-bay",
         title: "Fireworks over the bay",
         paragraphs: [
-          "Across several evenings in July and August, teams from different countries stage competing firework displays over the Bay of Cannes, each choreographed to a soundtrack. Launched from barges offshore, the shows fill the sky above the water for around half an hour apiece.",
+          "Across several evenings in July and August, teams from different countries stage competing firework displays over the Bay of [Cannes](/blog/best-things-to-do-in-cannes), each choreographed to a soundtrack. Launched from barges offshore, the shows fill the sky above the water for around half an hour apiece.",
           "It is among the most prestigious fireworks competitions anywhere, and a highlight of the Cannes summer.",
         ],
         bullets: [
@@ -1143,7 +1143,7 @@ export const eventPosts: BlogPost[] = [
       "Monaco E-Prix transport",
     ],
     intro:
-      "The Monaco E-Prix returns on 1 and 2 May 2027 for a double-header on the principality's legendary full-length street circuit. With the all-electric GEN4 era beginning and two days of racing around Port Hercule, Casino Square and the harbour tunnels, it is one of Formula E's most prestigious weekends — and one that rewards careful transport planning.",
+      "The Monaco E-Prix returns on 1 and 2 May 2027 for a double-header on the principality's legendary full-length street circuit. With the all-electric GEN4 era beginning and two days of racing around Port Hercule, Casino Square and the harbour tunnels, it is one of Formula E's most prestigious weekends and one that rewards careful transport planning.",
     sections: [
       {
         id: "electric-racing-on-the-monaco-circuit",
@@ -1281,7 +1281,7 @@ export const eventPosts: BlogPost[] = [
         id: "beyond-the-track",
         title: "Beyond the track",
         paragraphs: [
-          "Between sessions, Monaco rewards time off the circuit — the Casino square, the Old Town on the Rock and the harbour cafés. A chauffeur links them without the climb up the principality's gradients.",
+          "Between sessions, Monaco rewards time off the circuit: the Casino square, the Old Town on the Rock and the harbour cafés. A chauffeur links them without the climb up the principality's gradients.",
           "It is an easy way to enjoy Monaco around the racing.",
         ],
       },
@@ -1347,13 +1347,13 @@ export const eventPosts: BlogPost[] = [
         id: "fireworks-over-the-bays",
         title: "Fireworks over the bays",
         paragraphs: [
-          "After dark on 14 July, fireworks burst over the bays all along the coast. Nice's display over the Baie des Anges, seen from the sweeping Promenade des Anglais, is among the most spectacular, and Cannes, Antibes and Monaco all light their own skies over the sea.",
+          "After dark on 14 July, fireworks burst over the bays all along the coast. Nice's display over the Baie des Anges, seen from the sweeping Promenade des Anglais, is among the most spectacular, and [Cannes](/blog/best-things-to-do-in-cannes), Antibes and Monaco all light their own skies over the sea.",
           "The reflections on the water make the coast one of the finest places anywhere to watch the national fireworks.",
         ],
         bullets: [
           "Fireworks over the water after dark on 14 July",
           "Nice's Baie des Anges display is a highlight",
-          "Cannes, Antibes and Monaco all stage shows",
+          "Cannes, [Antibes](/blog/antibes-juan-les-pins-guide) and Monaco all stage shows",
           "Reflections double the spectacle from the front",
         ],
       },
@@ -1417,7 +1417,7 @@ export const eventPosts: BlogPost[] = [
     slug: "fete-de-la-musique-riviera",
     title: "Fête de la Musique on the Riviera",
     description:
-      "A guide to the Fête de la Musique on the French Riviera — the free 21 June street-music festival, and how to enjoy the night.",
+      "A guide to the Fête de la Musique on the French Riviera, the free 21 June street-music festival, and how to enjoy the night.",
     excerpt:
       "The free 21 June street-music festival: a guide to the Fête de la Musique on the French Riviera.",
     category: "Events",
@@ -1441,7 +1441,7 @@ export const eventPosts: BlogPost[] = [
         id: "france-sings-on-the-solstice",
         title: "France sings on the solstice",
         paragraphs: [
-          "Held every 21 June since the 1980s, the Fête de la Musique is a free, open-air celebration of every kind of music — professionals and amateurs alike playing on street corners, in squares and outside bars from evening into the night.",
+          "Held every 21 June since the 1980s, the Fête de la Musique is a free, open-air celebration of every kind of music: professionals and amateurs alike playing on street corners, in squares and outside bars from evening into the night.",
           "It is one of the warmest, most spontaneous nights of the French year.",
         ],
         bullets: [
@@ -1511,7 +1511,7 @@ export const eventPosts: BlogPost[] = [
     ],
     ctaTitle: "Enjoy the Fête de la Musique",
     ctaDescription:
-      "Wander the music across town and home late — a private chauffeur for the Fête de la Musique on the Riviera.",
+      "Wander the music across town and home late: a private chauffeur for the Fête de la Musique on the Riviera.",
     ctaHref: "/our-services/hourly-chauffeur",
     ctaLabel: "See hourly chauffeur",
   },
@@ -1579,7 +1579,7 @@ export const eventPosts: BlogPost[] = [
         id: "getting-around",
         title: "Getting around",
         paragraphs: [
-          "The ceremonies bring closures and crowds to central Monaco for the day. A private chauffeur drops you close to the events and handles the arrival from Nice Airport — around 30 to 40 minutes — or a Monaco hotel, without the parking and tunnels.",
+          "The ceremonies bring closures and crowds to central Monaco for the day. A private chauffeur drops you close to the events and handles the arrival from Nice Airport (around 30 to 40 minutes) or a Monaco hotel, without the parking and tunnels.",
           "It keeps a ceremonial day in the principality simple and unhurried.",
         ],
       },
@@ -1588,7 +1588,7 @@ export const eventPosts: BlogPost[] = [
       {
         question: "When is Monaco National Day?",
         answer:
-          "On 19 November each year — the Fête du Prince — Monaco's grandest civic occasion, honouring the Sovereign Prince.",
+          "On 19 November each year (the Fête du Prince), Monaco's grandest civic occasion, honouring the Sovereign Prince.",
       },
       {
         question: "What happens on Monaco National Day?",

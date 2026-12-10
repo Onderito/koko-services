@@ -90,7 +90,7 @@ export const servicesExplainedPosts: BlogPost[] = [
       {
         question: "When should I use a chauffeur service?",
         answer:
-          "For airport arrivals, day trips, tours, events, weddings, business travel and evenings out — wherever comfort and reliability matter.",
+          "For airport arrivals, day trips, tours, events, weddings, business travel and evenings out: wherever comfort and reliability matter.",
       },
     ],
     relatedSlugs: [
@@ -173,7 +173,7 @@ export const servicesExplainedPosts: BlogPost[] = [
         id: "why-book-ahead",
         title: "Why book ahead",
         paragraphs: [
-          "Booking in advance guarantees the car and the price, which matters most when the coast is busy — during the Grand Prix, the festivals or peak summer, when taxis are stretched. It is the difference between a seamless arrival and a scramble.",
+          "Booking in advance guarantees the car and the price, which matters most when the coast is busy, during the Grand Prix, the festivals or peak summer, when taxis are stretched. It is the difference between a seamless arrival and a scramble.",
           "For a smooth start, the transfer is arranged before you fly.",
         ],
       },
@@ -295,7 +295,7 @@ export const servicesExplainedPosts: BlogPost[] = [
       {
         question: "When should I use an hourly chauffeur?",
         answer:
-          "For any day with several stops or waiting — tours, shopping, weddings, business days, dinners and events like the Grand Prix.",
+          "For any day with several stops or waiting: tours, shopping, weddings, business days, dinners and events like the Grand Prix.",
       },
       {
         question: "How much is an hourly chauffeur on the Riviera?",
@@ -534,7 +534,7 @@ export const servicesExplainedPosts: BlogPost[] = [
         id: "space-for-groups-and-luggage",
         title: "Space for groups and luggage",
         paragraphs: [
-          "The V-Class seats up to seven or eight passengers in comfort, with generous room for suitcases, buggies, golf clubs or ski gear — the loads that fill an ordinary car. It is why families, groups and yacht guests with provisions rely on it for airport transfers.",
+          "The V-Class seats up to seven or eight passengers in comfort, with generous room for suitcases, buggies, golf clubs or ski gear: the loads that fill an ordinary car. It is why families, groups and yacht guests with provisions rely on it for airport transfers.",
           "Everyone and everything travels together, in one comfortable vehicle.",
         ],
         bullets: [
@@ -679,7 +679,7 @@ export const servicesExplainedPosts: BlogPost[] = [
       {
         question: "What extras does a chauffeur provide?",
         answer:
-          "Small courtesies — the door, the luggage, water in the car and a child seat arranged in advance — plus local knowledge of the roads.",
+          "Small courtesies (the door, the luggage, water in the car and a child seat arranged in advance), plus local knowledge of the roads.",
       },
     ],
     relatedSlugs: [
@@ -749,7 +749,7 @@ export const servicesExplainedPosts: BlogPost[] = [
         id: "easy-family-days",
         title: "Easy family days",
         paragraphs: [
-          "Beyond the airport, a chauffeur makes family days effortless — to the sandy beaches, the aquariums and the villages — with no parking, no public-transport struggles with buggies, and the driver handling the logistics. Parents simply enjoy the day.",
+          "Beyond the airport, a chauffeur makes family days effortless (to the sandy beaches, the aquariums and the villages) with no parking, no public-transport struggles with buggies, and the driver handling the logistics. Parents simply enjoy the day.",
           "It is the stress-free way to explore the coast with children.",
         ],
       },
@@ -828,7 +828,7 @@ export const servicesExplainedPosts: BlogPost[] = [
         id: "how-far-ahead",
         title: "How far ahead to book",
         paragraphs: [
-          "A day or two is usually enough, but for peak times — the Grand Prix, the Cannes festivals, summer weekends — book well in advance, as the best cars and drivers are reserved early. Last-minute bookings are often possible, but availability is never guaranteed at the busiest moments.",
+          "A day or two is usually enough, but for peak times (the Grand Prix, the Cannes festivals, summer weekends), book well in advance, as the best cars and drivers are reserved early. Last-minute bookings are often possible, but availability is never guaranteed at the busiest moments.",
           "For important dates, earlier is always safer.",
         ],
         bullets: [

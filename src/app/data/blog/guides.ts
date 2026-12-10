@@ -31,7 +31,7 @@ export const guidePosts: BlogPost[] = [
         title: "How chauffeur pricing works",
         paragraphs: [
           "Most journeys fall into one of three types. A transfer is a fixed price for a set route, such as the airport to your hotel. Hourly, or as-directed, hire is charged by the hour with the car at your disposal. A full day is a fixed rate for a day of touring or events.",
-          "Across all three, the price rises with the vehicle class — from the Mercedes E-Class through the V-Class and S-Class to the Maybach.",
+          "Across all three, the price rises with the vehicle class, from the Mercedes E-Class through the V-Class and S-Class to the Maybach.",
         ],
         bullets: [
           "Fixed-price transfers by route",
@@ -297,7 +297,7 @@ export const guidePosts: BlogPost[] = [
     description:
       "Chauffeur, taxi or rental car on the French Riviera: the costs, the trade-offs and which to choose for getting around the coast.",
     excerpt:
-      "The costs and trade-offs of a chauffeur, a taxi or a rental car — and which to choose on the French Riviera.",
+      "The costs and trade-offs of a chauffeur, a taxi or a rental car, and which to choose on the French Riviera.",
     category: "Travel Guides",
     heroKicker: "How to get around",
     readTime: "6 min read",
@@ -319,7 +319,7 @@ export const guidePosts: BlogPost[] = [
         id: "private-chauffeur",
         title: "A private chauffeur",
         paragraphs: [
-          "A chauffeur gives you a car and driver at fixed, agreed prices — met at the airport, delivered to the door, with no parking, navigation or timetables to worry about, and local knowledge of the roads and the diversions on busy days. It is the most comfortable and reliable option, and the natural choice for arrivals, day trips, events and groups.",
+          "A chauffeur gives you a car and driver at fixed, agreed prices: met at the airport, delivered to the door, with no parking, navigation or timetables to worry about, and local knowledge of the roads and the diversions on busy days. It is the most comfortable and reliable option, and the natural choice for arrivals, [day trips](/our-services/private-tours), events and groups.",
           "It costs more per journey than a taxi, but removes every friction and the price is known in advance.",
         ],
         bullets: [
@@ -347,7 +347,7 @@ export const guidePosts: BlogPost[] = [
         id: "rental-cars",
         title: "Rental cars",
         paragraphs: [
-          "A rental car offers independence for exploring the hinterland and villages at your own pace. The trade-offs are real, though: parking is scarce and expensive in Nice, Cannes, Monaco and Saint-Tropez, the corniches and city traffic are demanding to unfamiliar drivers, and a car is a liability on evenings out.",
+          "A rental car offers independence for exploring the hinterland and villages at your own pace. The trade-offs are real, though: parking is scarce and expensive in [Nice](/blog/getting-around-nice), Cannes, Monaco and Saint-Tropez, the corniches and city traffic are demanding to unfamiliar drivers, and a car is a liability on evenings out.",
           "It suits independent, rural touring more than city-based or event-heavy trips.",
         ],
         bullets: [
@@ -370,7 +370,7 @@ export const guidePosts: BlogPost[] = [
       {
         question: "Is a chauffeur better than a taxi on the Riviera?",
         answer:
-          "For arrivals, day trips, events and groups, yes — fixed prices, door to door and no parking or timetables, where taxis suit short hops.",
+          "For arrivals, day trips, events and groups, yes: fixed prices, door to door and no parking or timetables, where taxis suit short hops.",
       },
       {
         question: "Should I rent a car on the French Riviera?",
@@ -380,7 +380,7 @@ export const guidePosts: BlogPost[] = [
       {
         question: "Are taxis easy to find on the Riviera?",
         answer:
-          "For short central trips, usually — but they can be scarce and expensive at peak times, on event days and late at night.",
+          "For short central trips, usually, but they can be scarce and expensive at peak times, on event days and late at night.",
       },
       {
         question: "What is the most comfortable way to get around?",
@@ -523,7 +523,7 @@ export const guidePosts: BlogPost[] = [
     sections: [
       {
         id: "nice",
-        title: "Nice — central and connected",
+        title: "Nice: central and connected",
         paragraphs: [
           "Nice is the natural all-round base: central on the coast, with its own airport, a lively old town, museums and the Promenade, plus the best public transport and the easiest reach of the whole Riviera. It also offers the widest range of prices, from grand hotels to simple ones.",
           "For most first-time visitors, Nice is the sensible, flexible choice.",
@@ -537,7 +537,7 @@ export const guidePosts: BlogPost[] = [
       },
       {
         id: "cannes",
-        title: "Cannes — glamour and the west",
+        title: "Cannes: glamour and the west",
         paragraphs: [
           "Cannes suits those drawn to glamour, beaches and the western Riviera: the Croisette, its palace hotels, the Lérins Islands and easy trips to Antibes, Grasse and the Esterel. It comes alive around its festivals and is a stylish, beach-focused base.",
           "Choose Cannes for the west of the coast and a more glamorous, seaside stay.",
@@ -551,7 +551,7 @@ export const guidePosts: BlogPost[] = [
       },
       {
         id: "monaco",
-        title: "Monaco — luxury and the east",
+        title: "Monaco: luxury and the east",
         paragraphs: [
           "Monaco is the choice for luxury and the eastern Riviera: its palace hotels, the Casino, the harbour and easy reach of Èze, the corniches and the Italian border. Compact and glamorous, it is a small but dazzling base, best paired with a chauffeur for the steep, tight streets.",
           "Choose Monaco for luxury, events and the eastern coast.",
@@ -684,7 +684,7 @@ export const guidePosts: BlogPost[] = [
       {
         question: "Why use a chauffeur service for a wedding?",
         answer:
-          "For the coordination — one point of contact plans the fleet, routes and timings, so everything arrives when it should on the day.",
+          "For the coordination, one point of contact plans the fleet, routes and timings, so everything arrives when it should on the day.",
       },
     ],
     relatedSlugs: [
@@ -720,7 +720,7 @@ export const guidePosts: BlogPost[] = [
       "layover Nice Cote d'Azur",
     ],
     intro:
-      "A layover at Nice Airport need not be spent in the terminal. The city is barely ten minutes away, so even a few spare hours are enough to see the sea, the Old Town and a good lunch — and be back in time. Here is how to make the most of a Nice Airport layover.",
+      "A layover at Nice Airport need not be spent in the terminal. The city is barely ten minutes away, so even a few spare hours are enough to see the sea, the Old Town and a good lunch, and be back in time. Here is how to make the most of a Nice Airport layover.",
     sections: [
       {
         id: "how-long-you-need",
@@ -796,7 +796,7 @@ export const guidePosts: BlogPost[] = [
     slug: "most-beautiful-villages-french-riviera",
     title: "Most Beautiful Riviera Villages",
     description:
-      "The most beautiful villages of the French Riviera — Èze, Saint-Paul-de-Vence, Gourdon and more, best explored by private chauffeur.",
+      "The most beautiful villages of the French Riviera: Èze, Saint-Paul-de-Vence, Gourdon and more, best explored by private chauffeur.",
     excerpt:
       "Èze, Saint-Paul-de-Vence, Gourdon and more: the most beautiful villages of the French Riviera.",
     category: "Travel Guides",
@@ -820,7 +820,7 @@ export const guidePosts: BlogPost[] = [
         id: "eze",
         title: "Èze",
         paragraphs: [
-          "The most famous of all, Èze clings to a peak high above the sea between Nice and Monaco, its car-free lanes winding up to an exotic garden with dizzying views. It is the postcard Riviera village, and an easy stop on the corniche.",
+          "The most famous of all, Èze clings to a peak high above the sea between [Nice](/blog/best-things-to-do-in-nice) and Monaco, its car-free lanes winding up to an exotic garden with dizzying views. It is the postcard Riviera village, and an easy stop on the corniche.",
           "Come early or late to enjoy it beyond the day-trip crowds.",
         ],
         bullets: [
@@ -834,7 +834,7 @@ export const guidePosts: BlogPost[] = [
         id: "saint-paul-de-vence",
         title: "Saint-Paul-de-Vence",
         paragraphs: [
-          "In the hills behind the coast, Saint-Paul-de-Vence is the artists' village — ramparts, galleries and the celebrated Fondation Maeght nearby, long a haunt of painters and writers. Its lanes are made for wandering.",
+          "In the hills behind the coast, Saint-Paul-de-Vence is the artists' village: ramparts, galleries and the celebrated Fondation Maeght nearby, long a haunt of painters and writers. Its lanes are made for wandering.",
           "It pairs beautifully with the hilltop hotels and gardens around Vence.",
         ],
         bullets: [
@@ -848,7 +848,7 @@ export const guidePosts: BlogPost[] = [
         id: "gourdon-and-beyond",
         title: "Gourdon and beyond",
         paragraphs: [
-          "Higher still, Gourdon sits like an eagle's nest above the Gorges du Loup, with one of the widest views on the coast. Beyond it, Mougins, Biot and Valbonne add their own charm — gastronomy, glass-making and Provençal squares.",
+          "Higher still, Gourdon sits like an eagle's nest above the Gorges du Loup, with one of the widest views on the coast. Beyond it, [Mougins](/blog/nice-airport-to-mougins), Biot and Valbonne add their own charm (gastronomy, glass-making and Provençal squares).",
           "Together they make the hinterland as rewarding as the coast.",
         ],
         bullets: [
@@ -920,13 +920,13 @@ export const guidePosts: BlogPost[] = [
       "wine tour French Riviera",
     ],
     intro:
-      "The Riviera is wine country as well as coast. Provence rosé is made just behind it, Nice has its own tiny hillside appellation, and vineyards make a lovely half-day inland from the sea. Here is a guide to the wine and vineyards of the French Riviera.",
+      "The Riviera is wine country as well as coast. Provence rosé is made just behind it, [Nice](/blog/best-things-to-do-in-nice) has its own tiny hillside appellation, and vineyards make a lovely half-day inland from the sea. Here is a guide to the wine and vineyards of the French Riviera.",
     sections: [
       {
         id: "provence-rose",
         title: "Provence rosé",
         paragraphs: [
-          "The hills behind the coast, especially inland from Saint-Tropez, are the heart of Côtes de Provence — the pale, dry rosé that defines a Riviera summer. Estates here welcome visitors for tastings among the vines, an easy and scenic trip from the coast.",
+          "The hills behind the coast, especially inland from [Saint-Tropez](/blog/best-things-to-do-in-saint-tropez), are the heart of Côtes de Provence, the pale, dry rosé that defines a Riviera summer. Estates here welcome visitors for tastings among the vines, an easy and scenic trip from the coast.",
           "A glass of local rosé is the taste of the Riviera in a bottle.",
         ],
         bullets: [
@@ -940,7 +940,7 @@ export const guidePosts: BlogPost[] = [
         id: "bellet-above-nice",
         title: "Bellet, above Nice",
         paragraphs: [
-          "Few realise Nice has its own vineyards: the small Bellet appellation, in the hills just above the city, is one of France's tiniest and oldest, making distinctive reds, whites and rosés on terraces overlooking the sea.",
+          "Few realise [Nice](/blog/best-things-to-do-in-nice) has its own vineyards: the small Bellet appellation, in the hills just above the city, is one of France's tiniest and oldest, making distinctive reds, whites and rosés on terraces overlooking the sea.",
           "It is a surprising, characterful stop barely fifteen minutes from the Promenade.",
         ],
         bullets: [
@@ -968,7 +968,7 @@ export const guidePosts: BlogPost[] = [
       {
         question: "What wine is the French Riviera known for?",
         answer:
-          "Provence rosé above all — the pale, dry Côtes de Provence — plus the distinctive reds, whites and rosés of Nice's small Bellet appellation.",
+          "Provence rosé above all (the pale, dry Côtes de Provence), plus the distinctive reds, whites and rosés of Nice's small Bellet appellation.",
       },
       {
         question: "Where is Bellet wine from?",
@@ -1047,7 +1047,7 @@ export const guidePosts: BlogPost[] = [
         id: "nice-and-shopping-by-chauffeur",
         title: "Nice, and shopping by chauffeur",
         paragraphs: [
-          "Nice adds its own smart streets around the avenue de Verdun and Jean-Médecin, from designer names to department stores. Across all three cities, a private chauffeur makes a shopping day easy — no parking, and purchases carried in the car between boutiques and towns.",
+          "Nice adds its own smart streets around the avenue de Verdun and Jean-Médecin, from designer names to department stores. Across all three cities, a private chauffeur makes a shopping day easy: no parking, and purchases carried in the car between boutiques and towns.",
           "It turns a day of shopping across the coast into an effortless one.",
         ],
       },
@@ -1071,7 +1071,7 @@ export const guidePosts: BlogPost[] = [
       {
         question: "How do you shop across the Riviera easily?",
         answer:
-          "A private chauffeur makes it effortless — no parking, and purchases carried in the car between boutiques and towns across the coast.",
+          "A private chauffeur makes it effortless: no parking, and purchases carried in the car between boutiques and towns across the coast.",
       },
     ],
     relatedSlugs: [
@@ -1113,13 +1113,13 @@ export const guidePosts: BlogPost[] = [
         id: "the-riviera-cruise-ports",
         title: "The Riviera cruise ports",
         paragraphs: [
-          "Most ships call at Villefranche-sur-Mer, anchoring in its deep bay and tendering guests ashore. A perfect gateway to Nice, Monaco and Èze. Others dock or tender at Cannes and Monaco, each within easy reach of the coast's headline sights.",
+          "Most ships call at [Villefranche-sur-Mer](/blog/villefranche-sur-mer-cruise-port-guide), anchoring in its deep bay and tendering guests ashore. A perfect gateway to [Nice](/our-services/hourly-chauffeur/nice), Monaco and Èze. Others dock or tender at Cannes and Monaco, each within easy reach of the coast's headline sights.",
           "Wherever you land, the best of the Riviera is a short drive away.",
         ],
         bullets: [
           "Villefranche: tender port, central gateway",
-          "Cannes: the Croisette and the west",
-          "Monaco: the principality and the east",
+          "[Cannes](/blog/best-things-to-do-in-cannes): the Croisette and the west",
+          "[Monaco](/blog/monaco-in-one-day): the principality and the east",
           "The highlights within an easy drive",
         ],
       },
@@ -1127,12 +1127,12 @@ export const guidePosts: BlogPost[] = [
         id: "what-to-see-in-a-day",
         title: "What to see in a day",
         paragraphs: [
-          "From Villefranche, a classic day takes in Èze, Monaco and a taste of Nice; from Cannes, Antibes and Grasse; from Monaco, Èze and the corniches. A private chauffeur tailors the route to your interests and the time ashore, rather than a fixed coach tour.",
+          "From [Villefranche](/blog/villefranche-sur-mer-cruise-port-guide), a classic day takes in Èze, Monaco and a taste of Nice; from Cannes, Antibes and Grasse; from Monaco, Èze and the corniches. A private chauffeur tailors the route to your interests and the time ashore, rather than a fixed coach tour.",
           "It is the difference between seeing the coast and glimpsing it from a bus.",
         ],
         bullets: [
-          "Èze, Monaco and Nice from Villefranche",
-          "Antibes and Grasse from Cannes",
+          "Èze, [Monaco](/our-services/hourly-chauffeur/monaco) and Nice from Villefranche",
+          "[Antibes](/our-services/transfers/antibes-transfer) and Grasse from Cannes",
           "The corniches from Monaco",
           "A route tailored to your time ashore",
         ],
@@ -1220,7 +1220,7 @@ export const guidePosts: BlogPost[] = [
         id: "for-the-evenings",
         title: "For the evenings",
         paragraphs: [
-          "Riviera evenings can be glamorous. Smart restaurants, beach clubs and above all the Monte-Carlo Casino expect elegant dress — a jacket for men, something smart for women — so pack at least one dressier outfit. The casino has a dress code, and the best tables reward the effort.",
+          "Riviera evenings can be glamorous. Smart restaurants, beach clubs and above all the Monte-Carlo Casino expect elegant dress (a jacket for men, something smart for women), so pack at least one dressier outfit. The casino has a dress code, and the best tables reward the effort.",
           "One smart evening look covers most occasions.",
         ],
         bullets: [

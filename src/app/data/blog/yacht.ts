@@ -6,7 +6,7 @@ export const yachtPosts: BlogPost[] = [
     slug: "nice-airport-yacht-transfer",
     title: "Nice Airport to Your Yacht Transfer",
     description:
-      "Private transfer from Nice Airport to your yacht at any Riviera marina — Antibes, Monaco, Cannes or Saint-Tropez — with meet and greet.",
+      "Private transfer from Nice Airport to your yacht at any Riviera marina (Antibes, Monaco, Cannes or Saint-Tropez), with meet and greet.",
     excerpt:
       "From the terminal to your gangway: a private chauffeur transfer from Nice Airport to your yacht at any Riviera marina.",
     category: "Yacht Transfers",
@@ -24,19 +24,19 @@ export const yachtPosts: BlogPost[] = [
       "Nice airport to marina",
     ],
     intro:
-      "Nice Côte d'Azur is the gateway to the world's densest concentration of superyachts. Its marinas (Antibes, Cannes, Monaco and, further west, Saint-Tropez) lie within a short drive of the terminals, and the smoothest way from the aircraft door to your gangway is a [private chauffeur](/our-services/yacht-transfers/nice-airport) who meets you, handles the luggage and knows every quay. Here is how an airport-to-[yacht transfer](/our-services/yacht-transfers) works.",
+      "Nice Côte d'Azur is the gateway to the world's densest concentration of superyachts. Its marinas ([Antibes](/our-services/transfers/antibes-transfer), Cannes, Monaco and, further west, [Saint-Tropez](/our-services/transfers/saint-tropez-transfer)) lie within a short drive of the terminals, and the smoothest way from the aircraft door to your gangway is a [private chauffeur](/our-services/yacht-transfers/nice-airport) who meets you, handles the luggage and knows every quay. Here is how an airport-to-[yacht transfer](/our-services/yacht-transfers) works.",
     sections: [
       {
         id: "the-riviera-yachting-gateway",
         title: "The Riviera's yachting gateway",
         paragraphs: [
-          "Nice Airport sits in the middle of the coast, so most marinas are close. Port Vauban in Antibes is around 25 minutes away, the Vieux Port of Cannes and Port Hercule in Monaco about 30, and even the old port of Saint-Tropez is reachable by road in roughly an hour and a half.",
-          "That central position is why owners, guests and crew fly into Nice: from touchdown, the yacht is rarely more than a comfortable drive away.",
+          "Nice Airport sits in the middle of the coast, so most marinas are close. [Port Vauban](/our-services/yacht-transfers/antibes) in Antibes is around 25 minutes away, the [Vieux Port of Cannes](/our-services/yacht-transfers/cannes) and Port Hercule in Monaco about 30, and even the old port of Saint-Tropez is reachable by road in roughly an hour and a half.",
+          "That central position is why owners, guests and crew fly into [Nice](/blog/getting-around-nice): from touchdown, the yacht is rarely more than a comfortable drive away.",
         ],
         bullets: [
-          "Antibes Port Vauban — about 25 minutes",
-          "Cannes and Monaco — about 30 minutes",
-          "Saint-Tropez — roughly 1h30 by road",
+          "Antibes Port Vauban: about 25 minutes",
+          "[Cannes](/our-services/hourly-chauffeur/cannes) and Monaco: about 30 minutes",
+          "[Saint-Tropez](/our-services/private-tours/saint-tropez): roughly 1h30 by road",
           "All marinas within easy reach of the terminals",
         ],
       },
@@ -45,25 +45,25 @@ export const yachtPosts: BlogPost[] = [
         title: "Meet, greet and luggage",
         paragraphs: [
           "A yacht arrival usually means more luggage than a normal trip: cases, provisions, sometimes equipment for the crew. Your chauffeur meets you in the arrivals hall with a name board, takes the bags and brings the car to you, so nothing is dragged across the terminal.",
-          "A spacious Mercedes V-Class is the natural choice when guests, crew and baggage arrive together, while an E-Class or S-Class suits a couple travelling light.",
+          "A spacious [Mercedes V-Class](/cars/class-v) is the natural choice when guests, crew and baggage arrive together, while an E-Class or S-Class suits a couple travelling light.",
         ],
         bullets: [
           "Name-board welcome in the arrivals hall",
           "Help with cases and provisions",
           "V-Class for groups, crew and heavy luggage",
-          "E-Class or S-Class for lighter arrivals",
+          "[E-Class](/cars/class-e) or S-Class for lighter arrivals",
         ],
       },
       {
         id: "which-marina",
         title: "Reaching each marina",
         paragraphs: [
-          "Prices follow the distance from the airport. A [transfer to Port Vauban](/our-services/yacht-transfers/antibes) in Antibes starts from around €120 in an E-Class or €150 in a V-Class; Monaco's Port Hercule and Cannes from around €150 to €180; and Saint-Tropez, the longest run, from around €400.",
+          "Prices follow the distance from the airport. A [transfer to Port Vauban](/our-services/yacht-transfers/antibes) in [Antibes](/our-services/transfers/antibes-transfer) starts from around €120 in an E-Class or €150 in a V-Class; Monaco's Port Hercule and Cannes from around €150 to €180; and Saint-Tropez, the longest run, from around €400.",
           "Whichever marina your yacht is berthed at, the chauffeur delivers you to the quay itself, coordinating with the crew on timing and access where needed.",
         ],
         bullets: [
           "Antibes Port Vauban: from €120",
-          "Cannes and Monaco: from €150",
+          "[Cannes](/our-services/transfers/cannes-airport-transfer) and Monaco: from €150",
           "Saint-Tropez: from €400",
           "Delivered to the quay, not a distant car park",
         ],
@@ -129,14 +129,14 @@ export const yachtPosts: BlogPost[] = [
       "Nice airport to Cannes port",
     ],
     intro:
-      "The Vieux Port of Cannes sits right at the town's heart, below the old quarter of Le Suquet and beside the Palais des Festivals, with the Croisette curving away to the east. Each September it hosts the Cannes Yachting Festival, Europe's leading in-water boat show. Here is what to know about transfers to the port of Cannes.",
+      "The Vieux Port of Cannes sits right at the town's heart, below the old quarter of Le Suquet and beside the Palais des Festivals, with the Croisette curving away to the east. Each September it hosts the Cannes Yachting Festival, Europe's leading in-water boat show. Here is what to know about transfers to the port of [Cannes](/our-services/transfers/cannes-airport-transfer).",
     sections: [
       {
         id: "about-the-vieux-port",
         title: "The Vieux Port and Port Canto",
         paragraphs: [
-          "The Vieux Port lines the foot of Le Suquet, a few steps from the Palais des Festivals and the Croisette — as central as a marina gets. Larger yachts often take berths a little east at Port Pierre Canto, while the Vieux Port keeps the classic view of the old town and the festival halls.",
-          "Between the two, Cannes offers a berth for almost any yacht within walking distance of its cafés, boutiques and beaches.",
+          "The Vieux Port lines the foot of Le Suquet, a few steps from the Palais des Festivals and the Croisette, as central as a marina gets. Larger yachts often take berths a little east at Port Pierre Canto, while the Vieux Port keeps the classic view of the old town and the festival halls.",
+          "Between the two, [Cannes](/blog/best-things-to-do-in-cannes) offers a berth for almost any yacht within walking distance of its cafés, boutiques and beaches.",
         ],
         bullets: [
           "The Vieux Port below Le Suquet old town",
@@ -149,13 +149,13 @@ export const yachtPosts: BlogPost[] = [
         id: "from-nice-airport",
         title: "From Nice Airport to the quay",
         paragraphs: [
-          "Cannes lies around 27 kilometres west of Nice Airport, roughly 30 minutes by road on a clear run. A private chauffeur meets you in arrivals and brings you to the quay, from around €150 in an E-Class or €180 in a V-Class, with an S-Class or Maybach for a more formal arrival.",
-          "For crew and provisions, the V-Class carries the load; for owners and guests, the S-Class keeps the ride quiet and refined.",
+          "Cannes lies around 27 kilometres west of Nice Airport, roughly 30 minutes by road on a clear run. A private chauffeur meets you in arrivals and brings you to the quay, from around €150 in an [E-Class](/cars/class-e) or €180 in a V-Class, with an S-Class or Maybach for a more formal arrival.",
+          "For crew and provisions, the [V-Class](/cars/class-v) carries the load; for owners and guests, the S-Class keeps the ride quiet and refined.",
         ],
         bullets: [
           "About 27 km, roughly 30 minutes from the airport",
           "From €150 (E-Class) or €180 (V-Class)",
-          "S-Class and Maybach for formal arrivals",
+          "[S-Class](/cars/class-s) and Maybach for formal arrivals",
           "Delivered to the Vieux Port or Port Canto",
         ],
       },
@@ -163,7 +163,7 @@ export const yachtPosts: BlogPost[] = [
         id: "festival-season",
         title: "Festival season logistics",
         paragraphs: [
-          "Cannes runs on events: the Film Festival in May, the Yachting Festival in September, and a calendar of congresses in between. During each, the Croisette fills, roads close and normal transport strains, which is exactly when a chauffeur who knows the diversions is worth its weight.",
+          "Cannes runs on events: the Film Festival in May, the [Yachting Festival](/blog/cannes-yachting-festival-transfers) in September, and a calendar of congresses in between. During each, the Croisette fills, roads close and normal transport strains, which is exactly when a chauffeur who knows the diversions is worth its weight.",
           "A driver drops you as close to the quay or the Palais as access allows and collects you afterwards, however busy the town.",
         ],
       },
@@ -231,13 +231,13 @@ export const yachtPosts: BlogPost[] = [
       "Nice airport to Villefranche",
     ],
     intro:
-      "Not every yacht takes a berth. The Rade de Villefranche, one of the deepest natural anchorages on the Mediterranean, draws yachts that prefer to lie at anchor, sending guests ashore by tender to the little quay below the old town. A chauffeur meeting that tender is minutes from Nice Airport. Here is how a Villefranche anchorage transfer works.",
+      "Not every yacht takes a berth. The Rade de [Villefranche](/blog/villefranche-sur-mer-cruise-port-guide), one of the deepest natural anchorages on the Mediterranean, draws yachts that prefer to lie at anchor, sending guests ashore by tender to the little quay below the old town. A chauffeur meeting that tender is minutes from [Nice Airport](/our-services/transfers/nice-airport-transfer). Here is how a Villefranche anchorage transfer works.",
     sections: [
       {
         id: "the-deep-bay",
         title: "The deepest anchorage on the coast",
         paragraphs: [
-          "The bay of Villefranche plunges steeply just offshore, giving one of the few deep, sheltered anchorages on the Riviera. Rather than berthing, many yachts drop anchor here and run a tender to the quay, keeping the privacy and space of lying at anchor while staying close to the coast.",
+          "The bay of [Villefranche](/blog/villefranche-sur-mer-cruise-port-guide) plunges steeply just offshore, giving one of the few deep, sheltered anchorages on the Riviera. Rather than berthing, many yachts drop anchor here and run a tender to the quay, keeping the privacy and space of lying at anchor while staying close to the coast.",
           "It is a favourite hold for yachts cruising between Monaco, Nice and Cap-Ferrat.",
         ],
         bullets: [
@@ -252,7 +252,7 @@ export const yachtPosts: BlogPost[] = [
         title: "Meeting the tender ashore",
         paragraphs: [
           "When guests come ashore by tender to the Villefranche quay, the chauffeur is waiting on the dock: no wandering to find a car, no taxi rank. Timing is arranged directly with the crew, so the car and the tender meet within minutes of each other.",
-          "With Nice Airport only around twenty minutes away, it makes a seamless link between the anchorage and a flight, a dinner or a day along the coast.",
+          "With [Nice Airport](/our-services/transfers/nice-airport-transfer) only around twenty minutes away, it makes a seamless link between the anchorage and a flight, a dinner or a day along the coast.",
         ],
         bullets: [
           "Chauffeur waits at the tender quay",
@@ -265,7 +265,7 @@ export const yachtPosts: BlogPost[] = [
         id: "why-villefranche",
         title: "Why yachts choose Villefranche",
         paragraphs: [
-          "The combination is rare: deep, sheltered water; a beautiful amphitheatre of a bay; and a position within a short run of Monaco, Nice and the villas of Cap-Ferrat. Yachts can enjoy the space of the anchorage without being far from anything.",
+          "The combination is rare: deep, sheltered water; a beautiful amphitheatre of a bay; and a position within a short run of [Monaco](/blog/monaco-in-one-day), Nice and the villas of Cap-Ferrat. Yachts can enjoy the space of the anchorage without being far from anything.",
           "For guests, that means the coast's highlights are all a brief drive from the moment they step off the tender.",
         ],
       },
@@ -273,7 +273,7 @@ export const yachtPosts: BlogPost[] = [
         id: "ashore-nearby",
         title: "Ashore around the bay",
         paragraphs: [
-          "The old town of Villefranche rises straight from the quay in a tumble of ochre houses, and just around the headland lie the gardens and villas of Saint-Jean-Cap-Ferrat. A chauffeur links them, or carries guests on to Monaco, Èze or Nice for the evening.",
+          "The old town of Villefranche rises straight from the quay in a tumble of ochre houses, and just around the headland lie the gardens and villas of [Saint-Jean-Cap-Ferrat](/our-services/transfers/saint-jean-cap-ferrat-transfer). A chauffeur links them, or carries guests on to Monaco, Èze or Nice for the evening.",
           "Few anchorages put so much within so short a drive.",
         ],
       },
@@ -352,12 +352,12 @@ export const yachtPosts: BlogPost[] = [
         id: "arriving-from-nice-airport",
         title: "Arriving from Nice Airport",
         paragraphs: [
-          "Most attendees fly into Nice Airport, around 30 to 40 minutes from Monaco by road — longer in show-week traffic. A private chauffeur meets the flight and brings you toward Port Hercule, from around €150 in an E-Class or €180 in a V-Class, while those short on time take the helicopter to the Monaco heliport with a car waiting.",
+          "Most attendees fly into [Nice Airport](/our-services/transfers/nice-airport-transfer), around 30 to 40 minutes from [Monaco](/our-services/hourly-chauffeur/monaco) by road (longer in show-week traffic). A private chauffeur meets the flight and brings you toward [Port Hercule](/our-services/yacht-transfers/monaco), from around €150 in an E-Class or €180 in a V-Class, while those short on time take the helicopter to the Monaco heliport with a car waiting.",
           "Because the coast is at capacity that week, booking transfers well ahead is essential.",
         ],
         bullets: [
           "About 30–40 minutes from Nice Airport by road",
-          "From €150 (E-Class) or €180 (V-Class)",
+          "From €150 ([E-Class](/cars/class-e)) or €180 (V-Class)",
           "Helicopter option to the Monaco heliport",
           "Book well ahead. The coast is at capacity",
         ],
@@ -366,7 +366,7 @@ export const yachtPosts: BlogPost[] = [
         id: "getting-around-during-the-show",
         title: "Getting around during the show",
         paragraphs: [
-          "Inside Monaco, road closures, one-way systems and dense crowds make show week uniquely demanding. A chauffeur who knows the diversions drops you as close to the entrances and evening events as access allows, and is on call between meetings and dinners.",
+          "Inside [Monaco](/blog/monaco-in-one-day), road closures, one-way systems and dense crowds make show week uniquely demanding. A chauffeur who knows the diversions drops you as close to the entrances and evening events as access allows, and is on call between meetings and dinners.",
           "It turns a stressful, stop-start day into a series of smooth arrivals.",
         ],
       },
@@ -533,7 +533,7 @@ export const yachtPosts: BlogPost[] = [
       "Cannes September yacht show",
     ],
     intro:
-      "Each September, Cannes stages the Yachting Festival — Europe's leading in-water boat show, spread across the Vieux Port and Port Pierre Canto. It shares the month with the Monaco Yacht Show, filling the coast with buyers and brokers. A private chauffeur is the smooth way to arrive and move between the quays. Here is how festival transfers work.",
+      "Each September, Cannes stages the Yachting Festival, Europe's leading in-water boat show, spread across the Vieux Port and Port Pierre Canto. It shares the month with the Monaco Yacht Show, filling the coast with buyers and brokers. A private chauffeur is the smooth way to arrive and move between the quays. Here is how festival transfers work.",
     sections: [
       {
         id: "europes-leading-in-water-show",
@@ -641,7 +641,7 @@ export const yachtPosts: BlogPost[] = [
         id: "europes-private-jet-gateway",
         title: "Europe's private-jet gateway",
         paragraphs: [
-          "Nice Côte d'Azur handles one of the heaviest private-jet flows in Europe, with its own business aviation terminal away from the commercial crowds. Owners and charter guests arrive here for the marinas of the coast, from Antibes and Cannes to Monaco.",
+          "Nice Côte d'Azur handles one of the heaviest private-jet flows in Europe, with its own business aviation terminal away from the commercial crowds. Owners and charter guests arrive here for the marinas of the coast, from [Antibes](/blog/antibes-juan-les-pins-guide) and Cannes to Monaco.",
           "It is the front door to the Riviera for those who travel by private jet.",
         ],
         bullets: [
@@ -656,7 +656,7 @@ export const yachtPosts: BlogPost[] = [
         title: "Met on arrival",
         paragraphs: [
           "A chauffeur meets you at the business aviation terminal as you step off the jet, takes the luggage and has the car waiting. No walk through a main terminal, no queues, no wait. The handover from aircraft to car is measured in minutes.",
-          "For groups and crew arriving with the guests, a spacious V-Class keeps everyone and everything together.",
+          "For groups and crew arriving with the guests, a spacious [V-Class](/cars/class-v) keeps everyone and everything together.",
         ],
         bullets: [
           "Chauffeur waiting at the business aviation terminal",
@@ -669,7 +669,7 @@ export const yachtPosts: BlogPost[] = [
         id: "jet-to-yacht-in-one-move",
         title: "Jet to yacht in one move",
         paragraphs: [
-          "From the terminal, the chauffeur drives directly to the marina (Port Vauban in Antibes, the ports of Cannes, or Monaco's Port Hercule), delivering you to the quay and your waiting tender or gangway. The whole chain from jet to yacht is handled by one driver.",
+          "From the terminal, the chauffeur drives directly to the marina ([Port Vauban](/our-services/yacht-transfers/antibes) in Antibes, the ports of Cannes, or Monaco's Port Hercule), delivering you to the quay and your waiting tender or gangway. The whole chain from jet to yacht is handled by one driver.",
           "It is the discreet, unbroken arrival expected at the top of the market.",
         ],
       },
@@ -696,7 +696,7 @@ export const yachtPosts: BlogPost[] = [
       {
         question: "Which marinas can a jet-to-yacht transfer reach?",
         answer:
-          "All of them — Port Vauban in Antibes, the ports of Cannes, Monaco's Port Hercule and beyond, delivered directly to the quay.",
+          "All of them: Port Vauban in Antibes, the ports of Cannes, Monaco's Port Hercule and beyond, delivered directly to the quay.",
       },
       {
         question: "Can the same service handle the return to the jet?",
@@ -721,7 +721,7 @@ export const yachtPosts: BlogPost[] = [
     description:
       "A guide to the main marinas of the French Riviera (Antibes, Cannes, Monaco, Golfe-Juan and Saint-Tropez) and how to reach each by chauffeur.",
     excerpt:
-      "The main marinas of the French Riviera, from Antibes to Saint-Tropez — and how to reach each by private chauffeur.",
+      "The main marinas of the French Riviera, from Antibes to Saint-Tropez. And how to reach each by private chauffeur.",
     category: "Yacht Transfers",
     heroKicker: "Riviera marinas",
     readTime: "8 min read",
@@ -857,17 +857,17 @@ export const yachtPosts: BlogPost[] = [
       "yacht helicopter transfer",
     ],
     intro:
-      "When the coast is busy or the schedule is tight, the fastest way to a yacht is by air. The Nice–Monaco helicopter covers in minutes what the road does in the better part of an hour, and paired with a chauffeur at each end it becomes a seamless, spectacular transfer. Here is how a helicopter and yacht transfer works.",
+      "When the coast is busy or the schedule is tight, the fastest way to a yacht is by air. The [Nice](/blog/getting-around-nice)–Monaco helicopter covers in minutes what the road does in the better part of an hour, and paired with a chauffeur at each end it becomes a seamless, spectacular transfer. Here is how a helicopter and yacht transfer works.",
     sections: [
       {
         id: "the-fastest-link",
         title: "The fastest link on the coast",
         paragraphs: [
-          "The helicopter between Nice Airport and Monaco takes roughly seven minutes, against 30 to 40 by road — and far longer in summer or event traffic. For anyone reaching a yacht in Monaco or the eastern coast, it turns the slowest leg into the quickest.",
+          "The helicopter between [Nice Airport](/our-services/transfers/nice-airport-transfer) and Monaco takes roughly seven minutes, against 30 to 40 by road (far longer in summer or event traffic). For anyone reaching a yacht in [Monaco](/our-services/hourly-chauffeur/monaco) or the eastern coast, it turns the slowest leg into the quickest.",
           "The flight itself, low over the corniches and the sea, is one of the Riviera's great arrivals.",
         ],
         bullets: [
-          "Nice–Monaco by air in around seven minutes",
+          "[Nice](/blog/getting-around-nice)–Monaco by air in around seven minutes",
           "Against 30–40 minutes, or more, by road",
           "Skips summer and event-week traffic",
           "A spectacular low flight along the coast",
@@ -882,7 +882,7 @@ export const yachtPosts: BlogPost[] = [
         ],
         bullets: [
           "Chauffeur from the flight to the Nice heliport",
-          "Helicopter across to Monaco",
+          "Helicopter across to [Monaco](/blog/monaco-in-one-day)",
           "Second car from the heliport to the quay",
           "One booking, timings aligned end to end",
         ],
@@ -891,7 +891,7 @@ export const yachtPosts: BlogPost[] = [
         id: "when-it-makes-sense",
         title: "When it makes sense",
         paragraphs: [
-          "The helicopter earns its place when the road would cost real time (Grand Prix week, the Monaco Yacht Show, peak-summer congestion) or when a schedule simply cannot slip. It also carries a certain wow factor for guests arriving to a charter.",
+          "The helicopter earns its place when the road would cost real time (Grand Prix week, the [Monaco Yacht Show](/our-services/events/monaco-yacht-show), peak-summer congestion) or when a schedule simply cannot slip. It also carries a certain wow factor for guests arriving to a charter.",
           "For a yacht based in or near Monaco, it is often the most sensible arrival of all.",
         ],
       },
@@ -899,7 +899,7 @@ export const yachtPosts: BlogPost[] = [
         id: "beyond-monaco",
         title: "Beyond the Monaco route",
         paragraphs: [
-          "Helicopters also reach further afield (to Saint-Tropez, Cannes and private helipads) when the road would take hours. A chauffeur handles the ground legs at each end, whatever the route.",
+          "Helicopters also reach further afield (to [Saint-Tropez](/our-services/transfers/saint-tropez-transfer), Cannes and private helipads) when the road would take hours. A chauffeur handles the ground legs at each end, whatever the route.",
           "Wherever the yacht lies, the air-and-road combination keeps the journey short.",
         ],
       },
@@ -918,7 +918,7 @@ export const yachtPosts: BlogPost[] = [
       {
         question: "When is a helicopter transfer worth it?",
         answer:
-          "When the road would cost real time — Grand Prix, the Yacht Show or peak summer — or when a tight schedule cannot slip.",
+          "When the road would cost real time, as it does during the Grand Prix, the Yacht Show or peak summer, or when a tight schedule cannot slip.",
       },
       {
         question: "Can a helicopter reach yachts beyond Monaco?",

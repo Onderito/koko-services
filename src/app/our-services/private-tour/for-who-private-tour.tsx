@@ -19,7 +19,7 @@ const card = [
   },
   {
     title: "Families & Small Groups",
-    text: "Comfortable vehicle, flexible timing, beach or village vibes, snack pauses—everyone enjoys the day, logistics handled",
+    text: "Comfortable vehicle, flexible timing, beach or village vibes, snack pauses: everyone enjoys the day, logistics handled",
     icon: "/assets/icons/services/van.webp",
   },
 ];
@@ -157,8 +157,7 @@ export default function ForWhoPrivateTour() {
             Families & Small Groups
           </h3>
           <p className="body-text text-center mt-4">
-            Comfortable vehicle, flexible timing, beach or village vibes, snack
-            pauses—everyone enjoys the day, logistics handled.
+            Comfortable vehicle, flexible timing, beach or village vibes, snack pauses: everyone enjoys the day, logistics handled.
           </p>
         </div>
       </div>
