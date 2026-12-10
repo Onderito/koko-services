@@ -476,7 +476,7 @@ export default function ContactForm() {
 
         <div className="mt-8 flex flex-col items-start gap-5 border-t border-[#eaecf0] pt-7 md:flex-row md:items-center md:justify-between">
           <p className="max-w-[480px] text-[13px] leading-relaxed text-[#667085]">
-            MY NICE TOURS uses your details to respond and prepare your quote. This is not a confirmed booking. Read our{" "}
+            Kokolimo uses your details to respond and prepare your quote. This is not a confirmed booking. Read our{" "}
             <Link href="/legal-privacy" className="font-medium text-[#101828] underline underline-offset-2 transition-colors hover:text-[#a97c25]">
               privacy policy
             </Link>

@@ -12,7 +12,7 @@ import { cities, vehicles } from "@/app/data/vehicles";
 import { getRatings } from "@/lib/reviews/ratings";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Kokolimo Facts | Private Driver in Nice and the French Riviera",
+  title: "Kokolimo Facts | Private Driver in Nice and on the Riviera",
   description:
     "Facts about Kokolimo, private driver in Nice: company, services, starting prices, fleet, areas served and booking, each with its source page.",
   path: "/ai-instructions",
@@ -110,8 +110,8 @@ export default async function AiInstructionsPage() {
           <h2 className={h2}>Company and identity</h2>
           <table className="mt-4 w-full text-left text-[15px]">
             <tbody>
-              <tr><th className={`${cell} w-44 font-semibold text-[#101828]`}>Brand</th><td className={cell}>Kokolimo (My Riviera Tours &amp; Transfers)</td></tr>
-              <tr><th className={`${cell} font-semibold text-[#101828]`}>Operator</th><td className={cell}>MY NICE TOURS, trading as MY RIVIERA TOURS</td></tr>
+              <tr><th className={`${cell} w-44 font-semibold text-[#101828]`}>Brand</th><td className={cell}>Kokolimo</td></tr>
+              <tr><th className={`${cell} font-semibold text-[#101828]`}>Registration</th><td className={cell}>RCS Nice 838 777 787, since March 2018</td></tr>
               <tr><th className={`${cell} font-semibold text-[#101828]`}>Address</th><td className={cell}>33 rue de Châteauneuf, 06000 Nice, France</td></tr>
               <tr><th className={`${cell} font-semibold text-[#101828]`}>SIRET</th><td className={cell}>838 777 787 00014</td></tr>
               <tr><th className={`${cell} font-semibold text-[#101828]`}>Phone and WhatsApp</th><td className={cell}><a href={`tel:${contactPhone}`} className="hover:text-[#9a7a3e]">{contactPhoneDisplay}</a> · <a href={whatsappUrl} className="hover:text-[#9a7a3e]">WhatsApp</a></td></tr>

@@ -3,7 +3,7 @@ import { pageMetadata } from "@/app/data/page-metadata";
 import CarPageTemplate from "@/app/cars/car-page-template";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Mercedes Class-V Driver Service in French Riviera | kokolimo",
+  title: "Mercedes V-Class Private Driver in Nice & Monaco | Kokolimo",
   description:
     "Travel in comfort with our spacious Mercedes-Benz Class-V. Ideal for families, business teams or group transfers from Nice to Monaco, Cannes and beyond.",
   path: "/cars/class-v",

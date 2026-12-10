@@ -332,7 +332,7 @@ export default function PartnerForm() {
           </div>
 
           <p className="mt-6 text-[13px] leading-relaxed text-[#667085]">
-            MY NICE TOURS uses your professional details to assess and respond to
+            Kokolimo uses your professional details to assess and respond to
             your partnership enquiry. Please do not include personal details of
             your clients. Read our <Link href="/legal-privacy#privacy" className="font-medium text-[#101828] underline decoration-[#e2b04a] decoration-2 underline-offset-4 transition-colors hover:text-[#a97c25]">privacy policy</Link> for retention and your rights.
           </p>

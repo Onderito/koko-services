@@ -14,9 +14,9 @@ import { CtaBanner } from "@/app/ui/banner";
 import { PhoneLink } from "@/app/landing/cta-closer";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Our Services | Private Chauffeur on the French Riviera | kokolimo",
+  title: "Private Driver Services on the French Riviera | Kokolimo",
   description:
-    "All Kokolimo chauffeur services on the French Riviera: Nice Airport and private transfers, hourly chauffeur hire, private tours, yacht transfers and event transport.",
+    "Kokolimo's private driver services on the French Riviera: Nice Airport transfers, hourly chauffeur hire, private tours, yacht transfers and event transport.",
   path: "/our-services",
 });
 

@@ -12,7 +12,7 @@ import { contactEmail, contactPhone, contactPhoneDisplay } from "@/app/data/site
 
 const sections = [
   { id: "publisher", title: "1. Website publisher", paragraphs: [
-    "Kokolimo is the commercial name used on this website for services operated by MY NICE TOURS, also known as My Riviera Tours, a French limited liability company (SARL) with share capital of €5,000.",
+    "Kokolimo is the commercial name used on this website for services operated by MY NICE TOURS, a French limited liability company (SARL) with share capital of €5,000.",
     "Registered office: Le Wagram, 33 rue de Châteauneuf, 06000 Nice, France. SIREN: 838 777 787. RCS Nice: 838 777 787. VAT number: FR16 838 777 787. Activity code: 49.32Z.",
     "Company manager and publication director: Marie-Pierre Gouliardon. Website design and technical maintenance: Ulas Önder. Business enquiries and personal data requests: kokolimo@myriviera.fr. Company contact telephone: +33 6 50 02 00 19. The Kokolimo booking contact is listed below.",
   ] },

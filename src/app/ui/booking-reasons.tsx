@@ -8,7 +8,7 @@ import type { ReactNode } from "react";
 
 import { getRatings, type Rating } from "@/lib/reviews/ratings";
 import { AntiHeading } from "./anti";
-import { chauffeurLanguages, companyAddress, companyLegalName, companyRcs, companyRegisteredOn } from "../data/site-config";
+import { businessName, chauffeurLanguages, companyAddress, companyRcs, companyRegisteredOn } from "../data/site-config";
 
 const SHADOW = "shadow-[0_1px_2px_rgba(16,24,40,0.05),0_10px_30px_rgba(16,24,40,0.07)]";
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -52,7 +52,7 @@ function frenchReasons(google: Rating, tripadvisor: Rating, year: number, month:
     },
     {
       title: `Une société niçoise depuis ${year}`,
-      text: `${companyLegalName}, ${companyAddress}, inscrite au registre du commerce de Nice depuis ${MOIS[month - 1]} ${year} (${companyRcs}).`,
+      text: `${businessName}, ${companyAddress}, exploité par une société inscrite au registre du commerce de Nice depuis ${MOIS[month - 1]} ${year} (${companyRcs}).`,
     },
     {
       title: `${NOMBRES[chauffeurLanguages.length - 1] ?? chauffeurLanguages.length} langues`,
@@ -84,7 +84,7 @@ export default async function BookingReasons({ locale }: { locale?: "fr" } = {})
     },
     {
       title: `Based in Nice since ${year}`,
-      text: `${companyLegalName}, ${companyAddress}, has been on the Nice trade register since ${MONTHS[month - 1]} ${year} (${companyRcs}).`,
+      text: `${businessName}, ${companyAddress}, is run by a company on the Nice trade register since ${MONTHS[month - 1]} ${year} (${companyRcs}).`,
     },
     {
       title: `${COUNT_WORDS[chauffeurLanguages.length - 1] ?? chauffeurLanguages.length} languages`,

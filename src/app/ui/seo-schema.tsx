@@ -144,15 +144,14 @@ export default function SeoSchema({ locale }: { locale?: "fr" }) {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${siteUrl}#localbusiness`,
-    // One name. The registered names (legalName, alternateName) keep the company register and older listings matched;
-    // they are not shown.
+    // One name, "Kokolimo", with its trade-register number (RCS Nice 838 777 787) and its tax and VAT numbers.
     name: businessName,
-    legalName: "MY NICE TOURS",
-    alternateName: ["My Riviera Tours", "MY Riviera Tours & Transfers"],
+    identifier: { "@type": "PropertyValue", propertyID: "RCS", value: "Nice 838 777 787" },
     taxID: "838777787",
     vatID: "FR16838777787",
     image: socialPreviewImage,
-    logo: `${siteUrl}/favicon.ico`,
+    // The Kokolimo monogram (app/icon.png, 192 px).
+    logo: `${siteUrl}/icon.png`,
     url: siteUrl,
     telephone: contactPhone,
     email: contactEmail,
