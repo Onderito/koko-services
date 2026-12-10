@@ -24,7 +24,7 @@ export const townPages: Record<string, ServicePageConfig> = {
     slug: "monaco",
     path: "/private-driver/monaco",
     metadata: {
-      title: "Private Driver in Monaco | Kokolimo",
+      title: "Private Driver & Chauffeur Service in Monaco | Kokolimo",
       description: `Private driver in Monaco from ${eur(E_CLASS.prices.monaco.transfer)} from Nice Airport or ${eur(HOURLY)} an hour: meet and greet, flight tracking, Monte-Carlo hotels, Port Hercule and the Grand Prix.`,
       keywords: [
         "private driver Monaco",
@@ -35,9 +35,9 @@ export const townPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Monaco",
-    heroTitle: "Private Driver in Monaco",
+    heroTitle: "Private Driver & Chauffeur Service in Monaco",
     heroDescription:
-      "We meet you at Nice Côte d'Azur Airport and drive you to Monaco in 30 to 40 minutes. Your driver takes you to your hotel, your yacht or the Casino Square. You can also keep the same driver by the hour.",
+      "Your private chauffeur meets you at Nice Côte d'Azur Airport and drives you to Monaco in 30 to 40 minutes. Your driver takes you to your hotel, your yacht or the Casino Square. You can also keep the same driver by the hour.",
     heroImageSrc: "/assets/images/services/monaco.webp",
     heroImageAlt: "Private driver service in Monaco",
     introTitle: "What your driver does in Monaco",
@@ -177,7 +177,7 @@ export const townPages: Record<string, ServicePageConfig> = {
     slug: "cannes",
     path: "/private-driver/cannes",
     metadata: {
-      title: "Private Driver in Cannes | Kokolimo",
+      title: "Private Driver & Chauffeur Service in Cannes | Kokolimo",
       description: `Private driver in Cannes. Nice Airport from ${eur(E_CLASS.prices.cannes.transfer)}, by the hour from ${eur(E_CLASS.prices.cannes.hourly)}. Croisette hotels, Port Canto, Film Festival. Mercedes, 24/7.`,
       keywords: [
         "private driver Cannes",
@@ -188,9 +188,9 @@ export const townPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Cannes",
-    heroTitle: "Private Driver in Cannes",
+    heroTitle: "Private Driver & Chauffeur Service in Cannes",
     heroDescription:
-      "Cannes is about 30 minutes from Nice Côte d'Azur Airport. We meet you in arrivals and drive you to the Croisette, the Palais des Festivals or the quay where your yacht waits. During a festival or a congress, the same driver can stay with you all day.",
+      "Cannes is about 30 minutes from Nice Côte d'Azur Airport, and your private chauffeur can stay with you all day. We meet you in arrivals and drive you to the Croisette, the Palais des Festivals or the quay where your yacht waits.",
     heroImageSrc: "/assets/images/services/cannes-transfer.webp",
     heroImageAlt: "Private driver service on the Croisette in Cannes",
     introTitle: "Your driver in Cannes, from the airport to the Croisette",
@@ -616,7 +616,7 @@ export const townPages: Record<string, ServicePageConfig> = {
     slug: "nice",
     path: "/private-driver/nice",
     metadata: {
-      title: "Private Driver in Nice | Kokolimo",
+      title: "Private Driver & Chauffeur Service in Nice | Kokolimo",
       description: `Private driver in Nice. Airport to the city from ${eur(E_CLASS.prices.nice.transfer)}, by the hour from ${eur(E_CLASS.prices.nice.hourly)}. Promenade des Anglais hotels, the old town, day trips. Mercedes, 24/7.`,
       keywords: [
         "private driver Nice",
@@ -627,9 +627,9 @@ export const townPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Nice",
-    heroTitle: "Private Driver in Nice",
+    heroTitle: "Private Driver & Chauffeur Service in Nice",
     heroDescription:
-      "Nice Côte d'Azur Airport sits on the seafront, about 7 kilometres west of the city centre. Your driver meets you in arrivals and drives you along the Promenade des Anglais to your hotel or apartment. From there, the same driver can take you anywhere on the Riviera.",
+      "Our private drivers are based in Nice, and most trips start at the airport, about 7 kilometres west of the city centre. Your driver meets you in arrivals and drives you along the Promenade des Anglais to your hotel or apartment. From there, the same driver can take you anywhere on the Riviera.",
     heroImageSrc: "/assets/images/services/nice-transfer.jpeg",
     heroImageAlt: "Private driver service on the Promenade des Anglais in Nice",
     introTitle: "Your private driver in Nice, from the airport to the old town",

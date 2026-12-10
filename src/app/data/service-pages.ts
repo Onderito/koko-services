@@ -902,7 +902,7 @@ export const transferPages: Record<string, ServicePageConfig> = {
     slug: "monaco-airport-transfer",
     path: "/our-services/transfers/monaco-airport-transfer",
     metadata: {
-      title: "Nice Airport Transfer to Monaco | Private Driver | Kokolimo",
+      title: `Nice Airport to Monaco Private Transfer from ${eur(E_CLASS.prices.monaco.transfer)} | Kokolimo`,
       description: `Nice Airport transfer to Monaco with a private driver, from ${eur(E_CLASS.prices.monaco.transfer)} at a fixed price, with meet & greet and flight tracking, to Monte-Carlo's hotels and yachts.`,
       keywords: [
         "Nice Airport transfer to Monaco",
@@ -915,7 +915,7 @@ export const transferPages: Record<string, ServicePageConfig> = {
     serviceLabel: "Monaco Airport Transfer",
     heroTitle: "Nice Airport to Monaco Transfer",
     heroDescription:
-      `Your private driver meets you at Nice Airport and drives you to your hotel, Port Hercule or the Casino Square in Monaco. The journey takes about 30 to 40 minutes, and the fixed price starts from ${eur(E_CLASS.prices.monaco.transfer)}.`,
+      `Your private chauffeur meets you at Nice Airport and drives you in a Mercedes to your hotel, Port Hercule or the Casino Square in Monaco. The journey takes about 30 to 40 minutes, and the fixed price starts from ${eur(E_CLASS.prices.monaco.transfer)}.`,
     heroImageSrc: "/assets/images/services/monaco-airport-transfer.webp",
     heroImageAlt: "Private chauffeur transfer to Monaco with a black Mercedes on the harbour",
     introTitle: "Straight to the Principality",
