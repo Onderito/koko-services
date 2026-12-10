@@ -24,10 +24,13 @@ export function postMetadata(post: BlogPost): Metadata {
       type: "article",
       locale: "en_GB",
       publishedTime: post.publishedAt,
+      // Shared as a 1200x630 JPEG made from the post's picture by the /og route (app/og/[...path]/route.ts).
       images: [
         {
-          url: post.imageUrl,
+          url: `${siteUrl}/og${post.imageUrl}.jpg`,
           alt: post.imageAlt,
+          width: 1200,
+          height: 630,
         },
       ],
     },

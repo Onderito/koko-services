@@ -48,8 +48,8 @@ export function pageMetadata({
   const ownPicture = Boolean(image && imageAlt && size && (allowPortrait || size[0] >= size[1]));
   const src = ownPicture && image ? image : SHARE_IMAGE;
   const alt = ownPicture && imageAlt ? imageAlt : altFor(SHARE_IMAGE, locale);
-  const [width, height] = IMAGE_SIZE[src] ?? [];
-  const picture = { url: `${siteUrl}${src}`, alt, ...(width && height ? { width, height } : {}) };
+  // Shared as a 1200x630 JPEG made from the picture by the /og route (app/og/[...path]/route.ts).
+  const picture = { url: `${siteUrl}/og${src}.jpg`, alt, width: 1200, height: 630 };
   const language = locale ?? "en";
   const bare = path.split("?")[0] || "/";
   const found = path.includes("?") ? undefined : language === "fr" ? englishTwin(bare) : frenchTwin(bare);
