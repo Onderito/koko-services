@@ -31,6 +31,29 @@ import ArrowButton from "@/app/ui/arrow-button";
 // Metadata and JSON-LD live in ../post-seo.tsx, shared with the posts that have their own route (landing posts).
 import { KEEP_AS_PUBLISHED, PostSchemas, postMetadata } from "@/app/blog/post-seo";
 import { businessName } from "@/app/data/site-config";
+import { Accent } from "@/app/ui/kit";
+
+// Places an article title can name, longer names before the shorter names they contain.
+const PLACES = [
+  "French Riviera", "South of France", "Côte d'Azur", "Nice Airport", "Monte-Carlo", "Monaco", "Cap d'Antibes",
+  "Juan-les-Pins", "Antibes", "Saint-Jean-Cap-Ferrat", "Cap Ferrat", "Villefranche-sur-Mer", "Villefranche",
+  "Beaulieu-sur-Mer", "Saint-Tropez", "Saint-Paul-de-Vence", "Vence", "Cannes", "Èze-sur-Mer", "Èze", "Menton", "Mougins", "Grasse",
+  "Sophia Antipolis", "Sanremo", "Isola 2000", "Courchevel", "Megève", "Chamonix", "Ramatuelle", "Riviera", "Nice",
+];
+
+/** The gold words of an article title: the place it names. In "X to Y" titles, the place after "to"; otherwise the
+ *  first place named. A title that names no place gets none. */
+function articleAccent(title: string) {
+  const found: { place: string; index: number }[] = [];
+  for (const place of PLACES) {
+    for (let i = title.indexOf(place); i >= 0; i = title.indexOf(place, i + place.length)) {
+      if (!found.some((f) => i >= f.index && i < f.index + f.place.length)) found.push({ place, index: i });
+    }
+  }
+  found.sort((a, b) => a.index - b.index);
+  const destination = found.find((f) => /\bto (the )?$/.test(title.slice(0, f.index)));
+  return (destination ?? found[0])?.place;
+}
 
 type BlogPostPageProps = {
   params: Promise<{
@@ -108,7 +131,13 @@ function HeroText({ post, compact = false }: { post: BlogPost; compact?: boolean
           className={`max-w-[820px] text-[36px] font-bold leading-[1.06] tracking-[-0.025em] sm:text-[46px] ${compact ? "lg:text-[50px]" : "lg:text-[56px]"}`}
           style={{ textWrap: "balance" }}
         >
-          {post.title}
+          {/* The place in the title in the gold fade of the other page titles; the articles kept as published keep
+              their plain title. The text is the same either way. */}
+          {KEEP_AS_PUBLISHED.has(post.slug) ? (
+            post.title
+          ) : (
+            <Accent text={post.title} accent={articleAccent(post.title)} tone="dark" fade />
+          )}
         </h1>
         <p className="mt-5 max-w-[640px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">
           {post.description}
