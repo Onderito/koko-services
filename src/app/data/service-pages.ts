@@ -939,7 +939,7 @@ export const transferPages: Record<string, ServicePageConfig> = {
       paragraphs: [
         "Monaco has no airport of its own, so a Monaco airport transfer starts at Nice Côte d'Azur, **about 30 to 40 minutes** away by the motorway or the coast road depending on traffic. Your driver meets you in arrivals at Terminal 1 or 2 and drops you at the door of your hotel or residence in Monte-Carlo, on the quay at Port Hercule or on the Casino Square.",
         `A one-way transfer starts at ${routePrices("monaco")}. We fix the price when you book, follow your flight and include one hour of waiting from your pickup time. The V-Class seats up to ${V_CLASS.passengers} passengers with their luggage.`,
-        "During the Grand Prix in May and the Yacht Show in September, roads close and the principality fills up. We plan the route and the drop-off point around the closures. If you take the helicopter from Nice Airport instead, your driver meets you at the Monaco heliport in Fontvieille. When it is time to leave, we pick you up in Monaco and take you back to your terminal.",
+        "During the Grand Prix in June and the Yacht Show in September, roads close and the principality fills up. We plan the route and the drop-off point around the closures. If you take the helicopter from Nice Airport instead, your driver meets you at the Monaco heliport in Fontvieille. When it is time to leave, we pick you up in Monaco and take you back to your terminal.",
       ],
     },
     audienceTitle: "Ideal For",
@@ -4173,7 +4173,7 @@ const eventLinks: ServiceCardLink[] = [
   {
     href: "/our-services/events/monaco-grand-prix",
     label: "Monaco Grand Prix",
-    description: "Chauffeur transport for the Formula 1 Grand Prix each May.",
+    description: "Chauffeur transport for the Formula 1 Grand Prix each June.",
   },
   {
     href: "/our-services/events/cannes-film-festival",
@@ -4289,7 +4289,7 @@ export const eventPages: Record<string, ServicePageConfig> = {
     metadata: {
       title: "Monaco Grand Prix Chauffeur | Private Driver | Kokolimo",
       description:
-        "Private chauffeur transport for the Monaco Grand Prix each May, starting from €90 an hour or €750 a full day, around the circuit closures.",
+        "Private chauffeur transport for the Monaco Grand Prix each June, starting from €90 an hour or €750 a full day, around the circuit closures.",
       keywords: [
         "Monaco Grand Prix transport",
         "Monaco Grand Prix chauffeur",
@@ -4301,7 +4301,7 @@ export const eventPages: Record<string, ServicePageConfig> = {
     serviceLabel: "Monaco Grand Prix Transport",
     heroTitle: "Monaco Grand Prix Transport",
     heroDescription:
-      "We provide private chauffeur transport for the Monaco Grand Prix each May. We handle arrivals from Nice Airport and on-call transfers around the circuit closures and race-week crowds.",
+      "We provide private chauffeur transport for the Monaco Grand Prix each June. We handle arrivals from Nice Airport and on-call transfers around the circuit closures and race-week crowds.",
     heroImageSrc: "/assets/images/services/event-monaco-grand-prix.webp",
     heroImageAlt: "Monaco Grand Prix transport with a racing car on the harbour circuit",
     introTitle: "Race Week, Handled",
@@ -4358,7 +4358,7 @@ export const eventPages: Record<string, ServicePageConfig> = {
       {
         question: "When is the Monaco Grand Prix?",
         answer:
-          "It runs each year in late May on the streets of Monte-Carlo, with practice on Thursday, qualifying on Saturday and the race on Sunday.",
+          "It runs each year in early June on the streets of Monte-Carlo, with practice on Friday, qualifying on Saturday and the race on Sunday.",
       },
       {
         question: "How do I get to the Monaco Grand Prix?",

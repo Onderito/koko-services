@@ -1,4 +1,11 @@
+import { vehicles } from "../vehicles";
 import type { BlogPost } from "./types";
+
+// Prices quoted in the guides below come from data/vehicles.tsx.
+const eur = (n: number) => `€${n.toLocaleString("en-GB")}`;
+const car = (id: string) => vehicles.find((v) => v.id === id)!;
+const E_CLASS = car("mercedes-e");
+const V_CLASS = car("mercedes-v");
 
 // Cluster F — "Best of" / informational travel guides.
 export const guidePosts: BlogPost[] = [
@@ -525,7 +532,7 @@ export const guidePosts: BlogPost[] = [
         id: "stay-nice-or-monaco",
         title: "Is it better to stay in Nice or Monaco?",
         paragraphs: [
-          "For most trips, Nice is the better base: it is central, close to the airport and well connected, and Monaco is only 30 to 40 minutes away by road. Choose Monaco if your trip is about luxury hotels, the Grand Prix or the Yacht Show.",
+          "For most trips, Nice is the better base: it is central, close to the airport and well connected, and Monaco is only 30 to 40 minutes away by road. Choose Monaco if your trip is about luxury hotels, the Grand Prix or the Yacht Show. Our guide on [whether it is better to stay in Nice or Monaco](/blog/is-it-better-to-stay-in-nice-or-monaco) compares the two side by side.",
           "Wherever you stay, a [private driver in Monaco](/private-driver/monaco) or an [hourly chauffeur in Nice](/our-services/hourly-chauffeur/nice) links the two towns, Cannes and the villages in easy day trips.",
         ],
       },
@@ -611,6 +618,150 @@ export const guidePosts: BlogPost[] = [
       "Wherever you stay, a private chauffeur brings the rest of the French Riviera to you in easy day trips.",
     ctaHref: "/our-services/private-tours",
     ctaLabel: "See private tours",
+  },
+  {
+    slug: "is-it-better-to-stay-in-nice-or-monaco",
+    title: "Is It Better to Stay in Nice or Monaco?",
+    description: `Nice is the better base for most trips, and Monaco is best for a luxury break or a big event. We compare the two, and our private drivers start at ${eur(E_CLASS.prices.nice.hourly)} an hour.`,
+    excerpt:
+      "Nice is the better base for most trips, and Monaco is best for a luxury break or a big event. We compare hotels, beaches, evenings and the drive.",
+    category: "Travel Guides",
+    heroKicker: "Nice or Monaco",
+    readTime: "6 min read",
+    publishedAt: "2026-12-12",
+    imageUrl: "/assets/images/hero/nice-hero.webp",
+    imageAlt: "Nice at dusk, with the Promenade des Anglais along the bay and the lights of the old town",
+    heroImages: [
+      {
+        src: "/assets/images/hero/nice-hero.webp",
+        alt: "Nice at dusk, with the Promenade des Anglais along the bay and the lights of the old town",
+      },
+      {
+        src: "/assets/images/services/monaco.webp",
+        alt: "Monaco at dusk from the hills, with Port Hercule, Monte-Carlo and the coast towards Italy",
+      },
+    ],
+    keywords: [
+      "is it better to stay in Nice or Monaco",
+      "Nice or Monaco",
+      "Nice vs Monaco",
+      "stay in Nice or Monaco",
+      "Monaco day trip from Nice",
+      "Nice to Monaco private driver",
+    ],
+    intro:
+      "For most trips, Nice is the better place to stay, and Monaco makes an easy day trip from there. Monaco is the better choice for a short luxury break or a big event such as the Grand Prix. We are a [private driver service based in Nice](/private-driver/nice), and we drive guests between the two towns. Here is how they compare, from hotels and beaches to the drive from the airport.",
+    sections: [
+      {
+        id: "side-by-side",
+        title: "Nice and Monaco side by side",
+        paragraphs: [
+          "Nice is France's fifth-largest city, with its own airport and a long seafront. [Monaco](/private-driver/monaco) is a separate country of about two square kilometres, [a 30 to 40 minute drive from Nice Airport](/our-services/transfers/monaco-airport-transfer).",
+          "The table below compares what matters most when you choose where to stay.",
+        ],
+        table: {
+          head: ["At a glance", "Nice", "Monaco"],
+          rows: [
+            ["From Nice Airport", "About 7 km, 15 to 20 minutes", "30 to 40 minutes by road"],
+            ["Hotels", "Every budget, from palaces to apartments", "Fewer hotels, most of them luxury"],
+            ["Beaches", "Pebble beaches, public and private", "Larvotto, a public beach in town"],
+            ["Evenings", "Bars and restaurants in the old town", "The Casino and fine dining"],
+            ["Getting around", "A flat centre, easy on foot", "Steep streets with public lifts"],
+            ["Big events", "Carnival in February, Jazz Festival in July", "Grand Prix in June, Yacht Show in September"],
+            ["Best for", "First trips, families and longer stays", "Luxury breaks, events and short stays"],
+            ["Our airport transfer", `From ${eur(E_CLASS.prices.nice.transfer)}`, `From ${eur(E_CLASS.prices.monaco.transfer)}`],
+          ],
+        },
+      },
+      {
+        id: "why-nice",
+        title: "Why Nice suits most trips",
+        paragraphs: [
+          `Nice is the easiest place to arrive. The airport is about 7 kilometres west of the centre, and the drive along the seafront usually takes 15 to 20 minutes outside rush hour. A [Nice Airport transfer](/our-services/transfers/nice-airport-transfer) to your hotel starts at ${eur(E_CLASS.prices.nice.transfer)} in a Mercedes E-Class.`,
+          "You also get far more choice of rooms. The grand hotels line the Promenade des Anglais, from the [Hôtel Negresco](/blog/hotel-negresco-nice-transfer) with its pink dome to newer seafront hotels. The streets behind them have smaller hotels and apartments for every budget.",
+          "Nice also has more to keep you busy over several days. You can walk through the old town and the Cours Saleya market, climb Castle Hill for the view and spend the afternoon on the beach. You will find more ideas in our guide to the [best things to do in Nice](/blog/best-things-to-do-in-nice).",
+          `From Nice, the whole coast is within reach. [Èze](/our-services/transfers/eze-transfer) and Villefranche lie on the way to Monaco, while [Cannes](/private-driver/cannes) and Antibes are to the west. A [private chauffeur in Nice](/our-services/hourly-chauffeur/nice) can take you there for the day, from ${eur(E_CLASS.prices.nice.hourly)} an hour with a four-hour minimum.`,
+        ],
+      },
+      {
+        id: "when-monaco",
+        title: "When Monaco is the better choice",
+        paragraphs: [
+          "Monaco is the better base when the stay itself is the treat. You can sleep at the [Hôtel de Paris](/blog/hotel-de-paris-monte-carlo-transfer) on the Casino Square, or at the [Hermitage](/blog/hermitage-monte-carlo-transfer) a short walk away. In the evening, you can dine in Monte-Carlo and walk back to your room.",
+          "It is also the natural choice for the big events. The [Monaco Grand Prix](/our-services/events/monaco-grand-prix) in June and the [Monaco Yacht Show](/our-services/events/monaco-yacht-show) in September close roads and fill the hotels. If you sleep in Monaco, you avoid the drive in on those days. Guests who arrive by sea often stay close to [Port Hercule](/our-services/yacht-transfers/monaco).",
+          "Monaco has limits as a base, though. It has fewer hotels than Nice, and most of them are luxury hotels, so rooms cost more. The town is small enough to see the Casino, the Prince's Palace and the harbour in a day. It is also steep, but public lifts link its levels, as our guide to [getting around Monaco](/blog/getting-around-monaco) explains.",
+          `There is no airport in Monaco, so you land at Nice and drive 30 to 40 minutes by road. A [Nice Airport to Monaco transfer](/our-services/transfers/monaco-airport-transfer) starts at ${eur(E_CLASS.prices.monaco.transfer)} in a Mercedes E-Class, and the first hour of waiting is included.`,
+        ],
+      },
+      {
+        id: "getting-between",
+        title: "Getting between Nice and Monaco",
+        paragraphs: [
+          "The two towns are about 20 kilometres apart. You can drive on the motorway or on one of the three corniches, the roads that follow the cliffs above the sea. From Nice Airport, the drive to Monaco takes 30 to 40 minutes, depending on traffic.",
+          "A coastal train also runs between them. It only goes from station to station, it can be crowded in summer, and you carry your own bags to the hotel.",
+          `With a private driver, you go from door to door. Your driver picks you up at your hotel in Nice, waits while you visit Monaco and drives you back after dinner. A [private driver in Monaco](/private-driver/monaco) costs from ${eur(E_CLASS.prices.monaco.hourly)} an hour with a four-hour minimum, and a full day starts at ${eur(E_CLASS.prices.monaco.fullDay)}.`,
+          "Many guests make a day of it. Our [Monaco private tour](/our-services/private-tours/monaco) picks you up in Nice and stops in Èze on the way, over about eight hours. Our guide to [Monaco in one day](/blog/monaco-in-one-day) suggests what to see once you arrive.",
+        ],
+      },
+      {
+        id: "who-should-stay-where",
+        title: "Who should stay where",
+        paragraphs: [
+          `Stay in Nice if it is your first trip to the Riviera, or if you stay four nights or more. Nice also has more apartments and family rooms, which helps when you travel with children. For a family, a Nice Airport transfer in a [Mercedes V-Class](/cars/class-v) costs from ${eur(V_CLASS.prices.nice.transfer)} and seats up to ${V_CLASS.passengers} passengers.`,
+          "Monaco suits a luxury break of two or three nights, as well as the Grand Prix, the Yacht Show and business trips to Monte-Carlo.",
+          "You can also split the trip. Spend most nights in Nice, then move to Monaco for the last night or two. Your driver takes you and your luggage from one hotel to the other.",
+        ],
+      },
+      {
+        id: "our-pick",
+        title: "Our pick",
+        paragraphs: [
+          "For a first trip, or for four nights or more, stay in Nice and spend one day in Monaco with a private driver. For a short luxury break or a big event, stay in Monaco, which is 30 to 40 minutes from Nice Airport.",
+          "Either way, your driver tracks your flight and meets you in arrivals with a name board. The first hour of waiting is included, and you get a fixed price before you travel.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Which is nicer, Monaco or Nice?",
+        answer:
+          "It depends on what you want. Nice is a lively city with an old town, markets and long beaches. Monaco is smaller, more polished and more expensive. Most visitors enjoy Nice for several days and Monaco for one.",
+      },
+      {
+        question: "Is Monaco worth visiting for a day?",
+        answer:
+          "Yes. In one day you can see the Casino Square, the Prince's Palace and Port Hercule. Monaco is 30 to 40 minutes from Nice Airport by road, so a day trip from Nice is easy with a private driver.",
+      },
+      {
+        question: "Which is better to visit, Monte Carlo or Nice?",
+        answer:
+          "Monte-Carlo is the part of Monaco with the Casino and the grand hotels. For a longer stay, Nice gives you more variety. Monte-Carlo is best for an evening or a day of glamour.",
+      },
+      {
+        question: "Which town is the best base on the French Riviera?",
+        answer:
+          "Nice is the best base for most visitors. It has the airport, the widest choice of hotels and easy drives east to Monaco and west to Cannes. Our guide to Nice, Cannes and Monaco compares all three.",
+      },
+      {
+        question: "How much is a private driver from Nice Airport to Monaco?",
+        answer: `A one-way transfer from Nice Airport to Monaco starts at ${eur(E_CLASS.prices.monaco.transfer)} in a Mercedes E-Class and ${eur(V_CLASS.prices.monaco.transfer)} in a V-Class for up to ${V_CLASS.passengers} passengers. The first hour of waiting is included.`,
+      },
+      {
+        question: "How far is Monaco from Nice?",
+        answer:
+          "Monaco is about 20 kilometres from Nice along the coast. From Nice Airport, the drive takes 30 to 40 minutes, depending on traffic.",
+      },
+    ],
+    relatedSlugs: [
+      "nice-cannes-monaco-where-to-stay",
+      "monaco-in-one-day",
+      "getting-around-monaco",
+    ],
+    ctaTitle: "Get our price for your trip",
+    ctaDescription:
+      "Tell us your dates and where you stay in Nice or Monaco. We confirm a fixed price before you travel.",
+    ctaHref: "/#book",
+    ctaLabel: "Get my quote",
   },
   {
     slug: "french-riviera-wedding-transport",

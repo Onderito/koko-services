@@ -398,9 +398,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     </ul>
                   ) : null}
                   {section.table ? (
-                    // Wide tables scroll inside their own frame on phones; the page itself never scrolls sideways.
+                    // Tables of four columns or more scroll inside their own frame on phones; three-column tables fit the
+                    // screen. The page itself never scrolls sideways.
                     <div className="mt-7 overflow-x-auto rounded-[10px] border border-[#eaecf0]">
-                      <table className="w-full min-w-[620px] border-collapse text-left text-[15px] leading-snug text-[#344054]">
+                      <table className={`w-full ${section.table.head.length > 3 ? "min-w-[620px]" : ""} border-collapse text-left text-[15px] leading-snug text-[#344054]`}>
                         <thead className="bg-[#f5f6f8] text-[13.5px] font-semibold text-[#101828]">
                           <tr>
                             {section.table.head.map((cell) => (

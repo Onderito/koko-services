@@ -60,7 +60,7 @@ export const townPages: Record<string, ServicePageConfig> = {
       paragraphs: [
         "Monaco is small, but it is built on several levels, with tunnels and ramps between them. Parking is hard to find. Your driver drops you at the door of the [Hôtel de Paris](/blog/hotel-de-paris-monte-carlo-transfer), the [Hermitage](/blog/hermitage-monte-carlo-transfer) or the [Monte-Carlo Bay](/blog/monte-carlo-bay-transfer). Then the driver waits nearby or comes back when you are ready.",
         "Many of our Monaco trips begin or end on the water. We pick up guests on the quay at [Port Hercule](/our-services/yacht-transfers/monaco) and at the Yacht Club. We also drive [yacht crews](/our-services/yacht-transfers/crew-transportation) to Nice Airport for crew changes. If you are in a hurry, the [helicopter from Nice Airport](/blog/nice-airport-to-monaco-heliport) takes about seven minutes, and your driver meets you at the heliport.",
-        "The [Monaco Grand Prix](/our-services/events/monaco-grand-prix) in May and the [Monaco Yacht Show](/our-services/events/monaco-yacht-show) in September close roads and fill the hotels. We plan every pickup around the closures. On those days, it helps to keep the same driver from morning to night.",
+        "The [Monaco Grand Prix](/our-services/events/monaco-grand-prix) in June and the [Monaco Yacht Show](/our-services/events/monaco-yacht-show) in September close roads and fill the hotels. We plan every pickup around the closures. On those days, it helps to keep the same driver from morning to night.",
         "We also pick you up in Cap-d'Ail and Beausoleil, just outside Monaco. A [private tour of Monaco and Èze](/our-services/private-tours/monaco) makes an easy day out, and we can drive you on to Nice, Cannes or Saint-Tropez.",
       ],
     },
@@ -123,7 +123,7 @@ export const townPages: Record<string, ServicePageConfig> = {
       {
         href: "/our-services/events/monaco-grand-prix",
         label: "Monaco Grand Prix chauffeur",
-        description: "Every May, we plan your days around the circuit closures.",
+        description: "Every June, we plan your days around the circuit closures.",
       },
       {
         href: "/our-services/events/monaco-yacht-show",
