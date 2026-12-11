@@ -22,7 +22,8 @@ export default function BlogCard({ post, priority = false, sizes = "(min-width: 
   return (
     <article className="group flex h-full flex-col rounded-[10px] bg-white p-2.5 shadow-[0_1px_2px_rgba(16,24,40,0.05),0_10px_30px_rgba(16,24,40,0.07)] transition-shadow duration-200 hover:shadow-[0_2px_4px_rgba(16,24,40,0.06),0_18px_44px_rgba(16,24,40,0.12)]">
       <Link href={`/blog/${post.slug}`} className="relative block aspect-[16/10] overflow-hidden rounded-[8px] bg-[#eef0f3]">
-        <Image src={post.imageUrl} alt={post.imageAlt} fill priority={priority} fetchPriority={priority ? "high" : undefined} sizes={sizes} className="object-cover" />
+        {/* The cover loads as the file itself, not through Vercel's image service. */}
+        <Image src={post.imageUrl} alt={post.imageAlt} fill unoptimized priority={priority} fetchPriority={priority ? "high" : undefined} sizes={sizes} className="object-cover" />
       </Link>
 
       <div className="flex flex-1 flex-col px-2.5 pb-2 pt-4">

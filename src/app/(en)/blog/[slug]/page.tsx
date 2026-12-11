@@ -111,6 +111,8 @@ export async function generateMetadata({
   return postMetadata(post);
 }
 
+// The protected terminals guide keeps its hero photo through Vercel's image service, as published.
+const TERMINALS_GUIDE = "nice-cote-dazur-airport-terminals-guide";
 const cardShadow = "shadow-[0_1px_2px_rgba(16,24,40,0.05),0_10px_30px_rgba(16,24,40,0.07)]";
 const pageTop = "pt-[calc(var(--header-h)+3.5rem)] lg:pt-[calc(var(--header-h)+4.5rem)]";
 const anchorOffset = "scroll-mt-[calc(var(--header-h)+1.5rem)]";
@@ -207,7 +209,8 @@ function BookingCard({ post }: { post: BlogPost }) {
   );
 }
 
-/** Anti's hero: the article photo full-bleed behind a navy fade, the text on the left, no empty band. */
+/** Anti's hero: the article photo full-bleed behind a navy fade, the text on the left, no empty band. The photos load as
+ *  the files themselves, not through Vercel's image service, except on the terminals guide. */
 function PostHero({ post }: { post: BlogPost }) {
   const gallery = post.heroImages ?? [];
 
@@ -230,6 +233,7 @@ function PostHero({ post }: { post: BlogPost }) {
                   src={img.src}
                   alt={img.alt}
                   fill
+                  unoptimized={post.slug !== TERMINALS_GUIDE}
                   priority={index === 0}
                   fetchPriority={index === 0 ? "high" : undefined}
                   className="object-cover"
@@ -250,6 +254,7 @@ function PostHero({ post }: { post: BlogPost }) {
           src={post.imageUrl}
           alt={post.imageAlt}
           fill
+          unoptimized={post.slug !== TERMINALS_GUIDE}
           priority
           fetchPriority="high"
           sizes="100vw"

@@ -46,10 +46,12 @@ export default function Blogs() {
             href={`/blog/${post.slug}`}
             className={`group relative block min-h-[220px] overflow-hidden rounded-[10px] bg-[#1a2a36] ${i === 0 ? "md:col-span-2 md:row-span-2 min-h-[320px]" : ""}`}
           >
+            {/* A tile that shows the article's own cover loads it as the file itself, not through Vercel's image service. */}
             <Image
               src={TILE[post.slug]?.src ?? post.imageUrl}
               alt={TILE[post.slug]?.alt ?? post.imageAlt}
               fill
+              unoptimized={!TILE[post.slug]}
               sizes={i === 0 ? "(min-width: 768px) 620px, 100vw" : "(min-width: 768px) 300px, 100vw"}
               className="object-cover opacity-85 transition-opacity duration-200 group-hover:opacity-100"
             />
