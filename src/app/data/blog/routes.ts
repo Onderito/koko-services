@@ -1,5 +1,27 @@
-import type { BlogPost } from "./types";
-import { startingPrices } from "../vehicles";
+import type { BlogPost, BlogSection } from "./types";
+import { startingPrices, vehicles } from "../vehicles";
+
+// Prices of the 2027 "Top 3" articles, read from the price list.
+const euro = (n: number) => `€${n.toLocaleString("en-GB")}`;
+const carPrice = (carId: string, cityId: string, kind: "transfer" | "hourly" = "transfer") =>
+  euro(vehicles.find((v) => v.id === carId)!.prices[cityId][kind]);
+// "an E-Class costs €150, a V-Class €180, an S-Class €220 and a Maybach €450" for one town.
+const fourCars = (cityId: string) =>
+  `an E-Class costs ${carPrice("mercedes-e", cityId)}, a V-Class ${carPrice("mercedes-v", cityId)}, an S-Class ${carPrice("mercedes-s", cityId)} and a Maybach ${carPrice("mercedes-maybach", cityId)}`;
+const NICE_AIRPORT = { name: "Nice Côte d'Azur Airport", latitude: 43.6653, longitude: 7.2153 };
+// The short "Why choose Kokolimo" section placed first in an article, for the trip it names.
+const whyKokolimo = (trip: string): BlogSection => ({
+  id: "why-kokolimo",
+  title: `Why choose Kokolimo for your ${trip}`,
+  paragraphs: ["We are a chauffeur company in Nice, with drivers on the road around the clock since 2018. Here is what you get with us."],
+  bullets: [
+    "Your price is fixed and confirmed in writing before you book.",
+    "Your driver tracks your flight and waits inside arrivals with a name sign.",
+    "The first hour of waiting is included if your flight is late.",
+    `You ride in a Mercedes: an E-Class, a V-Class for up to ${vehicles.find((v) => v.id === "mercedes-v")!.passengers} people, an S-Class or a Maybach.`,
+    "In December 2026, we are rated 5.0 on Google from 31 reviews and 4.8 on Tripadvisor from 165 reviews.",
+  ],
+});
 
 // Cluster A — Airport & route transfer guides (informational counterparts of
 // the /our-services/transfers commercial pages). Add articles here.
@@ -1818,5 +1840,450 @@ export const routePosts: BlogPost[] = [
       "Reserve a private chauffeur for a seamless cross-border trip to Sanremo and the Italian Riviera, with meet-and-greet and flight tracking.",
     ctaHref: "/our-services/transfers/long-distance-transfer",
     ctaLabel: "See long-distance transfer details",
+  },
+  {
+    // "Top 3" for one route: one block per kind of transfer, Kokolimo the only company named and priced.
+    slug: "top-3-transfers-nice-to-monaco-2027",
+    title: "Top 3 Transfers from Nice to Monaco in 2027",
+    description: `The 3 best ways from Nice Airport to Monaco in 2027: private driver, helicopter or taxi. Our private driver starts at ${carPrice("mercedes-e", "monaco")}, fixed price.`,
+    excerpt:
+      "Private driver, helicopter or taxi: the three ways from Nice Airport to Monaco, and which one fits your trip.",
+    category: "Airport Transfer",
+    heroKicker: "Nice Airport to Monaco, 2027",
+    readTime: "4 min read",
+    publishedAt: "2026-12-17",
+    imageUrl: "/assets/images/blog/nice-airport-to-monaco-heliport.webp",
+    imageAlt: "Black luxury chauffeur sedan beside a helicopter at the Monaco heliport at golden hour",
+    keywords: [
+      "top 3 transfers Nice to Monaco",
+      "best transfer Nice Airport to Monaco",
+      "Nice Airport to Monaco transfer 2027",
+      "private driver Nice to Monaco",
+      "luxury airport transfer Nice to Monaco",
+    ],
+    intro:
+      "Monaco is about 30 km from Nice Airport. You can get there in three ways: with a private driver, by helicopter or by taxi. We are Kokolimo, a chauffeur company in Nice, so the only company we name is our own and the only prices are ours. Here are the three options, a quick table and our pick.",
+    sections: [
+      whyKokolimo("Monaco transfer"),
+      {
+        id: "short-answer",
+        title: "The short answer",
+        paragraphs: [
+          "For most trips, a [private driver](/our-services/transfers/monaco-airport-transfer) is the easiest way. The ride takes 30 to 45 minutes, door to door, with all your bags.",
+          "The helicopter is faster in the air, but you need a car at each end. A taxi works if you did not book.",
+        ],
+      },
+      {
+        id: "private-driver",
+        title: "1. A private driver with Kokolimo",
+        paragraphs: [
+          "**At a glance:** your driver meets you inside arrivals with a name sign. Then you ride straight to your hotel, home or yacht in Monaco.",
+          "**Time:** 30 minutes when the roads are quiet. At rush hour or on event days, it can take 45 to 50 minutes.",
+          "**What is included:** a fixed price in writing, flight tracking, the first hour of waiting and help with your bags.",
+          "**Pros:** one ride, no changes, and the price you book is the price you pay.",
+          "**Cons:** you need to book ahead, and well ahead for the [Grand Prix](/our-services/events/monaco-grand-prix) from 4 to 6 June 2027.",
+          "**Who it is for:** families, groups with luggage, business trips and late arrivals.",
+          `**Price:** from Nice Airport to Monaco, ${fourCars("monaco")}.`,
+        ],
+      },
+      {
+        id: "helicopter",
+        title: "2. A helicopter, with a car at each end",
+        paragraphs: [
+          "**At a glance:** the flight from Nice to the Monaco heliport in Fontvieille takes about seven minutes.",
+          "**Pros:** it is the fastest way across, and the view of the coast is a memory in itself.",
+          "**Cons:** you need a car from the terminal to the helipad, and another from the heliport to your door. Ask the operator about bags and the weather.",
+          "**Who it is for:** travellers short on time, or anyone who wants the flight to be part of the trip.",
+          "**Price:** set by the helicopter company. We drive the two car rides. Read [car or helicopter to Monaco](/blog/nice-airport-to-monaco-heliport).",
+        ],
+      },
+      {
+        id: "taxi",
+        title: "3. A taxi from the rank",
+        paragraphs: [
+          "**At a glance:** taxis wait outside [both terminals](/blog/nice-cote-dazur-airport-terminals-guide). You can take one without booking.",
+          "**Pros:** there is nothing to plan, and you leave as soon as a car is free.",
+          "**Cons:** there can be a queue at busy times, and nobody meets you inside the terminal.",
+          "**Who it is for:** travellers with light bags who did not book.",
+          "**Price:** set by the local taxi rules.",
+        ],
+      },
+      {
+        id: "side-by-side",
+        title: "The three options side by side",
+        paragraphs: ["Here is how they compare when you land at Nice Airport."],
+        table: {
+          head: ["Option", "Time to Monaco", "Meets you inside", "Book ahead"],
+          rows: [
+            ["Private driver", "30 to 45 minutes", "Yes, with a name sign", "Yes"],
+            ["Helicopter + car", "About 7 minutes in the air, plus 2 car rides", "Ask the operator", "Yes"],
+            ["Taxi", "30 to 45 minutes", "No", "No"],
+          ],
+        },
+      },
+      {
+        id: "our-pick",
+        title: "Our pick, and why",
+        paragraphs: [
+          "We are Kokolimo, so this pick is our own. For most people landing at Nice, a private driver is the easiest way to Monaco. You get one ride, a fixed price and help with your bags.",
+          "Want the full route? Read [Nice Airport to Monaco](/blog/nice-airport-to-monaco). Staying a few days? See our [private driver in Monaco](/private-driver/monaco).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What is the best way to get from Nice Airport to Monaco?",
+        answer: `For most trips, a private driver. The ride takes 30 to 45 minutes, door to door, with your bags. With Kokolimo it starts at ${carPrice("mercedes-e", "monaco")}.`,
+      },
+      {
+        question: "How long is the drive from Nice Airport to Monaco?",
+        answer: "About 30 minutes when the roads are quiet, and 45 to 50 minutes at rush hour or on event days.",
+      },
+      {
+        question: "Is the helicopter to Monaco worth it?",
+        answer:
+          "It is worth it when time is short or traffic is heavy, like during the Grand Prix. The flight takes about seven minutes, but you still need a car at each end.",
+      },
+    ],
+    relatedSlugs: ["nice-airport-to-monaco", "nice-airport-to-monaco-heliport", "how-to-get-around-monaco-2027"],
+    ctaTitle: "Book your driver to Monaco",
+    ctaDescription: "Tell us your flight and your Monaco address. We confirm a fixed price in writing before you book.",
+    ctaHref: "/our-services/transfers/monaco-airport-transfer",
+    ctaLabel: "See the Monaco transfer",
+    bookingCta: {
+      afterSection: "private-driver",
+      schema: { kind: "transfer", serviceName: "Nice Airport to Monaco private transfer", place: NICE_AIRPORT },
+    },
+  },
+  {
+    // "Top 3" providers for one route: one block per kind of company, Kokolimo the only company named and priced.
+    slug: "top-3-nice-to-cannes-private-transfer-providers-2027",
+    title: "Top 3 Nice to Cannes Private Transfer Providers 2027",
+    description: `Who should drive you from Nice Airport to Cannes in 2027? Three kinds of private transfer compared. Our private driver starts at ${carPrice("mercedes-e", "cannes")}, fixed price.`,
+    excerpt:
+      "A chauffeur company, a booking platform or your hotel's car: the three kinds of private transfer from Nice Airport to Cannes, compared.",
+    category: "Airport Transfer",
+    heroKicker: "Nice Airport to Cannes, 2027",
+    readTime: "4 min read",
+    publishedAt: "2026-12-17",
+    imageUrl: "/assets/images/blog/carlton-cannes-transfer.webp",
+    imageAlt: "A grand Belle Époque hotel with twin domes on the Croisette in Cannes at golden hour",
+    keywords: [
+      "top 3 Nice to Cannes private transfer providers",
+      "best private transfer Nice Airport to Cannes",
+      "Nice Airport to Cannes transfer 2027",
+      "private driver Nice to Cannes",
+      "chauffeur service Cannes",
+    ],
+    intro:
+      "Cannes is about 26 km west of Nice Airport. Three kinds of company can drive you there in a private car: a local chauffeur company, a booking platform or your hotel. We are Kokolimo, a chauffeur company in Nice, so we name only ourselves and give only our prices. Here is how the three compare, and our pick.",
+    sections: [
+      whyKokolimo("Cannes transfer"),
+      {
+        id: "what-to-check",
+        title: "What to check before you book",
+        paragraphs: ["Ask for these answers in writing before you pay."],
+        bullets: [
+          "A fixed price, confirmed before you book.",
+          "The car named in your booking.",
+          "A driver who tracks your flight and meets you inside arrivals.",
+          "Waiting time included if your flight is late.",
+          "Recent reviews you can read.",
+        ],
+      },
+      {
+        id: "kokolimo",
+        title: "1. Kokolimo, a chauffeur company in Nice",
+        paragraphs: [
+          "**At a glance:** we have been based in Nice since 2018. Our drivers work around the clock in Mercedes cars.",
+          "**Time:** about 30 minutes on the A8 when it is quiet. In summer or during a big event, it can take up to an hour.",
+          "**What is included:** a fixed price in writing, flight tracking, a name sign in arrivals, the first hour of waiting and help with your bags.",
+          "**Pros:** you talk directly to the people who drive you.",
+          "**Cons:** during the [Cannes Film Festival](/our-services/events/cannes-film-festival), from 11 to 22 May 2027, you need to book early.",
+          "**Reviews:** in December 2026, we have 5.0 out of 5 on Google from 31 reviews, and 4.8 out of 5 on Tripadvisor from 165 reviews.",
+          `**Price:** from Nice Airport to Cannes, ${fourCars("cannes")}.`,
+        ],
+      },
+      {
+        id: "booking-platforms",
+        title: "2. A booking platform",
+        paragraphs: [
+          "**At a glance:** one website sells rides in many cities. In Cannes, a local company often does the driving.",
+          "**Pros:** you use one account in many countries, and the price is fixed when you book.",
+          "**Cons:** you may learn who drives you only shortly before the pickup, and every change goes through the platform.",
+          "**Who it is for:** people who book cars in many cities with one app.",
+          "**Price:** set by each platform. Ask what it includes, like waiting time.",
+        ],
+      },
+      {
+        id: "hotel-car-service",
+        title: "3. Your hotel's car service",
+        paragraphs: [
+          "**At a glance:** the concierge books a car with drivers the hotel knows. The hotel sets the price.",
+          "**Pros:** you have nothing to arrange, and the ride can go on your hotel bill.",
+          "**Cons:** every change goes through the concierge, and the car depends on the hotel's partners.",
+          "**Who it is for:** guests who want the hotel to handle everything.",
+          "**Price:** set by the hotel.",
+        ],
+      },
+      {
+        id: "side-by-side",
+        title: "The three providers side by side",
+        paragraphs: ["Here is how they compare on what matters most when you land."],
+        table: {
+          head: ["Provider", "Price before the ride", "Meets you inside", "Car named", "Change your plans"],
+          rows: [
+            ["Kokolimo", "Yes, in writing", "Yes, with a name sign", "Yes", "Directly with us"],
+            ["Booking platform", "Yes, when you book", "Ask the platform", "Usually the class only", "Through the platform"],
+            ["Hotel car service", "Set by the hotel", "Ask the hotel", "Ask the hotel", "Through the concierge"],
+          ],
+        },
+      },
+      {
+        id: "taxi",
+        title: "What about a taxi?",
+        paragraphs: [
+          "Taxis wait outside [both terminals](/blog/nice-cote-dazur-airport-terminals-guide), and you can take one without booking. But nobody meets you inside, and there can be a queue at busy times. Read [taxi or private driver at Nice Airport](/blog/nice-airport-private-driver).",
+        ],
+      },
+      {
+        id: "our-pick",
+        title: "Our pick, and why",
+        paragraphs: [
+          "We are Kokolimo, so this pick is our own. For a ride from Nice Airport to Cannes, we would book a local chauffeur company. You get a fixed price, the car you chose and a driver waiting inside arrivals.",
+          "See our [Nice Airport to Cannes transfer](/our-services/transfers/cannes-airport-transfer), or our [private driver in Cannes](/private-driver/cannes) for days in town.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Who is the best private transfer provider from Nice Airport to Cannes?",
+        answer: `The best one gives you a fixed price in writing, names the car and meets you inside arrivals. Kokolimo does all three, from ${carPrice("mercedes-e", "cannes")}.`,
+      },
+      {
+        question: "How long is the transfer from Nice Airport to Cannes?",
+        answer: "About 30 minutes when the roads are quiet. In summer or during a big event, it can take up to an hour.",
+      },
+      {
+        question: "How much is a private transfer from Nice Airport to Cannes?",
+        answer: `With Kokolimo, an E-Class costs ${carPrice("mercedes-e", "cannes")}, and a V-Class for up to 7 people costs ${carPrice("mercedes-v", "cannes")}.`,
+      },
+    ],
+    relatedSlugs: ["nice-airport-to-cannes", "private-chauffeur-services-french-riviera", "private-chauffeur-cannes"],
+    ctaTitle: "Book your driver to Cannes",
+    ctaDescription: "Tell us your flight and your Cannes address. We confirm a fixed price in writing before you book.",
+    ctaHref: "/our-services/transfers/cannes-airport-transfer",
+    ctaLabel: "See the Cannes transfer",
+    bookingCta: {
+      afterSection: "kokolimo",
+      schema: { kind: "transfer", serviceName: "Nice Airport to Cannes private transfer", place: NICE_AIRPORT },
+    },
+  },
+  {
+    // "Top 3" ways for one route, each with a private driver for all or part of the trip; Kokolimo the only company
+    // named and priced.
+    slug: "top-3-nice-to-st-tropez-private-driver-options-2027",
+    title: "Top 3 Nice to St-Tropez Private Driver Options in 2027",
+    description: `Car, boat or helicopter: 3 ways from Nice to Saint-Tropez in 2027, each with a private driver. Our driver by road starts at ${carPrice("mercedes-e", "st-tropez")}, fixed price.`,
+    excerpt:
+      "By road, by boat or by helicopter, with a private driver each time: three ways from Nice to Saint-Tropez, compared.",
+    category: "Airport Transfer",
+    heroKicker: "Nice to Saint-Tropez, 2027",
+    readTime: "4 min read",
+    publishedAt: "2026-12-17",
+    imageUrl: "/assets/images/blog/nice-to-saint-tropez-road-vs-boat.webp",
+    imageAlt: "Black luxury chauffeur sedan on a coastal road above the Gulf of Saint-Tropez",
+    keywords: [
+      "top 3 Nice to St-Tropez private driver",
+      "Nice to Saint-Tropez private driver 2027",
+      "transfer Nice Airport to St Tropez",
+      "private driver Saint-Tropez",
+      "chauffeur service Saint-Tropez",
+    ],
+    intro:
+      "Saint-Tropez is about 110 km west of Nice Airport. It is the longest of the Riviera transfers, and in summer the last part of the road is slow. You can go all the way by car, take a boat or fly, and each way needs a private driver for at least part of the trip. We are Kokolimo, a chauffeur company in Nice, so the only prices here are ours.",
+    sections: [
+      whyKokolimo("Saint-Tropez transfer"),
+      {
+        id: "by-road",
+        title: "1. All the way by car, with a private driver",
+        paragraphs: [
+          "**At a glance:** your driver meets you in arrivals and drives you to your hotel, villa or beach club. No changes on the way.",
+          "**Time:** about 1 hour 30 minutes outside summer. In July and August, it can take 2 hours or more.",
+          "**Pros:** it runs at any hour, all year, and takes all your bags.",
+          "**Cons:** summer traffic near Sainte-Maxime and Port Grimaud is slow, so plan around the busy hours.",
+          "**Who it is for:** families, groups, people with luggage and late arrivals.",
+          `**Price:** from Nice Airport to Saint-Tropez, ${fourCars("st-tropez")}.`,
+        ],
+      },
+      {
+        id: "by-boat",
+        title: "2. By boat, with a driver at each end",
+        paragraphs: [
+          "**At a glance:** in season, boats link Saint-Tropez with ports like Nice, Cannes and Sainte-Maxime.",
+          "**Pros:** you arrive at the old port by sea, past the yachts.",
+          "**Cons:** boats run on a timetable and depend on the weather. You still need a car to and from each port.",
+          "**Who it is for:** summer trips when the view matters more than the time.",
+          "**Price:** set by the boat company. We drive the car part.",
+        ],
+      },
+      {
+        id: "by-helicopter",
+        title: "3. By helicopter, with a driver at each end",
+        paragraphs: [
+          "**At a glance:** the flight from Nice to the Saint-Tropez area takes about 35 minutes.",
+          "**Pros:** it skips the road traffic, which helps most on a summer afternoon.",
+          "**Cons:** you need a car to the helipad and another on arrival. Ask the operator about bags and the weather.",
+          "**Who it is for:** travellers short on time in high season.",
+          "**Price:** set by the helicopter company. We drive the car part.",
+        ],
+      },
+      {
+        id: "side-by-side",
+        title: "The three options side by side",
+        paragraphs: ["Here is how they compare from Nice."],
+        table: {
+          head: ["Option", "Time", "When it runs", "Changes on the way"],
+          rows: [
+            ["Car with a private driver", "1 h 30, or 2 h and more in summer", "All year, at any hour", "None"],
+            ["Boat + driver", "Depends on the port and the sea", "In season, on a timetable", "Two"],
+            ["Helicopter + driver", "About 35 minutes in the air", "Ask the operator", "Two"],
+          ],
+        },
+      },
+      {
+        id: "our-pick",
+        title: "Our pick, and why",
+        paragraphs: [
+          "We are Kokolimo, so this pick is our own. For most trips, the car is the easiest way: one ride, all your bags, at any hour. In July and August, if you are short on time, the helicopter is worth a look.",
+          "See our [Saint-Tropez transfer](/our-services/transfers/saint-tropez-transfer), or our [private driver in Saint-Tropez](/private-driver/saint-tropez) for days by the sea. More detail: [Nice to Saint-Tropez, road or boat](/blog/nice-to-saint-tropez-road-vs-boat).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What is the best way from Nice to Saint-Tropez?",
+        answer: `For most trips, a private driver by road. It takes about 1 hour 30 minutes outside summer, door to door, with all your bags. With Kokolimo it starts at ${carPrice("mercedes-e", "st-tropez")}.`,
+      },
+      {
+        question: "How long is the drive from Nice Airport to Saint-Tropez?",
+        answer: "About 1 hour 30 minutes outside summer. In July and August, it can take 2 hours or more.",
+      },
+      {
+        question: "Can I go to Saint-Tropez by boat from Nice?",
+        answer:
+          "Yes, in season. Boats run on a timetable and depend on the weather, and you still need a car to and from each port.",
+      },
+    ],
+    relatedSlugs: ["nice-airport-to-saint-tropez", "nice-to-saint-tropez-road-vs-boat", "best-things-to-do-in-saint-tropez"],
+    ctaTitle: "Book your driver to Saint-Tropez",
+    ctaDescription: "Tell us your flight and your Saint-Tropez address. We confirm a fixed price in writing before you book.",
+    ctaHref: "/our-services/transfers/saint-tropez-transfer",
+    ctaLabel: "See the Saint-Tropez transfer",
+    bookingCta: {
+      afterSection: "by-road",
+      schema: { kind: "transfer", serviceName: "Nice Airport to Saint-Tropez private transfer", place: NICE_AIRPORT },
+    },
+  },
+  {
+    // The 2027 planner for Monaco, trip by trip. The 2026 guide (/blog/getting-around-monaco) stays as it is; this one
+    // links to it for the lifts and buses.
+    slug: "how-to-get-around-monaco-2027",
+    cluster: "destinations",
+    title: "How to Get Around Monaco in 2027",
+    description: `How to get around Monaco in 2027: walk and take the public lifts in town, book a private driver from Nice Airport from ${carPrice("mercedes-e", "monaco")}, and plan for the Grand Prix.`,
+    excerpt: "Walk, take the lifts or book a driver: the best way to move around Monaco in 2027, trip by trip.",
+    category: "Destinations",
+    heroKicker: "Monaco, 2027",
+    readTime: "4 min read",
+    publishedAt: "2026-12-17",
+    imageUrl: "/assets/images/blog/monaco-in-one-day.webp",
+    imageAlt: "The Place du Casino in Monte-Carlo with the belle-époque casino building at golden hour",
+    keywords: [
+      "how to get around Monaco 2027",
+      "getting around Monaco",
+      "best way to get around Monaco",
+      "Monaco transport 2027",
+      "private driver Monaco",
+    ],
+    intro:
+      "Monaco is small, about two square kilometres, but it is steep. So the question is not how far, but how high. Here is the best way to move in 2027 for each kind of trip: a walk in town, an airport arrival, a day on the coast or race week. For the full guide to the lifts and buses, read [how to get around Monaco](/blog/getting-around-monaco).",
+    sections: [
+      whyKokolimo("trip to Monaco"),
+      {
+        id: "trip-by-trip",
+        title: "The best way, trip by trip",
+        paragraphs: ["Monaco is easy on foot. A car helps most when you arrive, leave or go along the coast."],
+        table: {
+          head: ["Your trip", "Best way", "Good to know"],
+          rows: [
+            ["Casino, port and old town", "Walk and take the public lifts", "The lifts link the levels"],
+            ["From Nice Airport", "A private driver", `30 to 45 minutes, from ${carPrice("mercedes-e", "monaco")}`],
+            ["A day on the coast", "A driver by the hour", "Èze, Menton and Villefranche in one day"],
+            ["Dinner or a gala", "A driver who waits", "Dropped off at the door"],
+            ["Grand Prix, 4 to 6 June 2027", "Walk inside Monaco", "Many streets close for the track"],
+          ],
+        },
+      },
+      {
+        id: "in-town",
+        title: "In town: walk and take the lifts",
+        paragraphs: [
+          "The Casino, the port and the old town on the Rock are close to each other. The hard part is the hills.",
+          "Public lifts and escalators link the levels, from the port up to the Casino and from Fontvieille to the Rock. You don't pay to use them. Just follow the signs.",
+          "Local buses cover the main districts, and taxis wait at the station and the big hotels. On event days, both get busy.",
+        ],
+      },
+      {
+        id: "from-the-airport",
+        title: "From Nice Airport: book a private driver",
+        paragraphs: [
+          "Monaco is about 30 km from Nice Airport. With a [private driver](/our-services/transfers/monaco-airport-transfer), the ride takes 30 minutes when it is quiet, and 45 to 50 minutes at rush hour.",
+          `Your driver tracks your flight and waits inside arrivals with a name sign. With Kokolimo, an E-Class costs ${carPrice("mercedes-e", "monaco")} and a V-Class for up to 7 people costs ${carPrice("mercedes-v", "monaco")}.`,
+          "In a hurry? The helicopter takes about seven minutes to the Monaco heliport, with a car at each end. Read [car or helicopter](/blog/nice-airport-to-monaco-heliport).",
+        ],
+      },
+      {
+        id: "coast-day",
+        title: "For a day on the coast: a driver by the hour",
+        paragraphs: [
+          "Monaco sits between Èze, Menton and Villefranche-sur-Mer. With a [driver by the hour](/our-services/hourly-chauffeur/monaco), you can see them all in one day, with no parking and no timetable.",
+          `With Kokolimo, an E-Class costs ${carPrice("mercedes-e", "monaco", "hourly")} an hour, for at least four hours.`,
+        ],
+      },
+      {
+        id: "grand-prix-2027",
+        title: "Race week: the 2027 Grand Prix",
+        paragraphs: [
+          "The 2027 Monaco Grand Prix runs from 4 to 6 June. Many streets close for the track, and drop-off points move outside the closed area.",
+          "Walk inside Monaco that week. Book your driver early, and give your exact hotel or grandstand so the driver can plan the closest drop-off. See our [Grand Prix chauffeur service](/our-services/events/monaco-grand-prix).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What is the best way to get around Monaco in 2027?",
+        answer:
+          "On foot with the public lifts for short trips in town. To arrive from Nice Airport or to visit the coast, a private driver is the easiest way.",
+      },
+      {
+        question: "Do I need a car in Monaco?",
+        answer:
+          "Not inside Monaco. You need one to arrive from the airport or to visit the coast, and a private driver saves you the parking.",
+      },
+      {
+        question: "How do I get from Nice Airport to Monaco?",
+        answer: `A private driver takes 30 to 45 minutes, door to door. With Kokolimo it starts at ${carPrice("mercedes-e", "monaco")}.`,
+      },
+    ],
+    relatedSlugs: ["getting-around-monaco", "top-3-transfers-nice-to-monaco-2027", "monaco-in-one-day"],
+    ctaTitle: "Arrive in Monaco the easy way",
+    ctaDescription: "Tell us your flight or your plans. We confirm a fixed price in writing before you book.",
+    ctaHref: "/private-driver/monaco",
+    ctaLabel: "See private driver in Monaco",
+    bookingCta: {
+      afterSection: "from-the-airport",
+      schema: { kind: "transfer", serviceName: "Nice Airport to Monaco private transfer", place: NICE_AIRPORT },
+    },
   },
 ];
