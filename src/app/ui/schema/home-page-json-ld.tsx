@@ -21,7 +21,7 @@ export default async function HomePageJsonLd({ language, name, description }: { 
     inLanguage: language,
     isPartOf: { "@id": `${siteUrl}#website` },
     about: { "@id": `${siteUrl}#localbusiness` },
-    primaryImageOfPage: { "@type": "ImageObject", url: `${siteUrl}/assets/images/hero/home-hero-v-class.jpg` },
+    primaryImageOfPage: { "@type": "ImageObject", url: `${siteUrl}/assets/images/hero/home-hero-coast-road.webp` },
     ...(language === "en" ? { workTranslation: { "@id": `${other}#webpage` } } : { translationOfWork: { "@id": `${other}#webpage` } }),
   };
   const google = (await getRatings()).find(r => r.source === "google");

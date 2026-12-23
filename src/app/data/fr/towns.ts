@@ -57,7 +57,7 @@ export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
       paragraphs: [
         "Monaco est petite, mais la ville est bâtie sur plusieurs niveaux, reliés par des tunnels et des rampes. Il est difficile de s'y garer. Votre chauffeur vous dépose à la porte de l'Hôtel de Paris, de l'Hermitage ou du Monte-Carlo Bay. Il attend ensuite à proximité ou revient quand vous êtes prêt.",
         `Beaucoup de nos trajets à Monaco commencent ou finissent sur l'eau. Nous accueillons les passagers sur le quai du [port Hercule](${frLink("/our-services/yacht-transfers/monaco")}) et au Yacht Club. Nous conduisons aussi les [équipages de yacht](${frLink("/our-services/yacht-transfers/crew-transportation")}) à l'aéroport de Nice pour leurs relèves. Si vous êtes pressé, l'hélicoptère depuis l'aéroport de Nice met environ sept minutes, et votre chauffeur vous attend à l'héliport.`,
-        `Le [Grand Prix de Monaco](${frLink("/our-services/events/monaco-grand-prix")}) en mai et le [Monaco Yacht Show](${frLink("/our-services/events/monaco-yacht-show")}) en septembre ferment des rues et remplissent les hôtels. Nous prévoyons chaque prise en charge en fonction des fermetures. Ces jours-là, mieux vaut garder le même chauffeur du matin au soir.`,
+        `Le [Grand Prix de Monaco](${frLink("/our-services/events/monaco-grand-prix")}) en juin et le [Monaco Yacht Show](${frLink("/our-services/events/monaco-yacht-show")}) en septembre ferment des rues et remplissent les hôtels. Nous prévoyons chaque prise en charge en fonction des fermetures. Ces jours-là, mieux vaut garder le même chauffeur du matin au soir.`,
         `Nous venons aussi vous chercher à Cap-d'Ail et à Beausoleil, juste à côté de Monaco. Une [excursion privée à Monaco et Èze](${frLink("/our-services/private-tours/monaco")}) fait une belle journée, et nous pouvons vous conduire ensuite à Nice, Cannes ou Saint-Tropez.`,
       ],
     },
@@ -120,7 +120,7 @@ export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
       {
         href: frLink("/our-services/events/monaco-grand-prix"),
         label: "Chauffeur pour le Grand Prix de Monaco",
-        description: "Chaque mois de mai, nous organisons vos journées autour des fermetures du circuit.",
+        description: "Chaque mois de juin, nous organisons vos journées autour des fermetures du circuit.",
       },
       {
         href: frLink("/our-services/events/monaco-yacht-show"),
@@ -714,6 +714,135 @@ export const townPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     cta: {
       title: "Réservez votre chauffeur privé à Nice",
       description: "Indiquez-nous votre vol et votre adresse à Nice. Nous confirmons la voiture et le prix fixe avant la réservation.",
+      buttonText: "Obtenir mon devis",
+      buttonHref: "/fr#book",
+    },
+    bookingReasons: true,
+  },
+  "chauffeur-prive-a-chamonix": {
+    slug: "chauffeur-prive-a-chamonix",
+    path: "/fr/chauffeur-prive-a-chamonix",
+    enPath: townPages.chamonix.path,
+    locale: "fr",
+    metadata: {
+      title: "Chauffeur privé à Chamonix | Kokolimo",
+      description: `Chauffeur privé à Chamonix dès ${eur(HOURLY)} de l'heure ou ${eur(FULL_DAY)} la journée : hôtel, chalet, remontées mécaniques et Megève. Prix fixe avant la réservation.`,
+      keywords: [
+        "chauffeur privé Chamonix",
+        "chauffeur Chamonix",
+        "chauffeur privé Mont-Blanc",
+        "Nice Chamonix avec chauffeur",
+        "chauffeur ski Chamonix",
+      ],
+    },
+    serviceLabel: "Chamonix",
+    heroTitle: "Chauffeur privé à Chamonix",
+    heroDescription:
+      "Votre chauffeur privé vous conduit à votre hôtel, à votre chalet ou au pied des remontées mécaniques. Vous pouvez garder le même chauffeur quelques heures ou toute la journée.",
+    heroImageSrc: townPages.chamonix.heroImageSrc,
+    heroImageAlt: "Service de chauffeur privé à Chamonix",
+    introTitle: "Ce que fait votre chauffeur à Chamonix",
+    introDescription:
+      "Nous vous conduisons depuis la Côte d'Azur, restons avec vous à l'heure et vous emmenons dans les villages autour du Mont-Blanc. Vous n'avez ni à conduire sur la neige, ni à chercher une place.",
+    panels: [
+      {
+        title: "De Nice à Chamonix",
+        text: `Le trajet depuis l'aéroport de Nice dure environ cinq à six heures, selon la circulation et la neige. C'est un [transfert longue distance](${frLink("/our-services/transfers/long-distance-transfer")}) avec un seul chauffeur, sans changement en route. Envoyez-nous vos dates : nous vous donnons un prix fixe avant la réservation.`,
+        theme: "dark",
+      },
+      {
+        title: "Un chauffeur à l'heure à Chamonix",
+        text: `Un [chauffeur à l'heure à Chamonix](${frLink("/our-services/hourly-chauffeur/chamonix")}) coûte à partir de ${eur(HOURLY)} de l'heure, ou ${eur(FULL_DAY)} pour une journée de huit heures. Votre chauffeur vous attend pendant le ski, le repas ou les achats.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Se déplacer à Chamonix avec un chauffeur privé",
+      paragraphs: [
+        "En hiver, les routes peuvent être verglacées et les parkings se remplissent tôt. Nos voitures sont équipées pour les routes de montagne en hiver. Votre chauffeur vous dépose près des remontées et revient quand vous avez fini.",
+        `Chamonix est aussi un bon point de départ pour une excursion. Une [excursion privée à Chamonix](${frLink("/our-services/private-tours/chamonix")}) passe par les points de vue sur le Mont-Blanc ou continue jusqu'à Annecy. Vous pouvez aussi visiter [Megève](${frLink("/our-services/hourly-chauffeur/megeve")}) ou [Courchevel](${frLink("/our-services/hourly-chauffeur/courchevel")}) avec le même chauffeur.`,
+      ],
+    },
+    practicalTitle: "Où nous vous conduisons à Chamonix",
+    practicalDescription: "Voici les lieux que les visiteurs demandent le plus.",
+    practicalDetails: [
+      { title: "Votre hôtel ou votre chalet", text: "Nous venons vous chercher à la porte et nous portons vos bagages et vos skis." },
+      { title: "L'aiguille du Midi", text: "Nous vous déposons au téléphérique et nous vous y retrouvons à la descente." },
+      { title: "La Mer de Glace", text: "Nous vous conduisons à la gare du petit train qui monte au glacier." },
+      { title: "Le centre-ville", text: "Nous vous laissons près des boutiques et des restaurants, puis nous vous ramenons après le dîner." },
+    ],
+    audienceTitle: "Ils réservent",
+    audienceAccent: "un chauffeur à Chamonix",
+    audienceDescription: "Un chauffeur est surtout utile quand vous voyagez avec des skis, des enfants ou un groupe.",
+    audienceCards: [
+      {
+        title: "Vacances au ski",
+        text: `La Classe V accueille jusqu'à ${V_CLASS.passengers} personnes avec leurs skis et leurs bagages.`,
+        icon: "/assets/icons/services/mountain.webp",
+        iconAlt: "Icône des vacances au ski",
+      },
+      {
+        title: "Familles",
+        text: "Tout le monde voyage ensemble, et personne n'a à conduire après une longue journée dans la neige.",
+        icon: "/assets/icons/services/multiple-suit-case.webp",
+        iconAlt: "Icône des voyages en famille",
+      },
+      {
+        title: "Soirées",
+        text: "Votre chauffeur vous attend pendant le dîner à Chamonix ou à Megève, puis vous ramène.",
+        icon: "/assets/icons/services/star.webp",
+        iconAlt: "Icône des soirées",
+      },
+    ],
+    localLinksTitle: "Nos services à Chamonix",
+    localLinksDescription: "Chaque service a sa page, avec ses prix et ses détails.",
+    localLinks: [
+      {
+        href: frLink("/our-services/hourly-chauffeur/chamonix"),
+        label: "Chauffeur privé à l'heure à Chamonix",
+        description: `Dès ${eur(HOURLY)} de l'heure ou ${eur(FULL_DAY)} la journée, avec le même chauffeur.`,
+      },
+      {
+        href: frLink("/our-services/private-tours/chamonix"),
+        label: "Excursion privée à Chamonix",
+        description: "Découvrez les points de vue sur le Mont-Blanc et les villages autour de Chamonix.",
+      },
+      {
+        href: frLink("/our-services/transfers/long-distance-transfer"),
+        label: "Transfert longue distance",
+        description: "Voyagez de l'aéroport de Nice aux Alpes avec un seul chauffeur.",
+      },
+      {
+        href: frLink("/our-services/hourly-chauffeur/megeve"),
+        label: "Chauffeur privé à l'heure à Megève",
+        description: "Gardez un chauffeur pendant votre séjour à Megève.",
+      },
+    ],
+    faq: [
+      {
+        question: "Combien coûte un chauffeur privé à Chamonix ?",
+        answer: `Une Mercedes Classe E coûte ${eur(HOURLY)} de l'heure, pour quatre heures au minimum, ou ${eur(FULL_DAY)} pour une journée de huit heures. Nous confirmons le prix par écrit avant la réservation.`,
+      },
+      {
+        question: "Combien de temps dure le trajet de l'aéroport de Nice à Chamonix ?",
+        answer: "Comptez environ cinq à six heures par la route. Cela dépend de l'itinéraire, de la circulation et de la neige.",
+      },
+      {
+        question: "Pouvez-vous venir me chercher dans un autre aéroport ?",
+        answer: "Envoyez-nous votre vol et votre adresse à Chamonix. Nous vous disons si c'est possible et nous vous donnons un prix fixe avant la réservation.",
+      },
+      {
+        question: "Pouvons-nous emporter nos skis ?",
+        answer: `Oui. La Classe V transporte jusqu'à ${V_CLASS.passengers} passagers avec leurs skis et leurs bagages. Dites-nous combien de paires vous avez.`,
+      },
+      {
+        question: "Puis-je annuler ma réservation ?",
+        answer: "Oui. L'annulation est sans frais jusqu'à cinq jours avant la prise en charge. Passé ce délai, le prix total est dû.",
+      },
+    ],
+    cta: {
+      title: "Réservez votre chauffeur privé à Chamonix",
+      description: "Indiquez-nous vos dates et votre adresse à Chamonix. Nous confirmons la voiture et le prix fixe avant la réservation.",
       buttonText: "Obtenir mon devis",
       buttonHref: "/fr#book",
     },

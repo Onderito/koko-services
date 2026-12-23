@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { whyKokolimo } from "./shared";
 
 // Cluster E — Luxury hotel transfer guides.
 export const hotelPosts: BlogPost[] = [
@@ -6,12 +7,12 @@ export const hotelPosts: BlogPost[] = [
     slug: "hotel-de-paris-monte-carlo-transfer",
     title: "Hôtel de Paris Monte-Carlo Transfer",
     description:
-      "Private chauffeur transfers to the Hôtel de Paris Monte-Carlo: from Nice Airport to the Casino Square door, in about 30 minutes.",
+      "Private transfer from Nice Airport to the Hôtel de Paris Monte-Carlo in 30 to 40 minutes, from €150. Your driver meets you in arrivals. Fixed price.",
     excerpt:
-      "A private chauffeur transfer to the Hôtel de Paris Monte-Carlo, the grande dame of the Casino Square.",
+      "A private driver from Nice Airport to the door of the Hôtel de Paris, on the Casino square in Monte-Carlo.",
     category: "Luxury Hotels",
     heroKicker: "Hôtel de Paris",
-    readTime: "5 min read",
+    readTime: "3 min read",
     publishedAt: "2026-07-06",
     imageUrl: "/assets/images/blog/hotel-de-paris-monte-carlo-transfer.webp",
     imageAlt:
@@ -24,42 +25,29 @@ export const hotelPosts: BlogPost[] = [
       "Monaco luxury hotel transfer",
     ],
     intro:
-      "The Hôtel de Paris Monte-Carlo is the grande dame of the principality, a Belle Époque palace on the Casino Square since 1864, at the very centre of Monaco's glamour. Arriving in the style it deserves means a private chauffeur to the door. Here is what to know about transfers to the Hôtel de Paris.",
+      "The Hôtel de Paris Monte-Carlo opened in 1864 on the Place du Casino, in the centre of Monaco. The drive from Nice Airport takes 30 to 40 minutes, and your private driver takes you to the hotel door.",
     sections: [
-      {
-        id: "the-grande-dame-of-monaco",
-        title: "The grande dame of Monaco",
-        paragraphs: [
-          "Opened in 1864, the Hôtel de Paris stands on the Place du Casino beside the Casino de Monte-Carlo and the Café de Paris: the heart of Monaco. Its opulent rooms, the legendary wine cellar and Alain Ducasse's Le Louis XV have drawn royalty and stars for generations.",
-          "It is the address against which every other Monaco hotel is measured.",
-        ],
-        bullets: [
-          "A Belle Époque palace opened in 1864",
-          "On the Place du Casino at Monaco's heart",
-          "Beside the Casino and the Café de Paris",
-          "Home to Alain Ducasse's Le Louis XV",
-        ],
-      },
+      whyKokolimo("Hôtel de Paris transfer"),
       {
         id: "from-nice-airport",
         title: "From Nice Airport to the door",
         paragraphs: [
-          "Monaco is around 30 to 40 minutes from Nice Airport by road. A private chauffeur meets your flight and brings you to the hotel entrance on the Casino Square, from around €150 in an E-Class or €180 in a V-Class, without the tunnels and parking that otherwise make Monaco arrivals awkward.",
-          "For those short on time, the chauffeur also pairs with the Nice–Monaco helicopter to the heliport.",
+          "Your driver meets you in arrivals with a name sign and drives you to the hotel entrance on the Place du Casino. Our [Nice Airport to Monaco transfer](/our-services/transfers/monaco-airport-transfer) starts from €150 one way in an E-Class, or €180 in a V-Class.",
+          "If you are short of time, you can take the [helicopter to Monaco](/blog/nice-airport-to-monaco-heliport), and a driver meets you at the heliport.",
         ],
-        bullets: [
-          "About 30–40 minutes from Nice Airport",
-          "From €150 (E-Class) or €180 (V-Class)",
-          "Delivered to the Casino Square entrance",
-          "Pairs with the Monaco helicopter option",
+      },
+      {
+        id: "the-grande-dame-of-monaco",
+        title: "About the Hôtel de Paris",
+        paragraphs: [
+          "The hotel is a Belle Époque palace, next to the Casino de Monte-Carlo and the Café de Paris. It is known for its wine cellar and for Le Louis XV, Alain Ducasse's restaurant.",
         ],
       },
       {
         id: "a-chauffeur-for-your-stay",
-        title: "A chauffeur for your stay",
+        title: "A private driver during your stay",
         paragraphs: [
-          "Beyond the arrival, a private chauffeur is the natural companion to a stay at the Hôtel de Paris: for dinners, galas and events in Monaco, and for day trips to Èze, the corniches and the villages beyond. The same discreet driver is on call throughout.",
-          "It is the seamless ground service a hotel of this standing calls for.",
+          "You can also book a [private driver in Monaco](/private-driver/monaco) for dinners, galas and meetings, or for a day in Èze and the villages nearby. If you liked your first driver, ask for the same one.",
         ],
       },
     ],
@@ -67,22 +55,22 @@ export const hotelPosts: BlogPost[] = [
       {
         question: "How far is the Hôtel de Paris from Nice Airport?",
         answer:
-          "Around 30 to 40 minutes by road, or a short helicopter hop to the Monaco heliport with a chauffeur waiting for the last stretch.",
+          "It is 30 to 40 minutes away by road. You can also fly to the Monaco heliport, where a driver meets you for the last part.",
       },
       {
         question: "How much is a transfer to the Hôtel de Paris Monte-Carlo?",
         answer:
-          "From around €150 in an E-Class or €180 in a V-Class from Nice Airport, delivered to the entrance on the Casino Square.",
+          "One way from Nice Airport starts from €150 in an E-Class or €180 in a V-Class, to the hotel entrance.",
       },
       {
         question: "Can a chauffeur meet the flight?",
         answer:
-          "Yes. A private chauffeur meets you in arrivals with a name board, handles the luggage and brings you straight to the hotel door.",
+          "Yes. Your driver waits in arrivals with your name on a sign, helps with your bags and drives you to the hotel.",
       },
       {
         question: "Is a chauffeur available during the stay?",
         answer:
-          "Yes. The same discreet driver can be on call for dinners, events and day trips throughout your stay in Monaco and beyond.",
+          "Yes. You can book a driver for dinners, events and day trips while you are in Monaco.",
       },
     ],
     relatedSlugs: [
@@ -92,7 +80,7 @@ export const hotelPosts: BlogPost[] = [
     ],
     ctaTitle: "Transfer to the Hôtel de Paris",
     ctaDescription:
-      "From Nice Airport to the Casino Square door: a private chauffeur for the Hôtel de Paris Monte-Carlo.",
+      "Tell us your flight and your dates. We confirm a fixed price in writing before you book.",
     ctaHref: "/our-services/transfers",
     ctaLabel: "See transfer options",
   },

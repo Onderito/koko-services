@@ -29,7 +29,7 @@ import { AntiHeading, AntiSection, AntiTextLink, GoldArrow } from "@/app/ui/anti
 import FaqList from "@/app/ui/faq-list";
 import ArrowButton from "@/app/ui/arrow-button";
 // Metadata and JSON-LD live in ../post-seo.tsx, shared with the posts that have their own route (landing posts).
-import { KEEP_AS_PUBLISHED, PostSchemas, postMetadata } from "@/app/blog/post-seo";
+import { KEEP_AS_PUBLISHED, PostSchemas, postCategory, postMetadata } from "@/app/blog/post-seo";
 import { businessName } from "@/app/data/site-config";
 import { Accent } from "@/app/ui/kit";
 
@@ -119,6 +119,7 @@ const anchorOffset = "scroll-mt-[calc(var(--header-h)+1.5rem)]";
 
 /** "Back to blog", the H1, the post text and the meta line, on the dark hero. */
 function HeroText({ post, compact = false }: { post: BlogPost; compact?: boolean }) {
+  const category = postCategory(post);
   return (
     <>
       <Link
@@ -166,9 +167,19 @@ function HeroText({ post, compact = false }: { post: BlogPost; compact?: boolean
               , private drivers in Nice
             </span>
           )}
-          <span className="rounded-full border border-white/25 px-3.5 py-1 text-[13px] font-semibold text-white">
-            {post.category}
-          </span>
+          {/* The category opens its page (/blog/category/<slug>); plain text on the articles kept as published. */}
+          {category ? (
+            <Link
+              href={`/blog/category/${category.slug}`}
+              className="rounded-full border border-white/25 px-3.5 py-1 text-[13px] font-semibold text-white transition-colors hover:border-[#e2b04a] hover:text-[#e2b04a]"
+            >
+              {post.category}
+            </Link>
+          ) : (
+            <span className="rounded-full border border-white/25 px-3.5 py-1 text-[13px] font-semibold text-white">
+              {post.category}
+            </span>
+          )}
         </div>
         {post.bookingCta ? (
           // "Get a quote" goes to the home booking bar with its glide and veil (scroll-motion.tsx catches /#book).
@@ -193,8 +204,8 @@ function BookingCard({ post }: { post: BlogPost }) {
     <div data-nav-tone="dark" className="mt-10 rounded-[12px] bg-[#0d1922] p-6 text-white md:p-8">
       <p className="text-[22px] font-bold leading-snug tracking-[-0.01em] md:text-[24px]">Get your fixed quote</p>
       <p className="mt-3 max-w-[560px] text-[15.5px] leading-relaxed text-white/75">
-        Tell us the date, the pick-up and the drop-off: your fixed fare is confirmed before the ride, with one hour of
-        waiting included for airport arrivals and free cancellation until five days before.
+        Tell us the date, the pick-up and the drop-off: we confirm your fixed price before the ride, with one hour of
+        waiting included for airport arrivals. You can cancel at no cost until five days before.
       </p>
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
         <ArrowButton text="Get a quote" href="/#book" />
@@ -288,7 +299,7 @@ function CtaCard() {
               className="text-[30px] font-bold leading-[1.12] tracking-[-0.02em] md:text-[38px]"
               style={{ textWrap: "balance" }}
             >
-              Ready to book your private driver on the <span className="text-[#e2b04a]">French Riviera</span>?
+              Book your private driver on the <span className="text-[#e2b04a]">French Riviera</span>
             </h2>
             <p className="mt-4 max-w-[480px] text-[16px] leading-relaxed text-white/75">
               Tell us your route, dates and preferred service and we will recommend the right vehicle and booking format for your stay.

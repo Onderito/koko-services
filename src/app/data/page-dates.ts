@@ -76,13 +76,42 @@ export const pageUpdatedAt: Record<string, string> = {
       "/events/monaco-grand-prix", "/events/cannes-film-festival", "/events/monaco-yacht-show",
     ].map(page => [`/our-services${page}`, "2026-11-26"]),
   ),
+  // 23 Dec 2026: the homes' photo and texts; the H1s of the services, contact, Maybach and event pages; the Cannes and Saint-Tropez transfers and three car pages rewritten; the register
+  // number on the legal page; the new luxury Monaco, /private-driver and Chamonix pages; two new articles on the blog and eight with new wording.
+  ...Object.fromEntries(
+    [
+      "", "/fr", "/legal-privacy", "/blog", "/cars/class-e", "/cars/class-s", "/cars/class-v",
+      "/our-services", "/contact-me", "/cars", "/cars/maybach", "/our-services/events/monaco-grand-prix",
+      "/our-services/events/cannes-film-festival", "/our-services/events/monaco-yacht-show",
+      "/fr/chauffeur-grand-prix-monaco",
+      "/our-services/transfers/cannes-airport-transfer", "/our-services/transfers/saint-tropez-transfer",
+      "/our-services/transfers/luxury-monaco-transfer", "/private-driver", "/private-driver/chamonix",
+      "/fr/chauffeur-prive-a-chamonix", "/blog/nice-cote-dazur-airport-terminals-guide",
+      "/blog/nice-airport-to-monaco",
+      "/blog/helicopter-yacht-transfer",
+      "/blog/hotel-de-paris-monte-carlo-transfer",
+      "/blog/les-voiles-de-saint-tropez",
+      "/blog/nice-airport-late-night-arrival-transfer",
+      "/blog/top-3-transfers-nice-to-monaco-2027",
+      "/blog/top-3-nice-to-st-tropez-private-driver-options-2027",
+      "/blog/how-to-get-around-monaco-2027",
+    ].map(page => [page, "2026-12-23"]),
+  ),
 };
 
 /** Articles whose text changed after publication, by slug: their Article markup's dateModified. */
 export const articleUpdatedAt: Record<string, string> = {
-  "nice-airport-to-monaco": "2026-11-18",
   "nice-airport-to-cannes": "2026-11-18",
-  "nice-cote-dazur-airport-terminals-guide": "2026-11-18",
+  "nice-cote-dazur-airport-terminals-guide": "2026-12-23",
+  // 23 Dec 2026: eight articles with new wording.
+  "nice-airport-to-monaco": "2026-12-23",
+  "helicopter-yacht-transfer": "2026-12-23",
+  "hotel-de-paris-monte-carlo-transfer": "2026-12-23",
+  "les-voiles-de-saint-tropez": "2026-12-23",
+  "nice-airport-late-night-arrival-transfer": "2026-12-23",
+  "top-3-transfers-nice-to-monaco-2027": "2026-12-23",
+  "top-3-nice-to-st-tropez-private-driver-options-2027": "2026-12-23",
+  "how-to-get-around-monaco-2027": "2026-12-23",
 };
 
 /** The later of two ISO dates (YYYY-MM-DD). */

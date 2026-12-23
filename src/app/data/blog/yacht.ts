@@ -1,5 +1,6 @@
 import type { BlogPost } from "./types";
 import { startingPrices, vehicles } from "../vehicles";
+import { whyKokolimo } from "./shared";
 
 // Cluster C — Yacht & marina transfers (new service line).
 export const yachtPosts: BlogPost[] = [
@@ -848,12 +849,12 @@ export const yachtPosts: BlogPost[] = [
     slug: "helicopter-yacht-transfer",
     title: "Helicopter and Yacht Transfers",
     description:
-      "Combine the Nice–Monaco helicopter with a private chauffeur to reach your yacht. The fastest, most scenic transfer on the French Riviera.",
+      "The helicopter from Nice to Monaco takes about seven minutes. A private driver takes you to the helipad, and a second car takes you to your yacht.",
     excerpt:
-      "The Nice–Monaco helicopter paired with a private chauffeur: the fastest, most scenic way to reach your yacht.",
+      "How to go from Nice Airport to a yacht in Monaco by helicopter, with a private driver at each end.",
     category: "Yacht Transfers",
     heroKicker: "Helicopter and yacht",
-    readTime: "6 min read",
+    readTime: "3 min read",
     publishedAt: "2026-07-06",
     imageUrl: "/assets/images/blog/helicopter-yacht-transfer.webp",
     imageAlt:
@@ -866,58 +867,45 @@ export const yachtPosts: BlogPost[] = [
       "yacht helicopter transfer",
     ],
     intro:
-      "When the coast is busy or the schedule is tight, the fastest way to a yacht is by air. The [Nice](/blog/getting-around-nice)–Monaco helicopter covers in minutes what the road does in the better part of an hour, and paired with a chauffeur at each end it becomes a seamless, spectacular transfer. Here is how a helicopter and yacht transfer works.",
+      "The helicopter from [Nice](/blog/getting-around-nice) to Monaco takes about seven minutes, and the road takes 30 to 40 minutes or more. You still need two cars, one to the helipad and one from the heliport to your yacht. We drive both.",
     sections: [
       {
         id: "arrange-helicopter-yacht",
         title: "How do I arrange a helicopter transfer from Nice to a yacht in Monaco?",
         paragraphs: [
-          "Just tell us your flight, where your yacht is berthed and how many people and bags are travelling. We then plan the drives around the helicopter. One driver takes you from your terminal to the helipad, and a second car meets you at the Monaco heliport and takes you to the quay.",
+          "Tell us your flight, where your yacht is berthed and how many people and bags are travelling. We then plan the drives around the helicopter. One driver takes you from your terminal to the helipad, and a second car meets you at the Monaco heliport and takes you to the quay.",
           `The flight takes about seven minutes, and the helicopter operator sets its own price. If you would rather stay on the road, a [private transfer to Port Hercule](/our-services/yacht-transfers/monaco) takes 30 to 40 minutes from Nice Airport and starts at €${startingPrices.transfer("monaco")}.`,
         ],
       },
+      whyKokolimo("yacht transfer"),
       {
         id: "the-fastest-link",
-        title: "The fastest link on the coast",
+        title: "How long does it take?",
         paragraphs: [
-          "The helicopter between [Nice Airport](/our-services/transfers/nice-airport-transfer) and Monaco takes roughly seven minutes, against 30 to 40 by road (far longer in summer or event traffic). For anyone reaching a yacht in [Monaco](/our-services/hourly-chauffeur/monaco) or the eastern coast, it turns the slowest leg into the quickest.",
-          "The flight itself, low over the corniches and the sea, is one of the Riviera's great arrivals.",
-        ],
-        bullets: [
-          "[Nice](/blog/getting-around-nice)–Monaco by air in around seven minutes",
-          "Against 30–40 minutes, or more, by road",
-          "Skips summer and event-week traffic",
-          "A spectacular low flight along the coast",
+          "The flight from [Nice Airport](/our-services/transfers/nice-airport-transfer) to Monaco takes about seven minutes. By road it is 30 to 40 minutes on a normal day, and much longer in summer or during a big event.",
+          "The helicopter flies low over the corniche roads and the sea, so you see the coast on your way to [Monaco](/our-services/hourly-chauffeur/monaco).",
         ],
       },
       {
         id: "car-heli-car",
-        title: "Car, helicopter, car",
+        title: "What happens on the day",
         paragraphs: [
-          "A chauffeur meets your flight at Nice, delivers you to the heliport, and a second car is waiting at the Monaco heliport to run you down to the quay and your yacht. The whole chain is arranged as one booking, with the timings aligned so nothing is left waiting.",
-          "It is the same seamless handling as a road transfer, simply with the fastest leg flown.",
-        ],
-        bullets: [
-          "Chauffeur from the flight to the Nice heliport",
-          "Helicopter across to [Monaco](/blog/monaco-in-one-day)",
-          "Second car from the heliport to the quay",
-          "One booking, timings aligned end to end",
+          "Your driver meets your flight at Nice and takes you to the helipad. A second car is waiting at the heliport in [Monaco](/blog/monaco-in-one-day) to take you down to the quay.",
+          "We plan the whole trip as one booking, so each car is there when you need it.",
         ],
       },
       {
         id: "when-it-makes-sense",
         title: "When it makes sense",
         paragraphs: [
-          "The helicopter earns its place when the road would cost real time (Grand Prix week, the [Monaco Yacht Show](/our-services/events/monaco-yacht-show), peak-summer congestion) or when a schedule simply cannot slip. It also carries a certain wow factor for guests arriving to a charter.",
-          "For a yacht based in or near Monaco, it is often the most sensible arrival of all.",
+          "The helicopter is worth it when the road is slow, for example in Grand Prix week, during the [Monaco Yacht Show](/our-services/events/monaco-yacht-show) or in the middle of summer. It also helps if you have to be on board at a fixed time.",
         ],
       },
       {
         id: "beyond-monaco",
-        title: "Beyond the Monaco route",
+        title: "Beyond Monaco",
         paragraphs: [
-          "Helicopters also reach further afield (to [Saint-Tropez](/our-services/transfers/saint-tropez-transfer), Cannes and private helipads) when the road would take hours. A chauffeur handles the ground legs at each end, whatever the route.",
-          "Wherever the yacht lies, the air-and-road combination keeps the journey short.",
+          "Helicopters also fly to [Saint-Tropez](/our-services/transfers/saint-tropez-transfer), Cannes and private helipads. We drive you at each end, wherever your yacht is.",
         ],
       },
     ],
@@ -925,31 +913,31 @@ export const yachtPosts: BlogPost[] = [
       {
         question: "How long is the Nice to Monaco helicopter?",
         answer:
-          "Around seven minutes in the air, compared with 30 to 40 minutes by road, or considerably more in summer and event-week traffic.",
+          "It takes about seven minutes in the air. The road takes 30 to 40 minutes, and much longer in summer or during big events.",
       },
       {
         question: "How does a helicopter yacht transfer work?",
         answer:
-          "A chauffeur runs you to the Nice heliport, the helicopter crosses to Monaco, and a second car takes you from the heliport to the quay.",
+          "A driver takes you to the helipad in Nice, you fly to Monaco, and a second car takes you from the heliport to the quay.",
       },
       {
         question: "When is a helicopter transfer worth it?",
         answer:
-          "When the road would cost real time, as it does during the Grand Prix, the Yacht Show or peak summer, or when a tight schedule cannot slip.",
+          "It is worth it when the road is slow, as it is during the Grand Prix, the Yacht Show and the busiest weeks of summer, or when you have to be on board at a fixed time.",
       },
       {
         question: "Can a helicopter reach yachts beyond Monaco?",
         answer:
-          "Yes. Helicopters serve Saint-Tropez, Cannes and private helipads, with a chauffeur handling the ground legs at each end.",
+          "Yes. Helicopters also fly to Saint-Tropez, Cannes and private helipads, and we drive you at each end.",
       },
     ],
     relatedSlugs: [
       "private-jet-to-yacht-transfer",
       "nice-airport-to-monaco-heliport",
     ],
-    ctaTitle: "The fastest way to your yacht",
+    ctaTitle: "Book the cars for your helicopter transfer",
     ctaDescription:
-      "Helicopter across the traffic, chauffeur at each end. The quickest, most scenic transfer to your yacht.",
+      "Tell us your flight and where your yacht is. We plan the car at each end and confirm the price before you book.",
     ctaHref: "/our-services/transfers",
     ctaLabel: "See transfer options",
   },

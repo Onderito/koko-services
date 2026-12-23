@@ -14,7 +14,8 @@ import { ENGLISH_LEFT_AS_IS } from "../data/places";
 
 type Page =
   | { kind: "hourly"; service: string; area: string }
-  | { kind: "transfer"; service: string; area: string; to: string[] }
+  // `cars`: only these cars of the price list, the first one leading the line (a page about the top cars).
+  | { kind: "transfer"; service: string; area: string; to: string[]; cars?: string[] }
   | { kind: "route"; service: string; area: string; route: string }
   // A town page (data/town-pages.ts): the one-way transfer from Nice Airport to the town (a town of the price table,
   // `city`, or a route outside it, `route`) and the hourly rate.
@@ -50,6 +51,9 @@ const PAGES: Record<string, Page> = {
   "/our-services/yacht-transfers/saint-tropez": { kind: "transfer", service: "Yacht transfer to the old port", area: "Saint-Tropez", to: ["st-tropez"] },
   "/our-services/transfers/eze-transfer": { kind: "route", service: "Nice Airport to Èze transfer", area: "Èze", route: "eze" },
   "/our-services/transfers/saint-jean-cap-ferrat-transfer": { kind: "route", service: "Nice Airport to Saint-Jean-Cap-Ferrat transfer", area: "Saint-Jean-Cap-Ferrat", route: "cap-ferrat" },
+  "/our-services/transfers/luxury-monaco-transfer": { kind: "transfer", service: "Luxury Nice Airport to Monaco transfer", area: "Monaco", to: ["monaco"], cars: ["mercedes-s", "mercedes-maybach"] },
+  "/private-driver": hourly("Private driver", "French Riviera"),
+  "/private-driver/chamonix": hourly("Private driver", "Chamonix"),
   "/private-driver/monaco": { kind: "town", service: "Private driver", area: "Monaco", city: "monaco" },
   "/private-driver/cannes": { kind: "town", service: "Private driver", area: "Cannes", city: "cannes" },
   "/private-driver/saint-tropez": { kind: "town", service: "Private driver", area: "Saint-Tropez", city: "st-tropez" },
@@ -81,11 +85,12 @@ function hourlyPrices(service: string) {
   return { line, offers };
 }
 
-function transferPrices(service: string, to: string[]) {
+function transferPrices(service: string, to: string[], cars?: string[]) {
   if (to.length === 1) {
     const id = to[0];
-    const line = `Starting from ${eur(E_CLASS.prices[id].transfer)} one way from Nice Airport in a ${E_CLASS.name} (${OTHERS.map(v => `${short(v.name)} ${eur(v.prices[id].transfer)}`).join(", ")}).`;
-    const offers = vehicles.map(v => ({
+    const [first, ...others] = cars ? vehicles.filter(v => cars.includes(v.id)) : vehicles;
+    const line = `Starting from ${eur(first.prices[id].transfer)} one way from Nice Airport in a ${first.name} (${others.map(v => `${short(v.name)} ${eur(v.prices[id].transfer)}`).join(", ")}).`;
+    const offers = [first, ...others].map(v => ({
       "@type": "Offer",
       name: `${service}, ${v.name}, one way from Nice Airport`,
       price: v.prices[id].transfer,
@@ -165,6 +170,7 @@ const SERVICE_FR: Record<string, string> = {
   "/our-services/yacht-transfers/saint-tropez": "Transfert yacht vers le vieux port",
   "/our-services/transfers/eze-transfer": "Transfert de l'aéroport de Nice à Èze",
   "/our-services/transfers/saint-jean-cap-ferrat-transfer": "Transfert de l'aéroport de Nice à Saint-Jean-Cap-Ferrat",
+  "/private-driver/chamonix": "Chauffeur privé",
   "/private-driver/monaco": "Chauffeur privé",
   "/private-driver/cannes": "Chauffeur privé",
   "/private-driver/saint-tropez": "Chauffeur privé",
@@ -280,7 +286,7 @@ export function servicePrices(path: string, french?: { url: string }): { line: s
         ? routeFromPrices(page.service, page.route)
         : page.kind === "town"
           ? townPrices(page.service, page)
-          : transferPrices(page.service, page.to);
+          : transferPrices(page.service, page.to, page.cars);
   const where = page.area === "French Riviera" ? " on the French Riviera" : page.service.includes(page.area) ? "" : ` in ${page.area}`;
   return {
     line,

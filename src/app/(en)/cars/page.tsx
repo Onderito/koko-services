@@ -64,7 +64,7 @@ export default function FleetPage() {
       </section>
 
       <AntiSection tone="white" labelledBy="fleet-list">
-        <AntiHeading id="fleet-list" title="Choose Your Vehicle" intro="Indicative rates from Nice Airport; your fixed fare is confirmed before the ride." />
+        <AntiHeading id="fleet-list" title="Choose Your Vehicle" intro="Indicative rates from Nice Airport; your fixed price is confirmed before the ride." />
         <FleetCards />
       </AntiSection>
 
@@ -73,7 +73,7 @@ export default function FleetPage() {
           eyebrow="Ready when you land"
           title="Your Riviera Chauffeur Is Closer Than You Think"
           accent="Than You Think"
-          text="Tell us your trip and receive your fixed fare before you travel."
+          text="Tell us your trip and receive your fixed price before you travel."
           button={{ text: "Get my quote", href: "/#book" }}
           secondary={<PhoneLink />}
           image="/assets/images/banners/cta-s-class-rear.jpg"

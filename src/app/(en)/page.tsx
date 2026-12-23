@@ -1,5 +1,6 @@
 import HomeHero from "@/app/landing/home-hero";
 import Services from "@/app/landing/services";
+import Towns from "@/app/landing/towns";
 import Performances from "@/app/landing/performances";
 import Cars from "@/app/landing/cars";
 import CtaCloser from "@/app/landing/cta-closer";
@@ -9,7 +10,6 @@ import Steps from "@/app/landing/steps";
 import Vip from "@/app/landing/vip";
 import Faq from "@/app/landing/faq";
 import Blogs from "@/app/landing/blogs";
-import Trust from "@/app/landing/trust";
 import Footer from "@/app/layout/footer";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/app/data/page-metadata";
@@ -36,28 +36,28 @@ export const metadata: Metadata = {
   },
 };
 
-// The home page's blocks, in order: services, performance, fleet, CTA banner, reviews, the four reasons travellers book
-// (ratings, the company, languages, terms), pricing, process, what every ride includes, articles gallery, reviews
-// reminder, then the footer's CTA banner and columns. Each section is a full-width band that sets its header tone.
+// The home page's blocks, in order: services, the towns, performance, fleet, CTA banner, reviews, the four reasons
+// travellers book (ratings, the company, languages, terms), pricing, process, what every ride includes, questions,
+// articles gallery, then the footer's CTA banner and columns. Each section is a full-width band that sets its header tone.
 export default function Home() {
   return (
     <>
       <HomePageJsonLd language="en" name={homeTitle} description={homeDescription} />
       <HomeHero />
       <Services />
+      <Towns />
       <Performances />
       <Cars home />
       <CtaCloser />
       <Reviews />
       <AntiSection tone="white" labelledBy="service-reasons-title">
-        <BookingReasons />
+        <BookingReasons home />
       </AntiSection>
       <Pricing />
       <Steps />
       <Vip />
       <Faq />
       <Blogs />
-      <Trust />
       <Footer />
     </>
   );

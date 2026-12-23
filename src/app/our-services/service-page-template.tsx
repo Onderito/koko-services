@@ -33,6 +33,7 @@ import {
   type ServicePageConfig,
 } from "../data/service-pages";
 import { frenchServicePages } from "../data/service-pages-fr";
+import { townPages } from "../data/town-pages";
 import { frLink } from "../data/i18n/addresses";
 import { AntiCard, AntiHeading, AntiOutlinePill, AntiSection, AntiSplit, GoldArrow, SpecChip, type AntiTone } from "../ui/anti";
 import ArrowButton from "../ui/arrow-button";
@@ -58,6 +59,7 @@ const allServicePages: ServicePageConfig[] = [
   ...Object.values(chauffeurTourPages),
   ...Object.values(yachtTransferPages),
   ...Object.values(eventPages),
+  ...Object.values(townPages),
   ...Object.values(frenchServicePages),
 ];
 const servicePageByPath = new Map(allServicePages.map(page => [page.path, page]));
@@ -94,6 +96,8 @@ const HERO_FOCUS: Record<string, string> = {
   "/assets/images/services/across-the-french-riviera.webp": "object-[50%_70%]",
   "/assets/images/services/riviera-days.webp": "object-[50%_70%]",
   "/assets/images/services/driver.webp": "object-[50%_82%]",
+  "/assets/images/articles/art-private-driver.jpg": "object-[45%_60%]",
+  "/assets/images/banners/cta-s-class-rear.jpg": "object-[75%_60%]",
   "/assets/images/services/yacht-transfers.webp": "object-[35%_70%]",
   "/assets/images/services/events.webp": "object-[35%_60%]",
   "/assets/images/services/airport-arrivals.webp": "object-[90%_50%]",
@@ -156,7 +160,7 @@ const AUDIENCE_ICONS: Record<string, typeof Plane> = {
 /** In the story paragraphs, the panels and the practical details: "**words**" in bold (user, 13 Nov 2026: a few
  *  important words) and "[words](/path)" as a link to that page (user, 10 Dec 2026: links on the good keywords inside
  *  the text), as in the articles. `dark`: the panel on the navy background, with light text. */
-function withBold(text: string, dark = false) {
+export function withBold(text: string, dark = false) {
   if (!text.includes("**") && !text.includes("](/")) return text;
   const parts: ReactNode[] = [];
   const marker = /\[([^\]]+)\]\((\/[^)\s]*)\)|\*\*(.+?)\*\*/g;

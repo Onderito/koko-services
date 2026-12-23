@@ -191,7 +191,7 @@ const eventLinksFr: ServiceCardLink[] = [
   {
     href: frLink("/our-services/events/monaco-grand-prix"),
     label: "Grand Prix de Monaco",
-    description: "Transport avec chauffeur pour le Grand Prix de Formule 1, chaque année en mai.",
+    description: "Transport avec chauffeur pour le Grand Prix de Formule 1, chaque année en juin.",
   },
   {
     href: frLink("/our-services/events/cannes-film-festival"),
@@ -719,7 +719,7 @@ export const hubPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
       {
         question: "Quels événements de la Côte d'Azur couvrez-vous ?",
         answer:
-          "Nous couvrons le Grand Prix de Monaco et le Festival de Cannes en mai, les Cannes Lions, le Monaco Yacht Show en septembre, le Cannes Yachting Festival et d'autres encore.",
+          "Nous couvrons le Festival de Cannes en mai, le Grand Prix de Monaco en juin, les Cannes Lions, le Monaco Yacht Show en septembre, le Cannes Yachting Festival et d'autres encore.",
       },
       {
         question: "Pourquoi prendre un chauffeur pour un événement sur la Côte d'Azur ?",

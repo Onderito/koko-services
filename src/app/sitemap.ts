@@ -49,6 +49,7 @@ const staticRoutes = [
   ...Object.values(chauffeurTourPages).map((page) => page.path),
   ...Object.values(yachtTransferPages).map((page) => page.path),
   ...Object.values(eventPages).map((page) => page.path),
+  "/private-driver",
   ...Object.values(townPages).map((page) => page.path),
   ...(frenchHome ? [frenchHome] : []),
   ...Object.values(frenchServicePages).map((page) => page.path),

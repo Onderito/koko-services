@@ -190,6 +190,7 @@ export const IMAGE_SIZE: Record<string, [number, number]> = {
   "/assets/images/hero/footer.webp": [1520, 434],
   "/assets/images/hero/home-hero-car-corniche-wide.jpg": [1536, 700],
   "/assets/images/hero/home-hero-car-corniche.jpg": [1536, 1024],
+  "/assets/images/hero/home-hero-coast-road.webp": [1456, 816],
   "/assets/images/hero/home-hero-graded.jpg": [1536, 804],
   "/assets/images/hero/home-hero-passenger-man.jpg": [1536, 1024],
   "/assets/images/hero/home-hero-passenger-woman.jpg": [1536, 1024],

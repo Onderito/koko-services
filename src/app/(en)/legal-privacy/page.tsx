@@ -1,7 +1,7 @@
 // /legal-privacy in the Anti language (inspirations/IMG_8800): a navy band hero with the header inside it (h1 and
 // update date), then the legal text in one readable column on white, its contents list beside it (sticky on wide
-// screens, on top on phones), the contact line and links in a grey panel, then the site footer. Texts, links, anchors
-// and ids unchanged; no animation.
+// screens, on top on phones), the contact line and links in a grey panel, then the site footer. No animation. The
+// operator's register number is in "1. Website publisher" and on no other page.
 
 import { ArrowUpRight } from "lucide-react";
 import Footer from "@/app/layout/footer";
@@ -14,7 +14,7 @@ import BreadcrumbJsonLd from "@/app/ui/schema/breadcrumb-json-ld";
 const sections = [
   { id: "publisher", title: "1. Website publisher", paragraphs: [
     "Kokolimo is the commercial name used on this website for services operated by MY NICE TOURS, a French limited liability company (SARL) with share capital of €5,000.",
-    "Registered office: Le Wagram, 33 rue de Châteauneuf, 06000 Nice, France. SIREN: 838 777 787. RCS Nice: 838 777 787. VAT number: FR16 838 777 787. Activity code: 49.32Z.",
+    "Registered office: Le Wagram, 33 rue de Châteauneuf, 06000 Nice, France. SIREN: 838 777 787. RCS Nice: 838 777 787. VAT number: FR16 838 777 787. Activity code: 49.32Z. French register of passenger transport with driver (VTC): registration number EVTC006180327.",
     "Company manager and publication director: Marie-Pierre Gouliardon. Website design and technical maintenance: Ulas Önder. Business enquiries and personal data requests: kokolimo@myriviera.fr. Company contact telephone: +33 6 50 02 00 19. The Kokolimo booking contact is listed below.",
   ] },
   { id: "hosting", title: "2. Hosting and website content", paragraphs: [
@@ -74,7 +74,7 @@ export default function LegalNotice() {
           <h1 className="max-w-[780px] text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[64px]" style={{ textWrap: "balance" }}>
             <Accent text="Legal notice & privacy policy" accent="privacy policy" tone="dark" fade />
           </h1>
-          <p className="mt-5 text-[17px] text-white/70 md:text-[18px]">Updated 19 September 2026</p>
+          <p className="mt-5 text-[17px] text-white/70 md:text-[18px]">Updated 23 December 2026</p>
         </div>
       </header>
 

@@ -3,10 +3,7 @@
 // areas and starting prices are in the page's meta description (app/(en)/page.tsx, app/(fr)/fr/page.tsx).
 // 21 Oct 2026, at the user's request: less sky and a shorter hero so the van shows, a shorter description built on
 // the main keywords, and no "10 years of chauffeur experience" line. "Reserve my driver" (protected link) is kept.
-// Photo: generated with the user's OpenAI account (Codex), van on the right so the left stays free for the text.
-// 21 Oct 2026, at the user's request: same panorama, the van is now the 2026 Mercedes V-Class (illuminated grille).
-// 29 Oct 2026, at the user's request: a truer V-Class, modelled on the photo they sent (chrome star grille, AMG-line
-// bumper, multi-spoke wheels), lit for the dusk; only the van's area was replaced, the panorama is unchanged.
+// Photo: the coast road seen from above at sunset, open sea on the left for the text, the V-Class on the right.
 // data-hero-tone lets the header start with light text before its scroll probe runs.
 // 28 Oct 2026, at the user's request: "Get a quote" glides here and dims the hero for a moment around the bar
 // (BookFocus: the veil sits over the hero, the bar above it).
@@ -24,7 +21,7 @@ import { frLink } from "../data/i18n/addresses";
 // on one line.
 const TEXT = {
   en: {
-    alt: "Black 2026 Mercedes V-Class chauffeur van on a coastal road above the Mediterranean at sunset, Monaco lit up in the distance",
+    alt: "Black Mercedes V-Class with a private driver on a coastal road above the Mediterranean at sunset",
     title: "Luxury Private Driver on the French Riviera: ",
     accent: "Nice, Cannes and Monaco",
     reserve: "Reserve my driver",
@@ -32,7 +29,7 @@ const TEXT = {
     promises: "Fixed price before you book · Flight tracking and meet & greet · One hour of waiting included",
   },
   fr: {
-    alt: "Van Mercedes Classe V noir de 2026 avec chauffeur sur une route côtière au-dessus de la Méditerranée au coucher du soleil, Monaco illuminé au loin",
+    alt: "Mercedes Classe V noire avec chauffeur privé sur une route côtière au-dessus de la Méditerranée au coucher du soleil",
     title: "Chauffeur privé de luxe sur la Côte d'Azur : ",
     accent: "Nice, Cannes et Monaco",
     reserve: "Réserver mon chauffeur",
@@ -47,15 +44,18 @@ export default function HomeHero({ locale }: { locale?: "fr" }) {
     <section data-hero-tone="dark" data-nav-tone="dark" className={`relative isolate bg-[#0d1922] text-white ${archivo.className}`}>
       {/* Only the photo layer clips, so the address suggestions can open below the hero. */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
-        <Image
-          src="/assets/images/hero/home-hero-v-class.jpg"
-          alt={t.alt}
-          fill
-          priority
-          fetchPriority="high"
-          sizes="100vw"
-          className="object-cover object-[80%_50%] lg:object-[50%_50%]"
-        />
+        {/* Below the desktop width the photo is a quarter taller than the hero, so the car sits above the booking form. */}
+        <div className="absolute inset-x-0 bottom-0 h-[125%] lg:h-full">
+          <Image
+            src="/assets/images/hero/home-hero-coast-road.webp"
+            alt={t.alt}
+            fill
+            priority
+            fetchPriority="high"
+            sizes="(min-width: 1024px) 100vw, 250vw"
+            className="object-cover object-[78%_50%] lg:object-[50%_50%]"
+          />
+        </div>
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(13,25,34,0.82)_0%,rgba(13,25,34,0.4)_36%,rgba(13,25,34,0)_58%)]" />
         <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-[#0d1922] to-transparent" />
       </div>

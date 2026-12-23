@@ -1,5 +1,5 @@
 // "A Simple Process To Get You On The Road", cloned from Anti (IMG_8800, crop 07) at the user's request (21 Oct 2026):
-// four numbered steps in gold circles joined by a line, a handwritten "It's that simple!", and a photo panel with an
+// four numbered steps in gold circles joined by a line, and a photo panel with an
 // angled edge carrying a real client quote. The photo is a placeholder until the user sends a photo of Koko.
 // The step texts restate facts published elsewhere on the site (fixed price, flight tracking, name sign, one hour of
 // waiting, driver in suit, water and chargers on board). The French home (/fr) passes locale="fr": the same steps in
@@ -10,7 +10,6 @@ import { BadgeEuro, Car, MapPinned, PlaneLanding } from "lucide-react";
 import { ArrowUpRight } from "lucide-react";
 import { Stars } from "../ui/kit";
 import { REVIEWS_FR, tripadvisorListingUrl } from "./reviews";
-import { script } from "../fonts";
 
 const TEXT = {
   en: {
@@ -22,8 +21,7 @@ const TEXT = {
     ],
     title: "How booking your private driver ",
     accent: "works",
-    intro: "Booking a chauffeur should be easy, not complicated. Here's how it works.",
-    simple: "It's that simple!",
+    intro: "Booking takes a few minutes, online or on WhatsApp.",
     photoAlt: "Passenger in the back seat of a chauffeur-driven car at night",
     quote:
       "My family group of four scheduled with Marie on the day we arrived in Nice. It was the perfect way to acclimate while doing something fun and interesting.",
@@ -40,8 +38,7 @@ const TEXT = {
     ],
     title: "Comment se passe la réservation de votre ",
     accent: "chauffeur",
-    intro: "Réserver un chauffeur doit rester simple. Voici comment cela se passe.",
-    simple: "C'est aussi simple que ça !",
+    intro: "La réservation prend quelques minutes, en ligne ou sur WhatsApp.",
     photoAlt: "Passager à l'arrière d'une voiture avec chauffeur, de nuit",
     quote: REVIEWS_FR[3].quote,
     open: "«",
@@ -80,8 +77,6 @@ export default function Steps({ locale }: { locale?: "fr" }) {
               );
             })}
           </ol>
-
-          <p className={`${script.className} mt-10 -rotate-3 text-[40px] leading-none text-[#c9a560]`}>{t.simple}</p>
         </div>
 
         <div className="relative min-h-[460px] overflow-hidden rounded-[12px] [clip-path:polygon(14%_0,100%_0,100%_100%,14%_100%,0_50%)] max-lg:[clip-path:none]">

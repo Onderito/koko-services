@@ -3,7 +3,7 @@
 // The quote request after "Get my quote": 01 Vehicle · 02 Details · 03 Confirm, laid out as Transfeero's reservation
 // page (teardown of 20 Oct 2026): the route map with its reveal, the cars as cards you select (border, background and
 // shadow change over 0.15s), and "Your booking" beside them. Quotes, not payments: each car shows "Starting from"
-// (the site's price guide) or "fixed fare on request", and the request goes to the owner's inbox
+// (the site's price guide) or "fixed price on request", and the request goes to the owner's inbox
 // (/api/reservations/request). If it cannot be sent from here, the same request opens in WhatsApp in one tap.
 // 28 Oct 2026, at the user's request: from 1024px the layout follows the step. Vehicle and Confirm keep the map docked
 // on the left, still; Details opens it as a wide banner over the form, and changing between the two morphs the boxes
@@ -207,7 +207,7 @@ function CarCard({ offer, selected, tooSmall, onSelect }: { offer: CarOffer; sel
           </>
         ) : (
           <>
-            <span className="block text-[13px] font-semibold text-[#101828]">Fixed fare</span>
+            <span className="block text-[13px] font-semibold text-[#101828]">Fixed price</span>
             <span className="block text-[12px] text-[#98a2b3]">on request</span>
           </>
         )}
@@ -278,7 +278,7 @@ function BookingCard({ trip, route, offer }: { trip: QuoteTrip; route: QuoteRout
   const promises = [
     { icon: Check, text: "Door-to-door service" },
     { icon: Handshake, text: "Meet & greet" },
-    airport ? { icon: Plane, text: "Flight tracking" } : { icon: ShieldCheck, text: "Fixed fare, no meter" },
+    airport ? { icon: Plane, text: "Flight tracking" } : { icon: ShieldCheck, text: "Fixed price, no meter" },
     { icon: BadgeCheck, text: "Licensed chauffeurs" },
     ...(airport ? [{ icon: Clock3, text: "One hour of waiting included" }] : []),
   ];
@@ -333,16 +333,16 @@ function BookingCard({ trip, route, offer }: { trip: QuoteTrip; route: QuoteRout
           <div className="flex items-end justify-between gap-3">
             <span>
               <span className="block text-[13px] text-[#667085]">{offer.name}</span>
-              <span className="block text-[15px] font-semibold text-[#101828]">{offer.from !== null ? "Starting from" : "Fixed fare"}</span>
+              <span className="block text-[15px] font-semibold text-[#101828]">{offer.from !== null ? "Starting from" : "Fixed price"}</span>
             </span>
             <span className="text-right text-[26px] font-bold leading-none text-[#101828]">{offer.from !== null ? `€${offer.from}` : <span className="text-[15px]">on request</span>}</span>
           </div>
-          <p className="mt-2 text-[12px] text-[#98a2b3]">Indicative price from our guide. Your chauffeur confirms the fixed fare before the ride.</p>
+          <p className="mt-2 text-[12px] text-[#98a2b3]">Indicative price from our guide. Your chauffeur confirms the fixed price before the ride.</p>
         </div>
       )}
 
       <p className="mt-4 text-[14px] leading-relaxed text-[#344054]">
-        <strong className="font-bold text-[#101828]">Pay later.</strong> Nothing to pay now: you pay the confirmed fare later, by card or contactless.
+        <strong className="font-bold text-[#101828]">Pay later.</strong> Nothing to pay now: you pay the confirmed price later, by card or contactless.
       </p>
 
       <p className="mt-4 flex items-center gap-2.5 rounded-[10px] bg-[#ecf7f0] px-4 py-3 text-[14px] font-semibold text-[#1f7a4d]">
@@ -538,7 +538,7 @@ export default function QuoteFlow({ token, trip, route, offers, ratings }: { tok
             {step === 1 && (
               <div>
                 <h1 className="text-[24px] font-bold tracking-[-0.01em] text-[#101828] md:text-[28px]">Choose your vehicle</h1>
-                <p className="mt-1 text-[15px] text-[#667085]">Starting prices from our guide; your chauffeur confirms the fixed fare.</p>
+                <p className="mt-1 text-[15px] text-[#667085]">Starting prices from our guide; your chauffeur confirms the fixed price.</p>
                 <div role="radiogroup" aria-label="Vehicle" className="mt-5 space-y-3">
                   {offers.map((o, i) => (
                     <m.div key={o.id} {...enter(28, 0.18 + i * 0.06)}>
@@ -549,14 +549,14 @@ export default function QuoteFlow({ token, trip, route, offers, ratings }: { tok
                 <ReviewLine ratings={ratings} />
                 {error && <p role="alert" className="mt-4 text-[14px] font-medium text-[#b42318]">{error}</p>}
                 <div className="mt-5">{button("Continue", toDetails)}</div>
-                <p className="mt-3 text-center text-[13px] text-[#667085]">No payment now · Fixed fare confirmed before the ride</p>
+                <p className="mt-3 text-center text-[13px] text-[#667085]">No payment now · Fixed price confirmed before the ride</p>
               </div>
             )}
 
             {step === 2 && (
               <div>
                 <h1 className="text-[24px] font-bold tracking-[-0.01em] text-[#101828] md:text-[28px]">Your details</h1>
-                <p className="mt-1 text-[15px] text-[#667085]">So your chauffeur can confirm the fare and the meeting point.</p>
+                <p className="mt-1 text-[15px] text-[#667085]">So your chauffeur can confirm the price and the meeting point.</p>
                 <div className="mt-6 grid gap-4 sm:grid-cols-2">
                   <Field label="Full name">
                     <input className={input} value={d.name} onChange={e => setD({ ...d, name: e.target.value })} autoComplete="name" required />
@@ -595,12 +595,12 @@ export default function QuoteFlow({ token, trip, route, offers, ratings }: { tok
             {step === 3 && (
               <div>
                 <h1 className="text-[24px] font-bold tracking-[-0.01em] text-[#101828] md:text-[28px]">Check and send</h1>
-                <p className="mt-1 text-[15px] text-[#667085]">Your chauffeur replies with your fixed fare. Nothing is charged online.</p>
+                <p className="mt-1 text-[15px] text-[#667085]">Your chauffeur replies with your fixed price. Nothing is charged online.</p>
                 <dl className="mt-6 divide-y divide-[#eaecf0] rounded-[14px] bg-white px-5 ring-1 ring-[#eaecf0]">
                   {[
                     ["Trip", trip.to ? `${trip.from.name} → ${trip.to.name}` : `${trip.from.name}, by the hour (${trip.hours} hours)`],
                     ["When", `${fmtDate(trip.date)} at ${trip.time}${trip.trip === "return" && trip.returnDate ? ` · return ${fmtDate(trip.returnDate)} at ${trip.returnTime}` : ""}`],
-                    ["Vehicle", offer ? `${offer.name}${offer.from !== null ? ` · starting from €${offer.from}` : " · fixed fare on request"}` : ""],
+                    ["Vehicle", offer ? `${offer.name}${offer.from !== null ? ` · starting from €${offer.from}` : " · fixed price on request"}` : ""],
                     ["Passengers", `${trip.passengers}${d.luggage ? ` · ${d.luggage} suitcase${d.luggage === "1" ? "" : "s"}` : ""}`],
                     ["Contact", `${d.name} · ${d.phone} · ${d.email}`],
                     ...(d.flight ? [["Flight", d.flight]] : []),
@@ -640,7 +640,7 @@ export default function QuoteFlow({ token, trip, route, offers, ratings }: { tok
                 </span>
                 <h1 className="mt-5 text-[26px] font-bold text-[#101828]">Request received</h1>
                 <p className="mx-auto mt-2 max-w-[440px] text-[15px] leading-relaxed text-[#667085]">
-                  Thank you{d.name ? `, ${d.name.split(" ")[0]}` : ""}. Your chauffeur will contact you to confirm your fixed fare and the meeting point.
+                  Thank you{d.name ? `, ${d.name.split(" ")[0]}` : ""}. Your chauffeur will contact you to confirm your fixed price and the meeting point.
                 </p>
                 <div className="mx-auto mt-7 flex max-w-[420px] flex-col gap-3 sm:flex-row sm:justify-center">
                   <ArrowButton text="WhatsApp us" href={whatsappUrl} tone="dark" target="_blank" rel="noopener noreferrer" />

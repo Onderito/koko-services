@@ -5,6 +5,7 @@
 import { factsCheckedOn } from "../data/site-config";
 import { cities, vehicles } from "../data/vehicles";
 import { frenchServicePages } from "../data/service-pages-fr";
+import { privateDriverPage } from "../data/private-driver-page";
 import { townPages } from "../data/town-pages";
 
 export const dynamic = "force-static";
@@ -34,6 +35,7 @@ Languages: the site is in English (https://kokolimo.com/) and in French (https:/
 - [Private transfers](https://kokolimo.com/our-services/transfers): Airport, hotel, long-distance.
 - [Nice Airport transfer](https://kokolimo.com/our-services/transfers/nice-airport-transfer): Meet and greet at NCE.
 - [Nice Airport to Monaco](https://kokolimo.com/our-services/transfers/monaco-airport-transfer): About 30 minutes.
+- [Luxury transfer to Monaco](https://kokolimo.com/our-services/transfers/luxury-monaco-transfer): From Nice Airport in an S-Class or a Maybach.
 - [Nice Airport to Cannes](https://kokolimo.com/our-services/transfers/cannes-airport-transfer): About 30 minutes.
 - [Nice Airport to Antibes](https://kokolimo.com/our-services/transfers/antibes-transfer): About 25 minutes.
 - [Nice to Saint-Tropez](https://kokolimo.com/our-services/transfers/saint-tropez-transfer): By road or boat.
@@ -67,6 +69,9 @@ Languages: the site is in English (https://kokolimo.com/) and in French (https:/
 - [Blog](https://kokolimo.com/blog): Private driver guides.
 - [Nice Airport terminals guide](https://kokolimo.com/blog/nice-cote-dazur-airport-terminals-guide): Where the chauffeur meets you.
 - [Chauffeur prices](https://kokolimo.com/blog/french-riviera-chauffeur-prices): Transfer, hourly, full-day.
+- [Top 3 transfers from Nice to Monaco in 2027](https://kokolimo.com/blog/top-3-transfers-nice-to-monaco-2027): Private driver, helicopter or taxi.
+- [Monaco Grand Prix 2027](https://kokolimo.com/blog/monaco-grand-prix-2027-dates-from-nice): Dates, times, tickets and the way there from Nice.
+- [What to do in Monaco in 2027](https://kokolimo.com/blog/what-to-do-in-monaco-2027): Sights, opening times and the year's events.
 `;
 
 // The fixed prices, read from data/vehicles.tsx so they never drift, placed before the links so they are read first.
@@ -82,7 +87,7 @@ const FARES = [
   `- Full day (8 hours): ${vehicles.map(v => `${short(v.name)} ${eur(v.prices.nice.fullDay)}`).join(", ")}`,
   `- Passengers: ${vehicles.map(v => `${short(v.name)} up to ${v.passengers}`).join(", ")}`,
   "- Included in every airport transfer: meet and greet in arrivals with a name sign, flight tracking and one hour of waiting.",
-  "- Available 24/7. Free cancellation until five days before; after that, the full price is charged.",
+  "- Available 24/7. You can cancel at no cost until five days before; after that, the full price is charged.",
 ].join("\n");
 // The French pages, read from data/service-pages-fr.ts: the French home, then each page's heading and address, after the
 // transfers.
@@ -98,7 +103,7 @@ const FRENCH = [
 const TOWNS = [
   "## Private driver by town",
   "",
-  ...Object.values(townPages).map(page => `- [${page.heroTitle}](https://kokolimo.com${page.path}): ${page.metadata.description}`),
+  ...[privateDriverPage, ...Object.values(townPages)].map(page => `- [${page.heroTitle}](https://kokolimo.com${page.path}): ${page.metadata.description}`),
 ].join("\n");
 const FULL = BODY.replace("## Core pages", `${FARES}\n\n## Core pages`).replace("## Hourly chauffeur", `${TOWNS}\n\n${FRENCH}\n\n## Hourly chauffeur`);
 

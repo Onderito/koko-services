@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { NICE_AIRPORT, carPrice, fourCars, whyKokolimo } from "./shared";
 
 // Cluster D — Luxury event transportation (Monaco GP, Cannes Film Festival,
 // carnivals and festivals across the Riviera).
@@ -721,12 +722,12 @@ export const eventPosts: BlogPost[] = [
     slug: "les-voiles-de-saint-tropez",
     title: "Les Voiles de Saint-Tropez Guide",
     description:
-      "A guide to Les Voiles de Saint-Tropez (the classic and modern yacht regatta each autumn) and how to enjoy it from ashore or afloat.",
+      "Les Voiles de Saint-Tropez brings classic and modern yachts to the gulf each autumn. Where to watch the races, and how to get there from Nice.",
     excerpt:
-      "Les Voiles de Saint-Tropez: the classic and modern yacht regatta each autumn, from ashore or afloat.",
+      "Les Voiles de Saint-Tropez, the autumn yacht regatta: where to watch the races and how to get there from Nice.",
     category: "Events",
     heroKicker: "Les Voiles de Saint-Tropez",
-    readTime: "6 min read",
+    readTime: "3 min read",
     publishedAt: "2026-07-06",
     imageUrl: "/assets/images/blog/les-voiles-de-saint-tropez.webp",
     imageAlt:
@@ -739,50 +740,36 @@ export const eventPosts: BlogPost[] = [
       "Saint-Tropez autumn event",
     ],
     intro:
-      "Each autumn, the Gulf of Saint-Tropez becomes a stage for one of the world's great sailing spectacles. Les Voiles de Saint-Tropez gathers magnificent classic and modern yachts to race under sail, and fills the town with the sailing world. Here is a guide to enjoying Les Voiles de Saint-Tropez.",
+      "Les Voiles de Saint-Tropez is a sailing regatta held every year in late September and early October. Classic and modern yachts race in the Gulf of Saint-Tropez, close enough to the shore that you can watch from the town.",
     sections: [
+      whyKokolimo("Saint-Tropez trip"),
       {
         id: "a-great-sailing-spectacle",
-        title: "A great sailing spectacle",
+        title: "What is Les Voiles de Saint-Tropez?",
         paragraphs: [
-          "Held in late September and early October, Les Voiles brings together towering classic sailing yachts and sleek modern racers to compete in the gulf off Saint-Tropez. The sight of these boats under full sail, close to shore, is one of the most beautiful in yachting.",
-          "It closes the season in spectacular, sail-filled style.",
-        ],
-        bullets: [
-          "Held in late September and early October",
-          "Classic and modern yachts racing under sail",
-          "Set in the Gulf of Saint-Tropez",
-          "One of the season's great spectacles",
+          "Tall classic sailing yachts and modern racing boats compete in the gulf in front of the town. It is the last big event of the season in Saint-Tropez before the quiet of winter.",
         ],
       },
       {
         id: "watching-the-racing",
-        title: "Watching the racing",
+        title: "Where to watch the races",
         paragraphs: [
-          "The racing can be enjoyed from the quays and the Citadelle above the town, from a spectator boat, or from a yacht out in the gulf. Ashore, the old port fills with the crews and the crowd who come for the event.",
-          "Whichever way you watch, the town and the sails together make the setting.",
-        ],
-        bullets: [
-          "Watch from the quays or the Citadelle",
-          "Or from a spectator boat in the gulf",
-          "The old port alive with crews",
-          "The town and sails make the scene",
+          "You can watch from the quays, from the Citadelle above the town, or from a boat out in the gulf. The old port is full of crews and visitors during the event, so it is also a good place to see the yachts up close.",
         ],
       },
       {
         id: "the-town-in-full-swing",
-        title: "The town in full swing",
+        title: "Book your room and your tables early",
         paragraphs: [
-          "Beyond the racing, Les Voiles brings a fortnight of parties, crew gatherings and packed restaurants: the last great burst of the Saint-Tropez season before winter quiet. Tables and rooms are in high demand.",
-          "It is Saint-Tropez at its most alive, out of the peak-summer crush.",
+          "There are parties and crew dinners in town throughout the event. Hotels and restaurants fill up, so book well ahead.",
         ],
       },
       {
         id: "getting-there",
-        title: "Getting there",
+        title: "How to get there from Nice",
         paragraphs: [
-          "Saint-Tropez sits at the end of its peninsula, around an hour and a half to two hours from Nice Airport by road, or reached by boat across the gulf. A private chauffeur handles the road transfer or the drive to the boat landing, timed around the autumn traffic.",
-          "It is the easiest way to reach the regatta and the town at its busiest.",
+          `Saint-Tropez is an hour and a half to two hours from Nice Airport by road. A [private driver to Saint-Tropez](/our-services/transfers/saint-tropez-transfer) starts from ${carPrice("mercedes-e", "st-tropez")} one way in an E-Class, and we plan the drive around the traffic.`,
+          "You can also do the last part by boat across the gulf. Your driver takes you to the boat, and our guide to [the road and the boat to Saint-Tropez](/blog/nice-to-saint-tropez-road-vs-boat) explains both.",
         ],
       },
     ],
@@ -790,22 +777,22 @@ export const eventPosts: BlogPost[] = [
       {
         question: "When is Les Voiles de Saint-Tropez?",
         answer:
-          "The 2026 edition runs from 26 September to 4 October, when classic and modern yachts race in the Gulf of Saint-Tropez.",
+          "It is held in late September and early October each year. The 2026 edition ran from 26 September to 4 October.",
       },
       {
         question: "Where can you watch Les Voiles de Saint-Tropez?",
         answer:
-          "From the quays and the Citadelle above the town, from a spectator boat, or from a yacht out in the gulf during the racing.",
+          "You can watch from the quays, from the Citadelle above the town or from a boat in the gulf.",
       },
       {
         question: "How do I get to Saint-Tropez for the regatta?",
         answer:
-          "By private chauffeur, around an hour and a half to two hours from Nice Airport by road, or by boat across the gulf.",
+          "A private driver takes an hour and a half to two hours from Nice Airport. You can also cross the gulf by boat for the last part.",
       },
       {
         question: "Is Saint-Tropez busy during Les Voiles?",
         answer:
-          "Very. The event fills the town with crews and crowds and books out tables and rooms, so planning transfers and dining ahead is wise.",
+          "Yes. Hotels and restaurants fill up during the event, so book your room, your tables and your driver ahead.",
       },
     ],
     relatedSlugs: [
@@ -813,7 +800,7 @@ export const eventPosts: BlogPost[] = [
     ],
     ctaTitle: "A chauffeur for Les Voiles de Saint-Tropez",
     ctaDescription:
-      "Reach the regatta and the town at their busiest: a private chauffeur to Saint-Tropez for Les Voiles, around the traffic.",
+      "Tell us your dates and your hotel. We plan the drive around the traffic and confirm a fixed price before you book.",
     ctaHref: "/our-services/hourly-chauffeur",
     ctaLabel: "See hourly chauffeur",
   },
@@ -1621,5 +1608,126 @@ export const eventPosts: BlogPost[] = [
       "Dropped close to the ceremonies, no parking or tunnels. A private chauffeur for Monaco National Day on 19 November.",
     ctaHref: "/our-services/hourly-chauffeur",
     ctaLabel: "See hourly chauffeur",
+  },
+  {
+    // The 2027 race: dates and timetable, tickets, and the ride from Nice. Dates and times from formula1.com,
+    // monaco-grandprix.com (the organiser) and visitmonaco.com, read on 23 December 2026. The chauffeur guide above
+    // covers race week in general.
+    slug: "monaco-grand-prix-2027-dates-from-nice",
+    title: "Monaco Grand Prix 2027: Dates and How to Get There",
+    description: `The Monaco Grand Prix 2027 runs from 4 to 6 June, with a Sprint race on Saturday. See the timetable and book a private driver from Nice Airport from ${carPrice("mercedes-e", "monaco")}.`,
+    excerpt:
+      "The dates and times of the 2027 Monaco Grand Prix, where to buy tickets and how to get there from Nice.",
+    category: "Events",
+    heroKicker: "Monaco Grand Prix 2027",
+    readTime: "4 min read",
+    publishedAt: "2026-12-23",
+    imageUrl: "/assets/images/services/event-monaco-grand-prix.webp",
+    imageAlt: "A Formula 1 style racing car on the Monaco harbour circuit, with yachts and a full grandstand",
+    keywords: [
+      "Monaco Grand Prix 2027",
+      "Monaco Grand Prix 2027 dates",
+      "Monaco Grand Prix 2027 tickets",
+      "how to get to Monaco Grand Prix from Nice",
+      "Monaco Grand Prix private driver",
+    ],
+    intro:
+      "The 2027 Monaco Grand Prix runs from Friday 4 to Sunday 6 June, and the race starts on Sunday at 3 pm. There is also a short Sprint race on Saturday. Tickets are already on sale, and from Nice Airport the drive to Monaco takes 30 to 40 minutes on a normal day.",
+    sections: [
+      whyKokolimo("Grand Prix trip"),
+      {
+        id: "dates",
+        title: "Monaco Grand Prix 2027 dates and times",
+        paragraphs: [
+          "The Formula 1 cars are on the track for three days. The Automobile Club de Monaco, which organises the race, lists the event from Thursday 3 June.",
+          "All times are Monaco time, as published on 23 December 2026. They can change, so check them again before you travel.",
+        ],
+        table: {
+          head: ["Day", "On the track", "Start"],
+          rows: [
+            ["Friday 4 June", "Practice", "12:30"],
+            ["Friday 4 June, afternoon", "Sprint qualifying", "16:30"],
+            ["Saturday 5 June", "Sprint race", "12:00"],
+            ["Saturday 5 June, afternoon", "Qualifying for the Grand Prix", "16:00"],
+            ["Sunday 6 June", "The Monaco Grand Prix", "15:00"],
+          ],
+        },
+      },
+      {
+        id: "tickets",
+        title: "Where to buy tickets",
+        paragraphs: [
+          "You can buy 2027 tickets now from the Formula 1 ticket store or on the website of the Automobile Club de Monaco, the two official sellers. We don't sell tickets, but we can drive you to the race.",
+          "If you can only come for one day before the race, choose Saturday. You will see the Sprint race at noon and qualifying in the afternoon.",
+        ],
+      },
+      {
+        id: "from-nice",
+        title: "How to get to the Grand Prix from Nice",
+        paragraphs: [
+          "Monaco has no airport, so most visitors land in Nice, about 30 km away. A [private driver from Nice Airport to Monaco](/our-services/transfers/monaco-airport-transfer) takes 30 to 40 minutes on a normal day. Traffic is heavy in race week, so leave much earlier than usual.",
+          `For a one-way ride from Nice Airport, ${fourCars("monaco")}. These are starting prices. We confirm yours in writing before you book.`,
+          "You can also take the train from Nice, and the station in Monaco is about ten minutes on foot from the start line. If you are short of time, a [helicopter from Nice Airport](/blog/nice-airport-to-monaco-heliport) takes about seven minutes, and your driver can meet you at the heliport.",
+        ],
+      },
+      {
+        id: "race-day",
+        title: "What happens on race day",
+        paragraphs: [
+          "The race runs through the streets of Monaco, so many of them are closed and no car can take you to your seat. Your driver drops you as close as the police allow, and you walk the rest of the way.",
+          `You can also keep the same driver all day. A [driver by the hour](/our-services/hourly-chauffeur) starts at ${carPrice("mercedes-e", "nice", "hourly")} an hour in an E-Class, with a minimum of four hours. Your driver waits outside the closed streets and takes you back after the race.`,
+        ],
+        bullets: [
+          "Tell us the name of your grandstand, hotel or yacht when you book.",
+          "Choose a meeting point with your driver before you leave the car, because phones can be slow in the crowd.",
+          "Wear comfortable shoes, because Monaco is full of hills and stairs.",
+        ],
+      },
+      {
+        id: "where-to-stay",
+        title: "Should you stay in Nice or Monaco?",
+        paragraphs: [
+          "Hotels in Monaco fill up early for the race, so many visitors sleep in Nice and travel in each day. If you are not sure [whether it is better to stay in Nice or Monaco](/blog/is-it-better-to-stay-in-nice-or-monaco), we compare the two towns in another guide.",
+          "If you are staying on a yacht, we can take you from the airport to [Port Hercule](/our-services/yacht-transfers/monaco) before the roads close.",
+        ],
+      },
+      {
+        id: "book-early",
+        title: "Book your Grand Prix driver early",
+        paragraphs: [
+          "Drivers in Monaco are very busy in race week, so book yours as soon as you have your tickets. Send us your dates, your flight and your hotel.",
+          "You can book on our [Monaco Grand Prix chauffeur](/our-services/events/monaco-grand-prix) page, and our [guide to race week with a chauffeur](/blog/monaco-grand-prix-chauffeur) covers the days around the race. Two other events come just before it: the [Monaco E-Prix](/blog/monaco-e-prix-guide) on 1 and 2 May, and the [Cannes Film Festival](/our-services/events/cannes-film-festival) from 11 to 22 May 2027.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "When is the Monaco Grand Prix in 2027?",
+        answer:
+          "It runs from Friday 4 to Sunday 6 June 2027, and the race starts on Sunday at 3 pm, Monaco time.",
+      },
+      {
+        question: "Is there a Sprint race in Monaco in 2027?",
+        answer: "Yes. The Sprint race starts on Saturday 5 June at noon, and qualifying for the Grand Prix follows at 4 pm.",
+      },
+      {
+        question: "How do I get from Nice Airport to the Monaco Grand Prix?",
+        answer: `A private driver can take you from arrivals to the edge of the closed streets, and you walk the last part. With Kokolimo, the ride starts at ${carPrice("mercedes-e", "monaco")} one way in an E-Class.`,
+      },
+      {
+        question: "Can a car drop me at my grandstand?",
+        answer:
+          "No, because the streets around the track are closed. Your driver drops you as close as the police allow, so tell us which grandstand you are in when you book.",
+      },
+    ],
+    relatedSlugs: ["monaco-grand-prix-chauffeur", "what-to-do-in-monaco-2027", "top-3-transfers-nice-to-monaco-2027"],
+    ctaTitle: "Book your driver for the Grand Prix",
+    ctaDescription: "Tell us your dates, your flight and your grandstand. We confirm your price in writing before you book.",
+    ctaHref: "/our-services/events/monaco-grand-prix",
+    ctaLabel: "See the Grand Prix chauffeur",
+    bookingCta: {
+      afterSection: "from-nice",
+      schema: { kind: "transfer", serviceName: "Nice Airport to Monaco Grand Prix private transfer", place: NICE_AIRPORT },
+    },
   },
 ];

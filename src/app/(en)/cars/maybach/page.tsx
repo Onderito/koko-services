@@ -18,8 +18,8 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const maybachContent = {
-  titlePrefix: "Mercedes Maybach ",
-  titleHighlight: "Prestige Perfected",
+  titlePrefix: "The Mercedes Maybach ",
+  titleHighlight: "Experience",
   heroDescription:
     "Experience unparalleled opulence with driver-driven excellence, handcrafted details, and royal-level comfort.",
   bookLabel: "Book this vehicle",

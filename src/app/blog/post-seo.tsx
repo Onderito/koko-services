@@ -4,7 +4,7 @@
 
 import type { Metadata } from "next";
 
-import { siteUrl, type BlogPost } from "../data/blog-posts";
+import { clusterById, siteUrl, type BlogPost } from "../data/blog-posts";
 import { articleUpdatedAt } from "../data/page-dates";
 import { businessName } from "../data/site-config";
 import { cities, vehicles } from "../data/vehicles";
@@ -16,6 +16,21 @@ export const KEEP_AS_PUBLISHED = new Set(["nice-cote-dazur-airport-terminals-gui
 // The protected terminals guide keeps its published head: the brand as "kokolimo" and its keywords tag.
 const TERMINALS_GUIDE = "nice-cote-dazur-airport-terminals-guide";
 const brandFor = (post: BlogPost) => (post.slug === TERMINALS_GUIDE ? "kokolimo" : businessName);
+
+/** The article's category page, for the link in its hero and its breadcrumb; none on the articles kept as published. */
+export const postCategory = (post: BlogPost) =>
+  post.cluster && !KEEP_AS_PUBLISHED.has(post.slug) ? clusterById[post.cluster] : undefined;
+
+/** The breadcrumb: Home, Blog, the category when the article has one, the article. */
+function breadcrumbItems(post: BlogPost) {
+  const category = postCategory(post);
+  return [
+    { name: "Home", url: siteUrl },
+    { name: "Blog", url: `${siteUrl}/blog` },
+    ...(category ? [{ name: category.label, url: `${siteUrl}/blog/category/${category.slug}` }] : []),
+    { name: post.title, url: `${siteUrl}/blog/${post.slug}` },
+  ];
+}
 
 export function postMetadata(post: BlogPost): Metadata {
   return {
@@ -54,7 +69,6 @@ export function postMetadata(post: BlogPost): Metadata {
 function bookingStructuredData(post: BlogPost) {
   if (!post.bookingCta) return null;
   const s = post.bookingCta.schema;
-  const pageUrl = `${siteUrl}/blog/${post.slug}`;
   const car = vehicles[0];
   const offers = !s
     ? []
@@ -71,16 +85,12 @@ function bookingStructuredData(post: BlogPost) {
           name: `Nice Airport to ${c.displayName}, ${car.name}, one way`,
           price: car.prices[c.id].transfer,
           priceCurrency: "EUR",
-          description: `Starting fixed fare for up to ${car.passengers} passengers, one hour of waiting included.`,
+          description: `Starting fixed price for up to ${car.passengers} passengers, one hour of waiting included.`,
         }));
   const graph: Record<string, unknown>[] = [
     {
       "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-        { "@type": "ListItem", position: 2, name: "Blog", item: `${siteUrl}/blog` },
-        { "@type": "ListItem", position: 3, name: post.title, item: pageUrl },
-      ],
+      itemListElement: breadcrumbItems(post).map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, item: item.url })),
     },
   ];
   if (s) {
@@ -158,15 +168,9 @@ export function PostSchemas({ post }: { post: BlogPost }) {
       {booking ? (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(booking) }} />
       ) : null}
-      {/* Posts without booking calls to action get the same breadcrumb as the others: Home, Blog, the post. */}
+      {/* Posts without booking calls to action get the same breadcrumb as the others. */}
       {!booking && !KEEP_AS_PUBLISHED.has(post.slug) ? (
-        <BreadcrumbJsonLd
-          items={[
-            { name: "Home", url: siteUrl },
-            { name: "Blog", url: `${siteUrl}/blog` },
-            { name: post.title, url: `${siteUrl}/blog/${post.slug}` },
-          ]}
-        />
+        <BreadcrumbJsonLd items={breadcrumbItems(post)} />
       ) : null}
     </>
   );

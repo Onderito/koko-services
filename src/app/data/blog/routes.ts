@@ -1,27 +1,6 @@
-import type { BlogPost, BlogSection } from "./types";
-import { startingPrices, vehicles } from "../vehicles";
-
-// Prices of the 2027 "Top 3" articles, read from the price list.
-const euro = (n: number) => `€${n.toLocaleString("en-GB")}`;
-const carPrice = (carId: string, cityId: string, kind: "transfer" | "hourly" = "transfer") =>
-  euro(vehicles.find((v) => v.id === carId)!.prices[cityId][kind]);
-// "an E-Class costs €150, a V-Class €180, an S-Class €220 and a Maybach €450" for one town.
-const fourCars = (cityId: string) =>
-  `an E-Class costs ${carPrice("mercedes-e", cityId)}, a V-Class ${carPrice("mercedes-v", cityId)}, an S-Class ${carPrice("mercedes-s", cityId)} and a Maybach ${carPrice("mercedes-maybach", cityId)}`;
-const NICE_AIRPORT = { name: "Nice Côte d'Azur Airport", latitude: 43.6653, longitude: 7.2153 };
-// The short "Why choose Kokolimo" section placed first in an article, for the trip it names.
-const whyKokolimo = (trip: string): BlogSection => ({
-  id: "why-kokolimo",
-  title: `Why choose Kokolimo for your ${trip}`,
-  paragraphs: ["We are a chauffeur company in Nice, with drivers on the road around the clock since 2018. Here is what you get with us."],
-  bullets: [
-    "Your price is fixed and confirmed in writing before you book.",
-    "Your driver tracks your flight and waits inside arrivals with a name sign.",
-    "The first hour of waiting is included if your flight is late.",
-    `You ride in a Mercedes: an E-Class, a V-Class for up to ${vehicles.find((v) => v.id === "mercedes-v")!.passengers} people, an S-Class or a Maybach.`,
-    "In December 2026, we are rated 5.0 on Google from 31 reviews and 4.8 on Tripadvisor from 165 reviews.",
-  ],
-});
+import type { BlogPost } from "./types";
+import { startingPrices } from "../vehicles";
+import { NICE_AIRPORT, carPrice, fourCars, whyKokolimo } from "./shared";
 
 // Cluster A — Airport & route transfer guides (informational counterparts of
 // the /our-services/transfers commercial pages). Add articles here.
@@ -30,12 +9,12 @@ export const routePosts: BlogPost[] = [
     slug: "nice-airport-to-monaco",
     title: "Nice Airport to Monaco Transfer Guide",
     description:
-      "How to get from Nice Airport to Monaco by private chauffeur: route, journey time, prices and what to expect for a smooth Riviera transfer.",
+      `Nice Airport to Monaco takes about 30 minutes by road. See the routes, the travel times and our private driver prices, from ${carPrice("mercedes-e", "monaco")} in a Mercedes.`,
     excerpt:
-      "Route, journey time, prices and what to expect when you travel from Nice Airport to Monaco with a private chauffeur.",
+      "How to get from Nice Airport to Monaco: the routes, the travel times and our private driver prices.",
     category: "Airport Transfer",
     heroKicker: "Nice Airport → Monaco",
-    readTime: "8 min read",
+    readTime: "4 min read",
     publishedAt: "2026-07-06",
     imageUrl: "/assets/images/blog/nice-airport-to-monaco.webp",
     imageAlt:
@@ -49,76 +28,65 @@ export const routePosts: BlogPost[] = [
       "Nice to Monaco taxi price",
     ],
     intro:
-      "Monaco sits just 30 kilometres east of Nice Côte d'Azur Airport, yet the way you cover that short distance sets the tone for the whole stay. Between motorway traffic, the winding coastal corniches and Monaco's tight one-way streets, a private chauffeur transfer is the calmest and most reliable way to arrive: door to door, on your schedule, with luggage handled and no queues. This guide covers the route, the journey time, indicative prices and exactly what to expect from a Nice Airport to Monaco transfer.",
+      "Monaco is about 30 km from Nice Côte d'Azur Airport, and the drive takes around 30 minutes when the roads are quiet. On busy days it can take up to 50 minutes. A private driver takes you from arrivals to your door, with your bags, at a price fixed before you travel.",
     sections: [
+      whyKokolimo("Monaco transfer"),
       {
         id: "distance-and-time",
         title: "How far is Nice Airport from Monaco?",
         paragraphs: [
-          "Monaco is about 30 km east of Nice Côte d'Azur Airport (NCE) by road. In light traffic the drive takes roughly 30 minutes; during rush hour, summer weekends or event days it can stretch to 45–50 minutes.",
-          "There are two main routes. The A8 motorway (La Provençale) is the fastest and most predictable, leaving at the Monaco / Roquebrune-Cap-Martin exit. The scenic Basse Corniche along the coast is slower but far more beautiful, passing Villefranche-sur-Mer, Beaulieu and Cap-d'Ail. A lovely option if you are not in a hurry.",
-        ],
-        bullets: [
-          "Distance: approximately 30 km by road",
-          "Journey time: 30 minutes off-peak, up to 45–50 in traffic",
-          "Fastest route: A8 motorway to the Monaco exit",
-          "Scenic route: the coastal Basse Corniche (D6098)",
+          "Monaco is about 30 km east of Nice Côte d'Azur Airport (NCE) by road. The drive takes roughly 30 minutes in light traffic, and 45 to 50 minutes at rush hour, on summer weekends or on event days.",
+          "The A8 motorway is the fastest route, and you leave it at the Monaco / Roquebrune-Cap-Martin exit. The coast road, the Basse Corniche (D6098), is slower but more beautiful. It passes Villefranche-sur-Mer, Beaulieu and Cap-d'Ail.",
         ],
       },
       {
         id: "transfer-options",
         title: "Your transfer options from Nice Airport",
         paragraphs: [
-          "Several ways connect NCE to Monaco, and the right one depends on your luggage, budget and how smoothly you want to arrive. Public options are cheaper but rarely door-to-door; private options cost more but remove every transfer, wait and language barrier.",
+          "You can go from the airport to Monaco with a private driver, by bus, by taxi or by helicopter. The best choice depends on your bags and the time you land.",
         ],
         bullets: [
-          "Private chauffeur: door-to-door, meet-and-greet, fixed price, flight tracking",
-          "Airport express bus (ZOU! line 80): fixed stops and limited luggage space",
-          "Taxi: available but pricing and availability vary, especially at peak times",
-          "Helicopter: about 7 minutes airport to Monaco heliport, then a short car transfer",
+          "A private driver meets you inside arrivals and takes you to your door at a fixed price.",
+          "The airport bus (ZOU! line 80) stops at fixed places and has limited room for bags.",
+          "Taxis wait outside both terminals, and there can be a queue at busy times.",
+          "A [helicopter](/blog/nice-airport-to-monaco-heliport) takes about seven minutes to the Monaco heliport, and you need a car at each end.",
         ],
       },
       {
         id: "why-private-chauffeur",
-        title: "Why a private chauffeur is the smoothest choice",
+        title: "Why book a private driver to Monaco",
         paragraphs: [
-          "After a flight, the last thing most travellers want is to hunt for a taxi rank or drag their suitcases across town. A private chauffeur waits inside the terminal, tracks your flight in case it is early or delayed, and drives you straight to your hotel, villa or yacht in Monaco.",
-          "The price is agreed in advance, so there are no surprises at the end of the ride, and the vehicle is matched to your group and luggage. For business travellers and families alike, it is the difference between arriving frazzled and arriving relaxed.",
-        ],
-        bullets: [
-          "Meet-and-greet inside arrivals with a name sign",
-          "Flight tracking with one hour of waiting from the reserved pickup time",
-          "Fixed, all-in price agreed before travel",
-          "Help with luggage and a clean, air-conditioned vehicle",
+          "Your driver waits inside the terminal and tracks your flight, so you don't have to worry if you land early or late. One hour of waiting is included, counted from the pickup time in your booking.",
+          "We agree the price before you travel, and we help you choose a car with enough room for everybody and all the bags. Then you go [straight to your hotel, villa or yacht in Monaco](/our-services/transfers/monaco-airport-transfer).",
         ],
       },
       {
         id: "prices",
         title: "How much is a Nice Airport to Monaco transfer?",
         paragraphs: [
-          "Private chauffeur prices depend on the vehicle class and the number of passengers. The guide prices below are indicative one-way rates from Nice Airport to Monaco; final pricing adapts to timing, exact drop-off and luggage.",
+          "The price depends on the car. These are our starting prices for one way from Nice Airport to Monaco. We confirm your final price before you book, with your time, your address and your bags.",
         ],
         bullets: [
-          "Mercedes E-Class (up to 3 passengers): from €150",
-          "Mercedes V-Class van (up to 7 passengers): from €180",
-          "Mercedes S-Class (up to 3 passengers): from €220",
-          "Mercedes Maybach (up to 3 passengers): from €450",
+          `Mercedes E-Class (up to 3 passengers): from ${carPrice("mercedes-e", "monaco")}`,
+          `Mercedes V-Class van (up to 7 passengers): from ${carPrice("mercedes-v", "monaco")}`,
+          `Mercedes S-Class (up to 3 passengers): from ${carPrice("mercedes-s", "monaco")}`,
+          `Mercedes Maybach (up to 3 passengers): from ${carPrice("mercedes-maybach", "monaco")}`,
         ],
       },
       {
         id: "what-to-expect",
         title: "What to expect on arrival",
         paragraphs: [
-          "Nice Côte d'Azur is France's third-busiest airport, with two terminals a few minutes apart. Your chauffeur checks your terminal from the flight number and meets you in the arrivals hall, so there is nothing to arrange once you land.",
-          "From there it is a single, direct ride to your Monaco address: a Monte-Carlo hotel, a private residence, or the quayside at Port Hercule if you are joining a yacht. The driver handles the route, the tunnels and Monaco's one-way system so you can simply enjoy the arrival.",
+          "Nice Côte d'Azur is France's third-busiest airport and has [two terminals](/blog/nice-cote-dazur-airport-terminals-guide), a few minutes apart. We check your terminal from your flight number, and your driver meets you in the right arrivals hall.",
+          "Then you ride straight to your address in Monaco, such as a hotel in Monte-Carlo, an apartment or the quay at Port Hercule if you are joining a yacht. Your driver knows the tunnels and the one-way streets.",
         ],
       },
       {
         id: "grand-prix",
         title: "Travelling during the Monaco Grand Prix",
         paragraphs: [
-          "During the Formula 1 Monaco Grand Prix in early June, large parts of the principality close for the circuit and drop-off points move outside the restricted zone. Transfers still run, but they need extra time and careful planning.",
-          "If you are arriving for the Grand Prix (or the Monaco Yacht Show in September), book early and share your exact hotel or grandstand so your chauffeur can plan the closest legal drop-off and the smartest route.",
+          "The [2027 Monaco Grand Prix](/blog/monaco-grand-prix-2027-dates-from-nice) is from 4 to 6 June. Many streets close for the race, and cars have to stop outside the closed area.",
+          "We still drive in race week, but the trip takes longer. Book early for the Grand Prix, and for the Monaco Yacht Show in September. Tell us your hotel or your grandstand, so your driver can plan the closest place to stop.",
         ],
       },
     ],
@@ -126,27 +94,25 @@ export const routePosts: BlogPost[] = [
       {
         question: "How long does the transfer from Nice Airport to Monaco take?",
         answer:
-          "Around 30 minutes in light traffic and up to 45–50 minutes during peak hours or event days. Your chauffeur chooses the fastest route on the day.",
+          "It takes about 30 minutes in light traffic, and 45 to 50 minutes at rush hour or on event days.",
       },
       {
         question: "How much is a private transfer from Nice Airport to Monaco?",
-        answer:
-          "Indicative one-way guide prices start from €150 in a Mercedes E-Class, €180 in a V-Class van, €220 in an S-Class and €450 in a Maybach.",
+        answer: `One way starts from ${carPrice("mercedes-e", "monaco")} in a Mercedes E-Class, ${carPrice("mercedes-v", "monaco")} in a V-Class van, ${carPrice("mercedes-s", "monaco")} in an S-Class and ${carPrice("mercedes-maybach", "monaco")} in a Maybach.`,
       },
       {
         question: "Will the driver meet me inside the airport?",
         answer:
-          "Yes. Your chauffeur waits in the arrivals hall with a name sign, helps with your luggage and walks you to the vehicle. A full meet-and-greet service.",
+          "Yes. Your driver waits in the arrivals hall with a name sign, helps with your bags and walks you to the car.",
       },
       {
         question: "What happens if my flight is delayed?",
         answer:
-          "The driver tracks your flight, and one hour of waiting is included from the pickup time stated in your reservation. Please contact us if a major delay affects that time.",
+          "We track your flight, and one hour of waiting is included from the pickup time in your booking. Please contact us if there is a major delay.",
       },
       {
         question: "Can you handle groups and large luggage?",
-        answer:
-          "Yes. The Mercedes V-Class carries up to 7 passengers with room for luggage, and larger parties can be arranged with multiple vehicles.",
+        answer: "Yes. The Mercedes V-Class takes up to 7 passengers with their bags, and we can send more than one car for a larger group.",
       },
     ],
     relatedSlugs: [
@@ -154,7 +120,7 @@ export const routePosts: BlogPost[] = [
     ],
     ctaTitle: "Book your Nice Airport to Monaco transfer",
     ctaDescription:
-      "Reserve a private chauffeur for a smooth, door-to-door arrival in Monaco with meet-and-greet and flight tracking.",
+      "Tell us your flight and your Monaco address. We confirm a fixed price in writing before you book.",
     ctaHref: "/our-services/transfers/monaco-airport-transfer",
     ctaLabel: "See Monaco transfer details",
   },
@@ -1192,6 +1158,21 @@ export const routePosts: BlogPost[] = [
         ],
       },
       {
+        id: "pickup-to-monaco",
+        title: "Terminal 1 and Terminal 2 pickup to Monaco",
+        paragraphs: [
+          "Your pickup works the same way at both terminals. Your driver checks your terminal and your flight number again before you land.",
+          `Monaco is about 30 km from Nice Airport, and the drive takes 30 to 40 minutes. It takes longer at rush hour and during the Grand Prix. With Kokolimo, ${fourCars("monaco")}. We confirm your price in writing before you book.`,
+          "See the [Nice Airport to Monaco transfer](/our-services/transfers/monaco-airport-transfer), or keep a [private driver in Monaco](/private-driver/monaco) for your whole stay.",
+        ],
+        bullets: [
+          "**Terminal 1:** collect your bags and walk into the arrivals hall. Your driver is there with your name on a sign.",
+          "**Terminal 2:** the meeting point is also inside the arrivals hall, after the bags.",
+          "**Then:** your driver takes your luggage, walks you to the car and drives you to your door in Monaco.",
+          "**If your flight is late:** we track it, and the first hour of waiting is included.",
+        ],
+      },
+      {
         id: "getting-to-the-riviera",
         title: "Onward to the Riviera",
         paragraphs: [
@@ -1331,12 +1312,12 @@ export const routePosts: BlogPost[] = [
     slug: "nice-airport-late-night-arrival-transfer",
     title: "Late-Night Arrivals at Nice Airport",
     description:
-      "Landing late at Nice Airport? How private chauffeur transfers, flight tracking and 24/7 service make late-night arrivals on the Riviera easy and safe.",
+      `Landing late at Nice Airport? Your private driver tracks your flight and waits in arrivals, day and night. From €${startingPrices.transfer("nice")} to Nice, fixed price.`,
     excerpt:
-      "How private chauffeur transfers, flight tracking and 24/7 service make late-night arrivals at Nice Airport easy and safe.",
+      "What to expect when you land late at Nice Airport, and how to have a driver waiting for you at any hour.",
     category: "Airport Transfer",
     heroKicker: "Late-night arrivals",
-    readTime: "5 min read",
+    readTime: "3 min read",
     publishedAt: "2026-07-06",
     imageUrl: "/assets/images/blog/nice-airport-late-night-arrival-transfer.webp",
     imageAlt:
@@ -1349,50 +1330,37 @@ export const routePosts: BlogPost[] = [
       "late flight Riviera transfer",
     ],
     intro:
-      "Not every flight lands in daylight. When you arrive at Nice Airport late in the evening or in the small hours, public transport thins out and taxis can be scarce: exactly when a pre-booked private chauffeur is worth the most. Here is how late-night transfers work and why they take the stress out of a midnight arrival on the Riviera.",
+      "If you land at Nice Airport late in the evening, there are fewer buses and taxis can be hard to find. A private driver booked in advance is already there when you come out, at any hour of the night.",
     sections: [
       {
         id: "taxis-late-night",
         title: "Are taxis available 24/7 at Nice Airport, including late-night arrivals?",
         paragraphs: [
-          "Taxis can be scarce at Nice Airport late at night, and even a short queue can mean a long wait after the last flights. Booking a private driver in advance takes the uncertainty away, because your driver is already there when you land.",
+          "Taxis can be scarce at Nice Airport late at night, and even a short queue can mean a long wait after the last flights. If you book a private driver in advance, your driver is already there when you land.",
           `We work 24/7, track your flight and meet you in arrivals with a name board. A [private transfer from Nice Airport](/our-services/transfers/nice-airport-transfer) starts at €${startingPrices.transfer("nice")} to Nice, at a price fixed before you book.`,
         ],
       },
+      whyKokolimo("late-night arrival"),
       {
         id: "why-book-ahead",
-        title: "Why pre-book for a late arrival",
+        title: "Why book ahead for a late arrival",
         paragraphs: [
-          "Late at night the airport is quieter: fewer buses, a shorter taxi queue that can still be a long wait, and less help if plans change. A chauffeur booked in advance removes all of that: your driver is already there, waiting, whatever the hour.",
-          "Because the transfer is arranged beforehand at a fixed price, there is no negotiating or searching for a ride when you are tired and want to get to your hotel.",
-        ],
-        bullets: [
-          "A driver waiting for you, however late the flight",
-          "Fixed price agreed in advance",
-          "No thinning-out buses or long taxi queues",
-          "Direct, safe ride to your hotel or villa",
+          "You don't have to look for a car or ask about the price when you are tired. Your driver is waiting, and you go straight to your hotel or your villa.",
         ],
       },
       {
         id: "flight-tracking",
-        title: "Flight tracking keeps a delay from mattering",
+        title: "What happens if your flight is late",
         paragraphs: [
-          "Late flights are the ones most likely to be delayed. A chauffeur service tracks your arrival, so even if you land an hour or two behind schedule, the driver adjusts and is still there when you reach the arrivals hall.",
-          "This is the real value of a pre-booked transfer at night: certainty. You are met in person and driven straight to your destination, without the uncertainty of finding transport at 1 a.m.",
-        ],
-        bullets: [
-          "Live flight tracking for delayed late arrivals",
-          "Meet-and-greet in the arrivals hall",
-          "24/7 availability across the Riviera",
-          "A calm end to a long travel day",
+          "Late flights are the ones most likely to be delayed. We track yours, so if you land an hour or two behind schedule, your driver knows and is still there when you reach the arrivals hall.",
         ],
       },
       {
         id: "where-we-go",
-        title: "Anywhere on the Riviera, any hour",
+        title: "Where we drive at night",
         paragraphs: [
-          "A late-night chauffeur can take you anywhere along the coast (Nice, Cannes, Monaco, Antibes, Saint-Tropez or the villages) as easily at midnight as at midday. For longer runs like Saint-Tropez, arriving by private car is far more comfortable than any alternative at that hour.",
-          "Return transfers for very early departures work the same way, with a driver collecting you in good time for a dawn flight.",
+          "We drive to Nice, [Cannes](/our-services/transfers/cannes-airport-transfer), [Monaco](/our-services/transfers/monaco-airport-transfer), Antibes, [Saint-Tropez](/our-services/transfers/saint-tropez-transfer) and the villages at any hour.",
+          "If you have a very early flight home, your driver can also pick you up in time for that.",
         ],
       },
     ],
@@ -1400,22 +1368,22 @@ export const routePosts: BlogPost[] = [
       {
         question: "Can I get a transfer from Nice Airport late at night?",
         answer:
-          "Yes. Private chauffeur transfers run 24/7, and a pre-booked driver is waiting for you whatever time your flight lands.",
+          "Yes. We drive 24/7, and your driver is waiting for you whatever time your flight lands.",
       },
       {
         question: "What happens if my late flight is delayed?",
         answer:
-          "The driver tracks your flight and adjusts, so even a significant delay is fine. Someone is still there to meet you in arrivals.",
+          "We track your flight and move the pickup, so your driver is still there when you come out.",
       },
       {
         question: "Is a chauffeur safer than a taxi at night?",
         answer:
-          "A pre-booked chauffeur means a known driver, a fixed price and a car already waiting, which is reassuring when the airport is quiet and you are tired.",
+          "When you book a chauffeur in advance, you know who is coming, the price is fixed and the car is already there.",
       },
       {
         question: "Can you cover early-morning departures too?",
         answer:
-          "Yes. Return transfers for dawn flights are easy to arrange, with the driver collecting you in good time.",
+          "Yes. We can pick you up at your hotel in time for an early flight.",
       },
     ],
     relatedSlugs: [
@@ -1425,7 +1393,7 @@ export const routePosts: BlogPost[] = [
     ],
     ctaTitle: "Book a late-night airport transfer",
     ctaDescription:
-      "Reserve a private chauffeur for a safe, door-to-door arrival at any hour, with flight tracking and 24/7 service across the Riviera.",
+      "Tell us your flight number and your address. We confirm a fixed price in writing before you book.",
     ctaHref: "/our-services/transfers/nice-airport-transfer",
     ctaLabel: "See Nice Airport pickup details",
   },
@@ -1862,7 +1830,7 @@ export const routePosts: BlogPost[] = [
       "luxury airport transfer Nice to Monaco",
     ],
     intro:
-      "Monaco is about 30 km from Nice Airport. You can get there in three ways: with a private driver, by helicopter or by taxi. We are Kokolimo, a chauffeur company in Nice, so the only company we name is our own and the only prices are ours. Here are the three options, a quick table and our pick.",
+      "Monaco is about 30 km from Nice Airport. The top 3 transfers in 2027 are a private driver, a helicopter and a taxi. We compare the time, the good points and the bad points of each one, and tell you which we would pick. We are Kokolimo, a chauffeur company in Nice, so we only name our own company and only give our own prices.",
     sections: [
       whyKokolimo("Monaco transfer"),
       {
@@ -1880,10 +1848,10 @@ export const routePosts: BlogPost[] = [
           "**At a glance:** your driver meets you inside arrivals with a name sign. Then you ride straight to your hotel, home or yacht in Monaco.",
           "**Time:** 30 minutes when the roads are quiet. At rush hour or on event days, it can take 45 to 50 minutes.",
           "**What is included:** a fixed price in writing, flight tracking, the first hour of waiting and help with your bags.",
-          "**Pros:** one ride, no changes, and the price you book is the price you pay.",
+          "**Pros:** there is only one ride, and the price you book is the price you pay.",
           "**Cons:** you need to book ahead, and well ahead for the [Grand Prix](/our-services/events/monaco-grand-prix) from 4 to 6 June 2027.",
           "**Who it is for:** families, groups with luggage, business trips and late arrivals.",
-          `**Price:** from Nice Airport to Monaco, ${fourCars("monaco")}.`,
+          `**Price:** from Nice Airport to Monaco, ${fourCars("monaco")}. For a special arrival, see our [luxury transfer to Monaco](/our-services/transfers/luxury-monaco-transfer).`,
         ],
       },
       {
@@ -1891,7 +1859,7 @@ export const routePosts: BlogPost[] = [
         title: "2. A helicopter, with a car at each end",
         paragraphs: [
           "**At a glance:** the flight from Nice to the Monaco heliport in Fontvieille takes about seven minutes.",
-          "**Pros:** it is the fastest way across, and the view of the coast is a memory in itself.",
+          "**Pros:** it is the fastest way, and you see the coast from the air.",
           "**Cons:** you need a car from the terminal to the helipad, and another from the heliport to your door. Ask the operator about bags and the weather.",
           "**Who it is for:** travellers short on time, or anyone who wants the flight to be part of the trip.",
           "**Price:** set by the helicopter company. We drive the two car rides. Read [car or helicopter to Monaco](/blog/nice-airport-to-monaco-heliport).",
@@ -1926,14 +1894,14 @@ export const routePosts: BlogPost[] = [
         title: "Our pick, and why",
         paragraphs: [
           "We are Kokolimo, so this pick is our own. For most people landing at Nice, a private driver is the easiest way to Monaco. You get one ride, a fixed price and help with your bags.",
-          "Want the full route? Read [Nice Airport to Monaco](/blog/nice-airport-to-monaco). Staying a few days? See our [private driver in Monaco](/private-driver/monaco).",
+          "Our guide from [Nice Airport to Monaco](/blog/nice-airport-to-monaco) describes the full route. If you are staying a few days, you can also book a [private driver in Monaco](/private-driver/monaco).",
         ],
       },
     ],
     faq: [
       {
         question: "What is the best way to get from Nice Airport to Monaco?",
-        answer: `For most trips, a private driver. The ride takes 30 to 45 minutes, door to door, with your bags. With Kokolimo it starts at ${carPrice("mercedes-e", "monaco")}.`,
+        answer: `For most trips, a private driver is the best way. The ride takes 30 to 45 minutes, door to door, with your bags. With Kokolimo, it starts at ${carPrice("mercedes-e", "monaco")}.`,
       },
       {
         question: "How long is the drive from Nice Airport to Monaco?",
@@ -2108,7 +2076,7 @@ export const routePosts: BlogPost[] = [
         id: "by-road",
         title: "1. All the way by car, with a private driver",
         paragraphs: [
-          "**At a glance:** your driver meets you in arrivals and drives you to your hotel, villa or beach club. No changes on the way.",
+          "**At a glance:** your driver meets you in arrivals and drives you straight to your hotel, villa or beach club.",
           "**Time:** about 1 hour 30 minutes outside summer. In July and August, it can take 2 hours or more.",
           "**Pros:** it runs at any hour, all year, and takes all your bags.",
           "**Cons:** summer traffic near Sainte-Maxime and Port Grimaud is slow, so plan around the busy hours.",
@@ -2155,15 +2123,15 @@ export const routePosts: BlogPost[] = [
         id: "our-pick",
         title: "Our pick, and why",
         paragraphs: [
-          "We are Kokolimo, so this pick is our own. For most trips, the car is the easiest way: one ride, all your bags, at any hour. In July and August, if you are short on time, the helicopter is worth a look.",
-          "See our [Saint-Tropez transfer](/our-services/transfers/saint-tropez-transfer), or our [private driver in Saint-Tropez](/private-driver/saint-tropez) for days by the sea. More detail: [Nice to Saint-Tropez, road or boat](/blog/nice-to-saint-tropez-road-vs-boat).",
+          "We are Kokolimo, so this pick is our own. For most trips, the car is the easiest way, because it takes all your bags and runs at any hour. If you are short of time in July or August, think about the helicopter.",
+          "You can book our [Saint-Tropez transfer](/our-services/transfers/saint-tropez-transfer), or a [private driver in Saint-Tropez](/private-driver/saint-tropez) for your days by the sea. Our guide to [the road and the boat to Saint-Tropez](/blog/nice-to-saint-tropez-road-vs-boat) has more detail.",
         ],
       },
     ],
     faq: [
       {
         question: "What is the best way from Nice to Saint-Tropez?",
-        answer: `For most trips, a private driver by road. It takes about 1 hour 30 minutes outside summer, door to door, with all your bags. With Kokolimo it starts at ${carPrice("mercedes-e", "st-tropez")}.`,
+        answer: `For most trips, a private driver by road is the best way. It takes about 1 hour 30 minutes outside summer, door to door, with all your bags. With Kokolimo it starts at ${carPrice("mercedes-e", "st-tropez")}.`,
       },
       {
         question: "How long is the drive from Nice Airport to Saint-Tropez?",
@@ -2207,7 +2175,7 @@ export const routePosts: BlogPost[] = [
       "private driver Monaco",
     ],
     intro:
-      "Monaco is small, about two square kilometres, but it is steep. So the question is not how far, but how high. Here is the best way to move in 2027 for each kind of trip: a walk in town, an airport arrival, a day on the coast or race week. For the full guide to the lifts and buses, read [how to get around Monaco](/blog/getting-around-monaco).",
+      "Monaco covers only about two square kilometres, but it is steep. In town, you can walk and take the public lifts. A private driver is most useful when you arrive from the airport, spend a day on the coast or come for race week. Our full guide on [how to get around Monaco](/blog/getting-around-monaco) explains the lifts and the buses.",
     sections: [
       whyKokolimo("trip to Monaco"),
       {
@@ -2230,7 +2198,7 @@ export const routePosts: BlogPost[] = [
         title: "In town: walk and take the lifts",
         paragraphs: [
           "The Casino, the port and the old town on the Rock are close to each other. The hard part is the hills.",
-          "Public lifts and escalators link the levels, from the port up to the Casino and from Fontvieille to the Rock. You don't pay to use them. Just follow the signs.",
+          "Public lifts and escalators link the levels, from the port up to the Casino and from Fontvieille to the Rock. You don't pay to use them, and signs show you the way.",
           "Local buses cover the main districts, and taxis wait at the station and the big hotels. On event days, both get busy.",
         ],
       },
@@ -2240,7 +2208,7 @@ export const routePosts: BlogPost[] = [
         paragraphs: [
           "Monaco is about 30 km from Nice Airport. With a [private driver](/our-services/transfers/monaco-airport-transfer), the ride takes 30 minutes when it is quiet, and 45 to 50 minutes at rush hour.",
           `Your driver tracks your flight and waits inside arrivals with a name sign. With Kokolimo, an E-Class costs ${carPrice("mercedes-e", "monaco")} and a V-Class for up to 7 people costs ${carPrice("mercedes-v", "monaco")}.`,
-          "In a hurry? The helicopter takes about seven minutes to the Monaco heliport, with a car at each end. Read [car or helicopter](/blog/nice-airport-to-monaco-heliport).",
+          "If you are in a hurry, the [helicopter to Monaco](/blog/nice-airport-to-monaco-heliport) takes about seven minutes, and you need a car at each end.",
         ],
       },
       {
@@ -2264,7 +2232,7 @@ export const routePosts: BlogPost[] = [
       {
         question: "What is the best way to get around Monaco in 2027?",
         answer:
-          "On foot with the public lifts for short trips in town. To arrive from Nice Airport or to visit the coast, a private driver is the easiest way.",
+          "For short trips in town, walk and use the public lifts. To arrive from Nice Airport or to visit the coast, a private driver is the easiest way.",
       },
       {
         question: "Do I need a car in Monaco?",

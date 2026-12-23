@@ -755,4 +755,131 @@ export const townPages: Record<string, ServicePageConfig> = {
     },
     bookingReasons: true,
   },
+  chamonix: {
+    slug: "chamonix",
+    path: "/private-driver/chamonix",
+    metadata: {
+      title: "Private Driver & Chauffeur Service in Chamonix | Kokolimo",
+      description: `Private driver in Chamonix from ${eur(HOURLY)} an hour or ${eur(FULL_DAY)} a day. We drive you to your hotel, your chalet, the ski lifts and Megève. Fixed price before you book.`,
+      keywords: [
+        "private driver Chamonix",
+        "private chauffeur Chamonix",
+        "chauffeur service Chamonix",
+        "Nice to Chamonix private driver",
+        "Chamonix ski driver",
+      ],
+    },
+    serviceLabel: "Chamonix",
+    heroTitle: "Private Driver & Chauffeur Service in Chamonix",
+    heroDescription:
+      "Your private driver takes you to your hotel, your chalet or the ski lifts in Chamonix. You can keep the same driver for a few hours or for the whole day.",
+    heroImageSrc: "/assets/images/services/chamonix.webp",
+    heroImageAlt: "Private driver service in Chamonix",
+    introTitle: "What your driver does in Chamonix",
+    introDescription:
+      "We drive you up from the French Riviera, stay with you by the hour and take you to the villages around Mont Blanc. You don't have to drive on snow or look for parking.",
+    panels: [
+      {
+        title: "From Nice to Chamonix",
+        text: "The drive from Nice Airport takes about five to six hours, depending on the traffic and the snow. It is a [long-distance transfer](/our-services/transfers/long-distance-transfer) with one driver and no change on the way. Send us your dates, and we give you a fixed price before you book.",
+        theme: "dark",
+      },
+      {
+        title: "A driver by the hour in Chamonix",
+        text: `Book a [driver by the hour in Chamonix](/our-services/hourly-chauffeur/chamonix) from ${eur(HOURLY)} an hour, or ${eur(FULL_DAY)} for a full day of eight hours. Your driver waits while you ski, eat or shop.`,
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Getting around Chamonix with a private driver",
+      paragraphs: [
+        "In winter, the roads can be icy and the car parks fill up early. Our cars are equipped for mountain roads in winter. Your driver leaves you close to the lifts and comes back when you finish.",
+        "Chamonix is also a good place to start a day trip. A [private tour of Chamonix](/our-services/private-tours/chamonix) can stop at the Mont Blanc viewpoints, or go on to Annecy. You can also visit [Megève](/our-services/hourly-chauffeur/megeve) or [Courchevel](/our-services/hourly-chauffeur/courchevel) with the same driver.",
+      ],
+    },
+    practicalTitle: "Where we take you in Chamonix",
+    practicalDescription: "These are the places visitors ask for most.",
+    practicalDetails: [
+      { title: "Your hotel or chalet", text: "We pick you up at the door and carry your bags and your skis." },
+      { title: "The Aiguille du Midi", text: "We drop you at the cable car and meet you there when you come down." },
+      { title: "The Mer de Glace", text: "We take you to the station of the little train that goes up to the glacier." },
+      { title: "The town centre", text: "We leave you near the shops and restaurants, and we take you back after dinner." },
+    ],
+    audienceTitle: "Who books",
+    audienceAccent: "a driver in Chamonix",
+    audienceDescription: "A driver helps most when you travel with skis, with children or with a group.",
+    audienceCards: [
+      {
+        title: "Ski holidays",
+        text: `The V-Class takes up to ${V_CLASS.passengers} people with their skis and their bags.`,
+        icon: "/assets/icons/services/mountain.webp",
+        iconAlt: "Ski holiday icon",
+      },
+      {
+        title: "Families",
+        text: "Everybody rides together, and nobody has to drive after a long day in the snow.",
+        icon: "/assets/icons/services/multiple-suit-case.webp",
+        iconAlt: "Family travel icon",
+      },
+      {
+        title: "Evenings out",
+        text: "Your driver waits while you have dinner in Chamonix or Megève, then takes you home.",
+        icon: "/assets/icons/services/star.webp",
+        iconAlt: "Evening out icon",
+      },
+    ],
+    localLinksTitle: "Our Chamonix services",
+    localLinksDescription: "Each service has its own page, with its prices and details.",
+    localLinks: [
+      {
+        href: "/our-services/hourly-chauffeur/chamonix",
+        label: "Hourly chauffeur in Chamonix",
+        description: `From ${eur(HOURLY)} an hour or ${eur(FULL_DAY)} a day, with the same driver all day.`,
+      },
+      {
+        href: "/our-services/private-tours/chamonix",
+        label: "Private tour of Chamonix",
+        description: "See the Mont Blanc viewpoints and the villages around Chamonix.",
+      },
+      {
+        href: "/our-services/transfers/long-distance-transfer",
+        label: "Long-distance transfer",
+        description: "Ride from Nice Airport to the Alps with one driver.",
+      },
+      {
+        href: "/our-services/hourly-chauffeur/megeve",
+        label: "Hourly chauffeur in Megève",
+        description: "Keep a driver for your stay in Megève.",
+      },
+    ],
+    faq: [
+      {
+        question: "How much is a private driver in Chamonix?",
+        answer: `A Mercedes E-Class costs ${eur(HOURLY)} an hour, for four hours or more, or ${eur(FULL_DAY)} for a full day of eight hours. We confirm the price in writing before you book.`,
+      },
+      {
+        question: "How long is the drive from Nice Airport to Chamonix?",
+        answer: "It takes about five to six hours by road. It depends on the route, the traffic and the snow.",
+      },
+      {
+        question: "Can you pick me up at another airport?",
+        answer: "Send us your flight and your address in Chamonix. We tell you if we can do it and give you a fixed price before you book.",
+      },
+      {
+        question: "Can we bring our skis?",
+        answer: `Yes. The V-Class carries up to ${V_CLASS.passengers} passengers with their skis and luggage. Tell us how many pairs you have.`,
+      },
+      {
+        question: "Can I cancel my booking?",
+        answer: "Yes. You can cancel at no cost until five days before your pickup. If you cancel later than that, the full price is charged.",
+      },
+    ],
+    cta: {
+      title: "Book your private driver in Chamonix",
+      description: "Send us your dates and your address in Chamonix. We confirm the car and the fixed price before you book.",
+      buttonText: "Get my quote",
+      buttonHref: "/#book",
+    },
+    bookingReasons: true,
+  },
 };

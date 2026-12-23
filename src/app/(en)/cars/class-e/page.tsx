@@ -22,23 +22,18 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const classEContent = {
-  titlePrefix: "Mercedes E-Class ",
-  titleHighlight: "Business Class",
+  titlePrefix: "The Mercedes E-Class ",
+  titleHighlight: "Experience",
   heroDescription:
-    "A quiet, elegant saloon for business travel and airport transfers, for up to 3 passengers, driven by your private chauffeur.",
+    "A quiet and comfortable car for the airport, your meetings and your evenings. The E-Class takes up to 3 passengers.",
   bookLabel: "Book this vehicle",
   heroImageSrc: "/assets/images/cars/class-e/class-e.webp",
   heroImageAlt: "Mercedes Class E",
-  discoverTitle: "Discover the Mercedes Class-E",
-  discoverTitleMobile: (
-    <>
-      Discover the Mercedes <br /> Class-E
-    </>
-  ),
+  discoverTitle: "What a ride in the E-Class is like",
   discoverParagraphs: [
-    "The Mercedes Class-E is the business saloon of our fleet: discreet, quiet and comfortable, it suits airport transfers, meetings and evenings out across the French Riviera.",
-    "Its calm cabin, comfortable seats and climate control make every journey relaxed, whether you are going from Nice Côte d'Azur Airport to Monaco or Cannes, or from one appointment to the next.",
-    "Your chauffeur tracks your flight, meets you on arrival and confirms a fixed fare before the ride, so you can simply sit back and enjoy the Riviera.",
+    "Your driver follows your flight and waits in arrivals with your name on a sign. Your bags go in the car, and you sit in a cool, quiet cabin.",
+    `The E-Class is also our best price. A transfer from Nice Airport starts from €${car.prices.nice.transfer} to [Nice](/our-services/transfers/nice-airport-transfer), and from €${car.prices.monaco.transfer} to [Monaco](/our-services/transfers/monaco-airport-transfer) or [Cannes](/our-services/transfers/cannes-airport-transfer). We confirm the price before the ride, and it does not change.`,
+    `Do you have several stops? Keep the car and [your driver by the hour](/our-services/hourly-chauffeur) from €${car.prices.nice.hourly} an hour.`,
   ],
   gallery: [
     {
@@ -81,7 +76,7 @@ const classEContent = {
     },
   ],
   ctaDescription:
-    "Book your Mercedes Class-E today for a calm, elegant journey across the French Riviera.",
+    "Tell us your date and your addresses. We confirm your E-Class and the fixed price before you book.",
   ctaButtonLabel: "Book this vehicle",
 };
 

@@ -49,7 +49,7 @@ export default function OurServicesPage() {
         </div>
         <div className="mx-auto flex min-h-[560px] max-w-[1240px] flex-col justify-end px-4 pb-14 pt-[calc(var(--header-h)+3.5rem)] md:px-6 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <h1 className="max-w-[720px] text-[40px] font-bold leading-[1.05] tracking-[-0.025em] md:text-[60px]">
-            Our <span className={GOLD_FADE}>Services</span>
+            Private Driver Services on the <span className={GOLD_FADE}>French Riviera</span>
           </h1>
           <p className="mt-5 max-w-[600px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">
             We offer private chauffeur services across the French Riviera: Nice Airport and private transfers, hourly chauffeur hire, private tours, yacht transfers and
@@ -65,7 +65,7 @@ export default function OurServicesPage() {
       </section>
 
       <AntiSection tone="white" labelledBy="all-services">
-        <AntiHeading id="all-services" title="Find The Right Service" intro="Every service comes with a fixed fare confirmed before the ride." />
+        <AntiHeading id="all-services" title="Find The Right Service" intro="Every service comes with a fixed price confirmed before the ride." />
         <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {serviceMenuLinks.map(s => {
             const hub = hubs[s.href];
@@ -98,7 +98,7 @@ export default function OurServicesPage() {
                 </Link>
               </h3>
               <span className="mt-auto flex items-center justify-between gap-3 pt-5 text-[14px] text-[#667085]">
-                Private chauffeur, fixed fare
+                Private chauffeur, fixed price
                 <GoldArrow />
               </span>
             </AntiCard>
@@ -111,7 +111,7 @@ export default function OurServicesPage() {
           eyebrow="Ready when you land"
           title="Your Riviera Chauffeur Is Closer Than You Think"
           accent="Than You Think"
-          text="Tell us your trip and receive your fixed fare before you travel."
+          text="Tell us your trip and receive your fixed price before you travel."
           button={{ text: "Get my quote", href: "/#book" }}
           secondary={<PhoneLink />}
           image="/assets/images/banners/cta-s-class-rear.jpg"

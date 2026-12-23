@@ -53,7 +53,7 @@ export async function POST(req: NextRequest) {
 
   const route = trip.to ? `${trip.from.name} → ${trip.to.name}` : `${trip.from.name} (by the hour, ${trip.hours} hours)`;
   const when = `${fmtDate(trip.date)} at ${trip.time}${trip.trip === "return" && trip.returnDate ? `, return ${fmtDate(trip.returnDate)} at ${trip.returnTime}` : ""}`;
-  const price = offer.from !== null ? `Starting from €${offer.from} (${offer.basis}), as shown to the client` : "Fixed fare on request (route not in the price guide)";
+  const price = offer.from !== null ? `Starting from €${offer.from} (${offer.basis}), as shown to the client` : "Fixed price on request (route not in the price guide)";
   const digits = phone.replace(/[^\d+]/g, "").replace(/^\+/, "");
   const rows: [string, string][] = [
     ["Trip", route],
@@ -81,7 +81,7 @@ export async function POST(req: NextRequest) {
 <a href="tel:${esc(phone.replace(/\s/g, ""))}" style="display:inline-block;margin:0 8px 8px 0;padding:11px 18px;border-radius:999px;background:#0d1922;color:#ffffff;text-decoration:none;font-weight:600;font-size:14px">Call ${esc(name.split(" ")[0])}</a>
 <a href="https://wa.me/${esc(digits)}" style="display:inline-block;margin:0 8px 8px 0;padding:11px 18px;border-radius:999px;background:#25d366;color:#ffffff;text-decoration:none;font-weight:600;font-size:14px">WhatsApp</a>
 <a href="mailto:${esc(email)}?subject=${encodeURIComponent(`Your Kokolimo quote: ${route}`)}" style="display:inline-block;margin:0 8px 8px 0;padding:11px 18px;border-radius:999px;background:#e8ba64;color:#0d1922;text-decoration:none;font-weight:600;font-size:14px">Reply by email</a>
-<p style="margin:14px 0 0;font-size:12px;color:#98a2b3">Sent from the quote page of kokolimo.com. The client was told: "Your fixed fare is confirmed by your chauffeur before the ride. No payment online."</p>
+<p style="margin:14px 0 0;font-size:12px;color:#98a2b3">Sent from the quote page of kokolimo.com. The client was told: "Your fixed price is confirmed by your chauffeur before the ride. No payment online."</p>
 </td></tr></table></td></tr></table></body></html>`;
 
   try {

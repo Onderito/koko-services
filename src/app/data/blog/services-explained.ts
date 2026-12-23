@@ -952,7 +952,7 @@ export const servicesExplainedPosts: BlogPost[] = [
           "**At a glance:** Kokolimo has been based in Nice since 2018, and our drivers work around the clock in Mercedes cars.",
           "**What is included:** a fixed price confirmed in writing, flight tracking, a name sign in arrivals, the first hour of waiting and help with your luggage. [Child seats](/blog/child-seats-family-transfers) are added on request.",
           "**Pros:** you deal directly with the people who drive you, and the price you book is the price you pay.",
-          "**Cons:** at the busiest times, such as the [Monaco Grand Prix](/our-services/events/monaco-grand-prix) in May, you need to book well ahead.",
+          "**Cons:** at the busiest times, such as the [Monaco Grand Prix](/our-services/events/monaco-grand-prix) in June, you need to book well ahead.",
           `**Who it is for:** travellers landing at [Nice Airport](/our-services/transfers/nice-airport-transfer), families with luggage, groups of up to ${car("mercedes-v").passengers} in a V-Class, and business days in Monaco or Cannes.`,
           "**Reviews:** in December 2026, we are rated 5.0 out of 5 on Google from 31 reviews and 4.8 out of 5 on Tripadvisor from 165 reviews.",
           `**Price:** from Nice Airport, our E-Class costs ${eur(E_CLASS.prices.nice.transfer)} to Nice and ${eur(E_CLASS.prices.cannes.transfer)} to Cannes or Monaco. The longer drive to Saint-Tropez costs ${eur(E_CLASS.prices["st-tropez"].transfer)} in the same car. A [driver by the hour](/our-services/hourly-chauffeur) starts at ${eur(startingPrices.hourly)} an hour, for at least four hours, with 20 kilometres included per hour. A full day of eight hours starts at ${eur(startingPrices.fullDay)}.`,

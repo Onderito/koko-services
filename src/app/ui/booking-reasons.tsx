@@ -1,7 +1,7 @@
 // "Why travellers book Kokolimo": four checkable reasons shown on the route pages that ask for them (bookingReasons in
 // data/service-pages.ts): the ratings, the company that runs the service, the chauffeurs' languages and the booking
 // terms. The ratings are the home page's live ones (lib/reviews/ratings.ts), with the same published fallback, so the
-// two pages never disagree. The French pages show the same four reasons in French. Server component; every text is in
+// two pages never disagree. The homes pass `home` for their own words on the booking terms. The French pages show the same four reasons in French. Server component; every text is in
 // the HTML.
 
 import type { ReactNode } from "react";
@@ -40,7 +40,7 @@ function RatingLink({ rating, locale }: { rating: Rating; locale?: "fr" }) {
 }
 
 /** The same four reasons in French, for the French pages. */
-function frenchReasons(google: Rating, tripadvisor: Rating, year: number, month: number) {
+function frenchReasons(google: Rating, tripadvisor: Rating, year: number, month: number, home?: boolean) {
   return [
     {
       title: `Noté ${note(google.rating)} sur Google`,
@@ -58,20 +58,25 @@ function frenchReasons(google: Rating, tripadvisor: Rating, year: number, month:
       title: `${NOMBRES[chauffeurLanguages.length - 1] ?? chauffeurLanguages.length} langues`,
       text: `Nos chauffeurs parlent ${liste(chauffeurLanguages.map(language => LANGUES[language] ?? language))}.`,
     },
-    {
-      title: "Des conditions fixées à l'avance",
-      text: "Votre prix fixe est confirmé avant la réservation. L'annulation est gratuite jusqu'à cinq jours avant la prise en charge.",
-    },
+    home
+      ? {
+          title: "Votre prix est fixe",
+          text: "Nous le confirmons par écrit avant la réservation. Vous pouvez annuler sans frais jusqu'à cinq jours avant la prise en charge.",
+        }
+      : {
+          title: "Des conditions fixées à l'avance",
+          text: "Votre prix fixe est confirmé avant la réservation. L'annulation est gratuite jusqu'à cinq jours avant la prise en charge.",
+        },
   ];
 }
 
-export default async function BookingReasons({ locale }: { locale?: "fr" } = {}) {
+export default async function BookingReasons({ locale, home }: { locale?: "fr"; home?: boolean } = {}) {
   const ratings = await getRatings();
   const google = ratings.find(r => r.source === "google")!;
   const tripadvisor = ratings.find(r => r.source === "tripadvisor")!;
   const [year, month] = companyRegisteredOn.split("-").map(Number);
   if (locale === "fr") {
-    return <ReasonCards title="Pourquoi les voyageurs choisissent Kokolimo" reasons={frenchReasons(google, tripadvisor, year, month)} />;
+    return <ReasonCards title="Pourquoi les voyageurs choisissent Kokolimo" reasons={frenchReasons(google, tripadvisor, year, month, home)} />;
   }
   const reasons = [
     {
@@ -90,10 +95,15 @@ export default async function BookingReasons({ locale }: { locale?: "fr" } = {})
       title: `${COUNT_WORDS[chauffeurLanguages.length - 1] ?? chauffeurLanguages.length} languages`,
       text: `Our chauffeurs speak ${list(chauffeurLanguages)}.`,
     },
-    {
-      title: "Terms fixed in advance",
-      text: "Your fixed price is confirmed before you book. Cancellation is free up to five days before the pickup.",
-    },
+    home
+      ? {
+          title: "Your price is fixed",
+          text: "We confirm it in writing before you book. You can cancel at no cost until five days before the pickup.",
+        }
+      : {
+          title: "Terms fixed in advance",
+          text: "Your fixed price is confirmed before you book. Cancellation is free up to five days before the pickup.",
+        },
   ];
   return <ReasonCards title="Why travellers book Kokolimo" reasons={reasons} />;
 }

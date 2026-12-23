@@ -1,5 +1,5 @@
 // The "Private driver in <town>" pages (data/town-pages.ts), built with the service page template: the page's metadata
-// with its French twin (pageMetadata reads data/i18n/addresses.ts) and its breadcrumb markup, Home then the page.
+// with its French twin (pageMetadata reads data/i18n/addresses.ts) and its breadcrumb markup: Home, /private-driver, the page.
 
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -47,6 +47,7 @@ export default async function TownPage({ params }: TownPageProps) {
 
   const breadcrumbs = [
     { name: "Home", url: siteUrl },
+    { name: "Private driver", url: `${siteUrl}/private-driver` },
     { name: config.heroTitle, url: `${siteUrl}${config.path}` },
   ];
 

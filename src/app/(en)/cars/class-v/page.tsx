@@ -18,23 +18,18 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const classVContent = {
-  titlePrefix: "Mercedes V-Class ",
-  titleHighlight: "Luxury Redefined",
+  titlePrefix: "The Mercedes V-Class ",
+  titleHighlight: "Experience",
   heroDescription:
-    "Travel in supreme comfort with premium leather seating, climate control, and spacious interior for up to 7 passengers.",
+    "Everybody rides together, with all the bags. The V-Class has leather seats and takes up to 7 passengers.",
   bookLabel: "Book this vehicle",
   heroImageSrc: "/assets/images/cars/class-v/class-v-mercedes.webp",
   heroImageAlt: "Mercedes Class V",
-  discoverTitle: "Discover the Mercedes Class-V",
-  discoverTitleMobile: (
-    <>
-      Discover the Mercedes <br /> Class- V
-    </>
-  ),
+  discoverTitle: "What a ride in the V-Class is like",
   discoverParagraphs: [
-    "The Mercedes Class-V sets the standard for luxury travel in a spacious and elegant van. Designed with premium leather seats, generous legroom, and adjustable seating, every journey offers unparalleled comfort for passengers.",
-    "Ideal for families, business travelers, or groups, the Class-V combines style and functionality. Its advanced climate control, high-quality materials, and carefully designed interior create a first-class experience on every ride.",
-    "Perfect for airport transfers, city tours, and longer trips along the French Riviera, the Mercedes Class-V ensures safety, reliability, and premium amenities tailored to your needs.",
+    "The side door slides open, and the whole family gets in. There is room for your suitcases, a pushchair, golf bags or skis, so you don't need a second car.",
+    `From Nice Airport, the V-Class costs from €${car.prices.cannes.transfer} to [Cannes](/our-services/transfers/cannes-airport-transfer) or [Monaco](/our-services/transfers/monaco-airport-transfer), and from €${car.prices["st-tropez"].transfer} to [Saint-Tropez](/our-services/transfers/saint-tropez-transfer). This is the price for the car, not for each person.`,
+    `It is also a good car for a day out. You can book a [private tour](/our-services/private-tours) or keep [your driver by the hour](/our-services/hourly-chauffeur) from €${car.prices.nice.hourly} an hour.`,
   ],
   gallery: [
     {
@@ -74,7 +69,7 @@ const classVContent = {
     },
   ],
   ctaDescription:
-    "Book your Mercedes Class-V today and enjoy the ultimate in comfort, style, and sophistication for your next journey.",
+    "Tell us your date, your addresses and how many people you are. We confirm your V-Class and the fixed price before you book.",
   ctaButtonLabel: "Book this vehicle",
 };
 

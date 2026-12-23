@@ -1,6 +1,6 @@
 // The fleet, "Find Your Perfect Ride". 21 Oct 2026, at the user's request, the cards copy IMG_8794's "Popular Electric
-// Models" cards (ui/model-card.tsx), like the price cards: the car's photo across the top, the name and the car page's
-// tagline, three facts with icons (each value above its label), and "View Details". No type badges (removed by the user).
+// Models" cards (ui/model-card.tsx), like the price cards: the car's photo across the top, the name and what
+// the car suits, three facts with icons (each value above its label), and "View Details". No type badges (removed by the user).
 // 24 Oct 2026, at the user's request: the E-Class joins the fleet. The facts are the site's own figures
 // (data/vehicles.tsx): guests, hourly rate and the lowest transfer fare as "Starting"; the site states no luggage figure
 // for the E-Class, so luggage is not shown. The E-Class has no page yet: its card asks for a quote.
@@ -14,18 +14,18 @@ import ModelCard from "../ui/model-card";
 import RollingNumber from "../ui/rolling-number";
 
 export const FLEET = [
-  { id: "mercedes-e", name: "Mercedes E-Class", line: "Business Class", image: "/assets/images/cars/class-e/class-e.webp", focus: "object-[50%_74%]", alt: "Black Mercedes E-Class on a road lined with plane trees near Nice", href: "/cars/class-e", short: "E-Class" },
-  { id: "mercedes-v", name: "Mercedes V-Class", line: "Luxury Redefined", image: "/assets/images/cars/class-v/class-v-mercedes.webp", focus: "object-[50%_72%]", alt: "Luxury Mercedes V-CLASS", href: "/cars/class-v", short: "V-Class" },
-  { id: "mercedes-s", name: "Mercedes S-Class", line: "Excellence Defined", image: "/assets/images/cars/class-s/class-s.webp", focus: "object-[50%_64%]", alt: "Luxury Mercedes S-CLASS", href: "/cars/class-s", short: "S-Class" },
-  { id: "mercedes-maybach", name: "Mercedes Maybach", line: "Prestige Perfected", image: "/assets/images/cars/maybach/maybach.webp", focus: "object-[50%_64%]", alt: "Luxury Mercedes Maybach", href: "/cars/maybach", short: "Maybach" },
+  { id: "mercedes-e", name: "Mercedes E-Class", line: "For the airport and business trips", image: "/assets/images/cars/class-e/class-e.webp", focus: "object-[50%_74%]", alt: "Black Mercedes E-Class on a road lined with plane trees near Nice", href: "/cars/class-e", short: "E-Class" },
+  { id: "mercedes-v", name: "Mercedes V-Class", line: "For families and groups", image: "/assets/images/cars/class-v/class-v-mercedes.webp", focus: "object-[50%_72%]", alt: "Luxury Mercedes V-CLASS", href: "/cars/class-v", short: "V-Class" },
+  { id: "mercedes-s", name: "Mercedes S-Class", line: "For a quiet, comfortable ride", image: "/assets/images/cars/class-s/class-s.webp", focus: "object-[50%_64%]", alt: "Luxury Mercedes S-CLASS", href: "/cars/class-s", short: "S-Class" },
+  { id: "mercedes-maybach", name: "Mercedes Maybach", line: "For weddings and special evenings", image: "/assets/images/cars/maybach/maybach.webp", focus: "object-[50%_64%]", alt: "Luxury Mercedes Maybach", href: "/cars/maybach", short: "Maybach" },
 ] as const;
 
 // The same cars in French, by id.
 const FLEET_FR: Record<string, { name: string; line: string; alt: string; short: string }> = {
-  "mercedes-e": { name: "Mercedes Classe E", line: "Berline d'affaires", alt: "Mercedes Classe E noire sur une route bordée de platanes près de Nice", short: "Classe E" },
-  "mercedes-v": { name: "Mercedes Classe V", line: "Van pour les familles et les groupes", alt: "Van Mercedes Classe V noir", short: "Classe V" },
-  "mercedes-s": { name: "Mercedes Classe S", line: "Berline de prestige", alt: "Mercedes Classe S noire", short: "Classe S" },
-  "mercedes-maybach": { name: "Mercedes Maybach", line: "Limousine de prestige", alt: "Mercedes Maybach noire", short: "Maybach" },
+  "mercedes-e": { name: "Mercedes Classe E", line: "Pour l'aéroport et les trajets d'affaires", alt: "Mercedes Classe E noire sur une route bordée de platanes près de Nice", short: "Classe E" },
+  "mercedes-v": { name: "Mercedes Classe V", line: "Pour les familles et les groupes", alt: "Van Mercedes Classe V noir", short: "Classe V" },
+  "mercedes-s": { name: "Mercedes Classe S", line: "Pour un trajet calme et confortable", alt: "Mercedes Classe S noire", short: "Classe S" },
+  "mercedes-maybach": { name: "Mercedes Maybach", line: "Pour les mariages et les grandes soirées", alt: "Mercedes Maybach noire", short: "Maybach" },
 };
 
 // Seats for the homes' fleet intro (data/vehicles.tsx): the most a sedan (E-Class, S-Class, Maybach) takes, and the van.

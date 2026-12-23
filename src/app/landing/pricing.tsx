@@ -55,7 +55,7 @@ const TEXT = {
     quote: "Get a quote",
     quoteHref: "/#book",
     quoteLabel: (name: string) => `Get a quote for the ${name}`,
-    note: "Guide prices are shown for clarity. For events, late-night timing, custom itineraries, or multi-stop journeys, we prepare a tailored quote adapted to the exact service level required.",
+    note: "These are starting prices. For an event, a late night or a trip with several stops, ask us for a quote.",
   },
   fr: {
     title: "Le prix de votre chauffeur privé depuis l'aéroport de Nice",
@@ -78,7 +78,7 @@ const TEXT = {
     quote: "Obtenir un devis",
     quoteHref: "/fr#book",
     quoteLabel: (name: string) => `Obtenir un devis pour la ${carFr(name)}`,
-    note: "Ces prix indicatifs sont donnés pour plus de clarté. Pour un événement, un horaire tardif, un itinéraire sur mesure ou plusieurs arrêts, nous préparons un devis adapté au service demandé.",
+    note: "Ce sont des prix de départ. Pour un événement, un trajet tard le soir ou plusieurs arrêts, demandez-nous un devis.",
   },
 };
 

@@ -22,6 +22,7 @@ const CHAMONIX: Place = { name: "Chamonix-Mont-Blanc", region: "FR-74", latitude
 export const PAGE_PLACE: Record<string, Place> = {
   "/our-services/transfers/nice-airport-transfer": NICE_AIRPORT,
   "/our-services/transfers/monaco-airport-transfer": MONACO,
+  "/our-services/transfers/luxury-monaco-transfer": MONACO,
   "/our-services/transfers/cannes-airport-transfer": CANNES,
   "/our-services/transfers/antibes-transfer": ANTIBES,
   "/our-services/transfers/saint-tropez-transfer": SAINT_TROPEZ,
@@ -51,6 +52,7 @@ export const PAGE_PLACE: Record<string, Place> = {
   "/our-services/events/monaco-grand-prix": MONACO,
   "/our-services/events/cannes-film-festival": CANNES,
   "/our-services/events/monaco-yacht-show": MONACO,
+  "/private-driver/chamonix": CHAMONIX,
 };
 
 /** English pages left exactly as they are (head tags and structured data); their French twins still get both. */

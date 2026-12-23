@@ -5,6 +5,7 @@
 import type { Metadata } from "next";
 import HomeHero from "@/app/landing/home-hero";
 import Services from "@/app/landing/services";
+import Towns from "@/app/landing/towns";
 import Performances from "@/app/landing/performances";
 import Cars from "@/app/landing/cars";
 import CtaCloser from "@/app/landing/cta-closer";
@@ -13,7 +14,6 @@ import Pricing from "@/app/landing/pricing";
 import Steps from "@/app/landing/steps";
 import Vip from "@/app/landing/vip";
 import Faq from "@/app/landing/faq";
-import Trust from "@/app/landing/trust";
 import Footer from "@/app/layout/footer";
 import { AntiSection } from "@/app/ui/anti";
 import BookingReasons from "@/app/ui/booking-reasons";
@@ -46,18 +46,18 @@ export default function FrenchHome() {
       <HomePageJsonLd language="fr" name={title} description={description} />
       <HomeHero locale="fr" />
       <Services locale="fr" />
+      <Towns locale="fr" />
       <Performances locale="fr" />
       <Cars locale="fr" home />
       <CtaCloser locale="fr" />
       <Reviews locale="fr" />
       <AntiSection tone="white" labelledBy="service-reasons-title">
-        <BookingReasons locale="fr" />
+        <BookingReasons locale="fr" home />
       </AntiSection>
       <Pricing locale="fr" />
       <Steps locale="fr" />
       <Vip locale="fr" />
       <Faq locale="fr" />
-      <Trust locale="fr" />
       <Footer locale="fr" />
     </>
   );

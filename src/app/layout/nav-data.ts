@@ -46,6 +46,7 @@ export const NAV_PANELS: NavPanel[] = [
       {
         // The "Private driver in <town>" pages (data/town-pages.ts), each town as its page exists.
         title: "Private driver",
+        href: "/private-driver",
         links: Object.values(townPages).map(page => ({ href: page.path, label: page.serviceLabel })),
       },
       {

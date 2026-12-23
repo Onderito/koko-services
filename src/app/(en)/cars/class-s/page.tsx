@@ -18,23 +18,18 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const classSContent = {
-  titlePrefix: "Mercedes S-Class  ",
-  titleHighlight: "Excellence Defined",
+  titlePrefix: "The Mercedes S-Class ",
+  titleHighlight: "Experience",
   heroDescription:
-    "The pinnacle of luxury with handcrafted interior, advanced technology, and unparalleled comfort for discerning clients.",
+    "Your driver opens the door, and you sit back in a quiet car with soft leather seats. The S-Class takes up to 3 passengers.",
   bookLabel: "Book this vehicle",
   heroImageSrc: "/assets/images/cars/class-s/class-s.webp",
   heroImageAlt: "Mercedes Class S",
-  discoverTitle: "Discover the Mercedes Class-S",
-  discoverTitleMobile: (
-    <>
-      Discover the Mercedes <br /> Class- S
-    </>
-  ),
+  discoverTitle: "What a ride in the S-Class is like",
   discoverParagraphs: [
-    "The Mercedes Class-S represents the pinnacle of luxury sedans, combining elegant design with cutting-edge technology. Its premium leather seats, spacious interior, and advanced safety features ensure an exceptionally smooth and comfortable ride.",
-    "Perfect for business trips, airport transfers, or touring the French Riviera, the Class-S offers a sophisticated environment with customizable seating, ambient lighting, and advanced climate control for every passenger.",
-    "Equipped with top-tier safety features and modern amenities, the Mercedes Class-S provides a first-class travel experience. Enjoy ample legroom, high-quality materials, and refined details that make every journey truly unforgettable.",
+    "The S-Class is very quiet, even on the motorway. You have a lot of room for your legs, so you can rest after your flight or make a call before a meeting.",
+    `Many clients choose it for their arrival in Monaco. Our [luxury transfer from Nice Airport to Monaco](/our-services/transfers/luxury-monaco-transfer) starts from €${car.prices.monaco.transfer} in an S-Class, and your driver meets you in arrivals.`,
+    `You can also keep the car and [your driver by the hour](/our-services/hourly-chauffeur) from €${car.prices.nice.hourly} an hour. If you are more than ${car.passengers} people, take the [V-Class](/cars/class-v).`,
   ],
   gallery: [
     {
@@ -70,14 +65,14 @@ const classSContent = {
       icon: "/assets/icons/features/mobile.svg",
     },
     {
-      name: "4 Passengers",
+      name: "3 Passengers",
       description:
-        "Spacious seating for up to 4 passengers, ideal for business or personal travel.",
+        "Room for up to 3 passengers, for business trips, couples and special evenings.",
       icon: "/assets/icons/features/users.svg",
     },
   ],
   ctaDescription:
-    "Book your Mercedes Class-S today and enjoy the ultimate in comfort, style, and sophistication for your next journey.",
+    "Tell us your date and your addresses. We confirm your S-Class and the fixed price before you book.",
   ctaButtonLabel: "Book this vehicle",
 };
 

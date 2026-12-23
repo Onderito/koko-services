@@ -12,6 +12,7 @@ import { Armchair, Luggage, ShieldCheck, Smartphone, Snowflake, Star, Users } fr
 import Cars from "@/app/landing/cars";
 import Footer from "../layout/footer";
 import FooterComponent from "../our-services/footer-component";
+import { withBold } from "../our-services/service-page-template";
 import { AntiSection } from "../ui/anti";
 import ArrowButton from "../ui/arrow-button";
 import { GOLD_FADE } from "../ui/kit";
@@ -146,7 +147,9 @@ export default function CarPageTemplate({
         <div className="mx-auto max-w-[1240px] px-4 pt-[calc(var(--header-h)+3.5rem)] md:px-6 lg:flex lg:min-h-[600px] lg:flex-col lg:justify-center lg:pb-16 lg:pt-[calc(var(--header-h)+4.5rem)]">
           <div className="relative z-10 max-w-[600px] lg:max-w-[520px] xl:max-w-[600px]">
             <h1 className="text-[40px] font-bold leading-[1.04] tracking-[-0.025em] sm:text-[54px] lg:text-[56px] xl:text-[64px]" style={{ textWrap: "balance" }}>
-              {titlePrefix}
+              {titlePrefix.split(/(\S+-Class)/).map((part, index) =>
+                index % 2 ? <span key={index} className="whitespace-nowrap">{part}</span> : part
+              )}
               <span className={GOLD_FADE}>{titleHighlight}</span>
             </h1>
             <p className="mt-5 max-w-[540px] text-[17px] leading-relaxed text-white/80 md:text-[18px]">{heroDescription}</p>
@@ -190,7 +193,7 @@ export default function CarPageTemplate({
             </h2>
             <div className="mt-6 space-y-4 text-[16px] leading-[1.7] text-[#667085] md:text-[17px]">
               {discoverParagraphs.map((paragraph, index) => (
-                <p key={index}>{paragraph}</p>
+                <p key={index}>{withBold(paragraph)}</p>
               ))}
             </div>
           </div>
@@ -223,7 +226,7 @@ export default function CarPageTemplate({
       <Cars />
 
       <FooterComponent
-        title="Ready to Experience Luxury?"
+        title="Book your Mercedes with a driver"
         description={ctaDescription}
         buttonText={ctaButtonLabel}
         buttonHref="/contact-me"

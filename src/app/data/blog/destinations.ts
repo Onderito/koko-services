@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { carPrice, hoursPrice, whyKokolimo } from "./shared";
 
 // The questions of the Monaco-style Cannes post (12 Nov 2026), shown on the page and declared as FAQPage.
 const CANNES_FAQ = [
@@ -1502,5 +1503,139 @@ export const destinationPosts: BlogPost[] = [
       "A private chauffeur links the coast's best markets into one easy morning, from the Cours Saleya to the villages.",
     ctaHref: "/our-services/private-tours",
     ctaLabel: "See private tours",
+  },
+  {
+    // What to see in Monaco in 2027, the year's events and the trip from Nice. Opening times and event dates from the
+    // official pages (visitmonaco.com, montecarlosbm.com, the Palace, the Oceanographic Museum, monacoyachtshow.com,
+    // formula1.com), read on 23 December 2026. The one-day plan, hour by hour, is /blog/monaco-in-one-day.
+    slug: "what-to-do-in-monaco-2027",
+    title: "What to Do in Monaco in 2027: A Day Trip from Nice",
+    description: `What to do in Monaco in 2027: the Palace, the Casino, the museum by the sea and the year's big events. Come from Nice with a private driver from ${carPrice("mercedes-e", "nice", "hourly")} an hour.`,
+    excerpt:
+      "What to see in Monaco, the events of 2027 and how to spend a day there from Nice.",
+    category: "Destinations",
+    heroKicker: "Monaco, 2027",
+    readTime: "5 min read",
+    publishedAt: "2026-12-23",
+    imageUrl: "/assets/images/blog/monaco-port-hercule-yacht-transfer.webp",
+    imageAlt: "A black Mercedes on the road along Port Hercule in Monaco at sunset, with yachts in the harbour",
+    keywords: [
+      "what to do in Monaco",
+      "things to do in Monaco 2027",
+      "Monaco day trip from Nice",
+      "Monaco events 2027",
+      "private driver Nice to Monaco",
+    ],
+    intro:
+      "Monaco is 30 to 40 minutes from Nice by car, and you can see its main sights in one day. You can visit the Casino in the morning, watch the changing of the guard just before noon and spend the afternoon at the Oceanographic Museum. We checked all the opening times on the official websites in December 2026.",
+    sections: [
+      whyKokolimo("day in Monaco"),
+      {
+        id: "things-to-do",
+        title: "7 things to do in Monaco",
+        paragraphs: ["These places are close together, but Monaco is steep. The first four are up on the Rock, where the old town is, and the other three are down in Monte-Carlo and by the sea."],
+        bullets: [
+          "Watch the changing of the guard in front of the Prince's Palace, every day at 11:55 am. Come 15 minutes early for a good view.",
+          "Visit the rooms of the Prince's Palace when they open again in spring 2027. In winter you can still go to the square and look over the harbour.",
+          "Walk through the old town, where small streets lead to the cathedral and to gardens above the sea.",
+          "See the big aquariums at the Oceanographic Museum, then go up to the roof terrace for a view of the coast.",
+          "Visit the Casino de Monte-Carlo between 10 am and 1 pm, any day of the week. The games start at 2 pm.",
+          "Walk along Port Hercule to see the yachts, then follow the street that becomes part of the Formula 1 track in June.",
+          "Go to the beach at Larvotto. The Japanese Garden is a short walk away.",
+        ],
+      },
+      {
+        id: "events-2027",
+        title: "Monaco events in 2027",
+        paragraphs: [
+          "Check these dates before you choose your day, because the roads are busy during the big events.",
+          "If you are coming for the race, our guide to the [2027 Monaco Grand Prix](/blog/monaco-grand-prix-2027-dates-from-nice) has the timetable and the way there from Nice.",
+        ],
+        table: {
+          head: ["Event", "2027 dates"],
+          rows: [
+            ["Monte-Carlo Rally", "21 to 24 January"],
+            ["International Circus Festival", "22 to 31 January"],
+            ["[Monte-Carlo Masters tennis](/blog/monte-carlo-masters-tennis)", "3 to 11 April"],
+            ["[Monaco E-Prix](/blog/monaco-e-prix-guide)", "1 and 2 May"],
+            ["Top Marques motor show", "5 to 9 May"],
+            ["[Monaco Grand Prix](/our-services/events/monaco-grand-prix)", "4 to 6 June"],
+            ["Magritte exhibition, Grimaldi Forum", "3 July to 12 September"],
+            ["[Monaco Yacht Show](/our-services/events/monaco-yacht-show)", "22 to 25 September"],
+          ],
+        },
+      },
+      {
+        id: "one-day-plan",
+        title: "A simple plan for one day from Nice",
+        paragraphs: [
+          "This plan leaves you time for lunch and for a stop in Èze on the way home. Your driver takes you up the hills, so you only walk on the flat parts.",
+          "Our [one-day Monaco itinerary](/blog/monaco-in-one-day) describes the same day hour by hour.",
+        ],
+        table: {
+          head: ["Time", "What you do"],
+          rows: [
+            ["9:30", "Your driver picks you up at your hotel in Nice"],
+            ["10:15", "Visit the Casino de Monte-Carlo"],
+            ["11:30", "Drive up to the Rock for the changing of the guard"],
+            ["12:30", "Have lunch in the old town or at the port"],
+            ["14:00", "Visit the Oceanographic Museum"],
+            ["16:00", "Stop in the village of Èze on the way back"],
+            ["17:30", "Arrive at your hotel in Nice"],
+          ],
+        },
+      },
+      {
+        id: "from-nice",
+        title: "How to get to Monaco from Nice",
+        paragraphs: [
+          `For a day out, we suggest a [driver by the hour](/our-services/hourly-chauffeur), who stays with you and waits while you visit. Our E-Class starts at ${carPrice("mercedes-e", "nice", "hourly")} an hour, so four hours cost ${hoursPrice("mercedes-e", 4)}. A full day of eight hours starts at ${carPrice("mercedes-e", "nice", "fullDay")}.`,
+          `If you only need the ride, a [transfer from Nice Airport to Monaco](/our-services/transfers/monaco-airport-transfer) starts at ${carPrice("mercedes-e", "monaco")} one way.`,
+          "The train from Nice is also a good choice if you travel light and don't plan to stop on the way. Once you are there, our guide to [getting around Monaco in 2027](/blog/how-to-get-around-monaco-2027) explains the lifts and the buses.",
+        ],
+      },
+      {
+        id: "with-a-tour",
+        title: "Private tours and drivers in Monaco",
+        paragraphs: [
+          "Our [private tour of Monaco and Èze](/our-services/private-tours/monaco) takes four or eight hours. You choose the stops, and you can change them during the day.",
+          "If you are staying in Monaco, you can book a [private driver in Monaco](/private-driver/monaco) to go to the airport, to dinner or along the coast.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "What is there to do in Monaco in one day?",
+        answer:
+          "You can visit the Casino in the morning, watch the changing of the guard at 11:55 am, have lunch in the old town and see the Oceanographic Museum in the afternoon.",
+      },
+      {
+        question: "Is the Prince's Palace open in 2027?",
+        answer:
+          "Yes, from spring 2027. The rooms are closed in winter, but you can watch the changing of the guard on the square all year.",
+      },
+      {
+        question: "Can I visit the Casino de Monte-Carlo without playing?",
+        answer: "Yes. You can visit it every day from 10 am to 1 pm, before the games start at 2 pm.",
+      },
+      {
+        question: "How much is a private driver for a day in Monaco?",
+        answer: `A full day of eight hours with Kokolimo starts at ${carPrice("mercedes-e", "nice", "fullDay")} in an E-Class, which takes up to 3 people. For up to 7 people, a V-Class starts at ${carPrice("mercedes-v", "nice", "fullDay")}.`,
+      },
+    ],
+    relatedSlugs: ["monaco-in-one-day", "monaco-grand-prix-2027-dates-from-nice", "how-to-get-around-monaco-2027"],
+    ctaTitle: "Book your day in Monaco",
+    ctaDescription: "Tell us your date, your hotel and what you want to see. We confirm your price in writing before you book.",
+    ctaHref: "/our-services/private-tours/monaco",
+    ctaLabel: "See the Monaco private tour",
+    bookingCta: {
+      afterSection: "from-nice",
+      schema: {
+        kind: "hourly",
+        serviceName: "Private driver for a day in Monaco",
+        cityId: "monaco",
+        place: { name: "Monaco", latitude: 43.7384, longitude: 7.4246 },
+      },
+    },
   },
 ];

@@ -133,7 +133,7 @@ export const homeServiceCards = [
   {
     title: "Airport Transfers",
     kicker: "Airport & long-distance",
-    description: `From Nice Côte d'Azur Airport to Nice from €${startingPrices.transfer("nice")}, Antibes from €${startingPrices.transfer("antibes")}, Cannes or Monaco from €${Math.min(startingPrices.transfer("cannes"), startingPrices.transfer("monaco"))} and Saint-Tropez from €${startingPrices.transfer("st-tropez")}. Your driver tracks your flight, meets you in arrivals with a name board and waits up to an hour, at a price fixed before you book.`,
+    description: `We drive you from Nice Côte d'Azur Airport to your door. Prices start at €${startingPrices.transfer("nice")} to Nice, €${startingPrices.transfer("antibes")} to Antibes, €${Math.min(startingPrices.transfer("cannes"), startingPrices.transfer("monaco"))} to Cannes or Monaco and €${startingPrices.transfer("st-tropez")} to Saint-Tropez. Your driver tracks your flight and waits in arrivals with a name sign, and the first hour of waiting is included.`,
     image: "/assets/images/services/transfer.webp",
     link: "/our-services/transfers",
   },
@@ -1024,7 +1024,7 @@ export const transferPages: Record<string, ServicePageConfig> = {
     path: "/our-services/transfers/cannes-airport-transfer",
     metadata: {
       title: "Nice Airport Transfer to Cannes | Private Driver | Kokolimo",
-      description: `Nice Airport transfer to Cannes with a private driver, from ${eur(E_CLASS.prices.cannes.transfer)} at a fixed price, with meet & greet and flight tracking, to the Croisette and its hotels.`,
+      description: `Nice Airport transfer to Cannes with a private driver from ${eur(E_CLASS.prices.cannes.transfer)}. We meet you in Terminal 1 or 2, and the drive takes about 30 minutes. Fixed price.`,
       keywords: [
         "Nice Airport transfer to Cannes",
         "Cannes transfer",
@@ -1036,55 +1036,61 @@ export const transferPages: Record<string, ServicePageConfig> = {
     serviceLabel: "Cannes Airport Transfer",
     heroTitle: "Nice Airport to Cannes Transfer",
     heroDescription:
-      `Your private driver meets you at Nice Airport and drives you to Cannes in about 30 minutes, to the Croisette, your hotel or the Palais des Festivals, at a fixed price from ${eur(E_CLASS.prices.cannes.transfer)}.`,
+      `Your private driver takes you from Nice Airport to Cannes from ${eur(E_CLASS.prices.cannes.transfer)}. The drive takes about 30 minutes, and your price is fixed before you book.`,
     heroImageSrc: "/assets/images/services/cannes-airport-transfer.webp",
     heroImageAlt: "Private chauffeur transfer to Cannes with a black Mercedes on the Croisette",
-    introTitle: "Arrive on the Croisette",
+    introTitle: "From the plane to your door in Cannes",
     introDescription:
-      "A Cannes airport transfer starts at Nice Côte d'Azur, about 30 minutes east of the town. Your chauffeur meets you at your flight and takes you to the seafront, without the taxi queue or the festival crowds.",
+      "Your driver waits for you inside Nice Airport with your name on a sign. You get in the car and ride straight to your address in Cannes.",
     panels: [
       {
-        title: "Met at Your Flight",
-        text: "We track your flight and meet you in arrivals with a name board. Then we carry your luggage to the car for the drive west to Cannes.",
+        title: "What it costs",
+        text: `One way starts from ${routePrices("cannes")}. We confirm your price in writing before you book, and it does not change with the traffic.`,
         theme: "dark",
       },
       {
-        title: "Festival-Ready",
-        text: "During the Film Festival, the Yachting Festival and Cannes Lions, your chauffeur knows the road closures and plans your arrival around them.",
+        title: "What is included",
+        text: "We track your flight, meet you in arrivals and help with your bags. The first hour of waiting is included too.",
         theme: "light",
       },
     ],
-    bookingReasons: true,
     story: {
       title: "How the Nice Airport to Cannes transfer works",
       paragraphs: [
-        "Nice Côte d'Azur is the main airport for Cannes, and the drive takes **about 30 minutes** when the roads are clear. Your driver meets you in the arrivals hall, takes your luggage and drives you to any address in Cannes, such as your hotel on the Croisette, the Palais des Festivals or the Vieux Port.",
-        `The trip from the airport starts at ${routePrices("cannes")}, and the price is agreed before you book. If your flight is late, your driver waits for you. Your booking includes an hour of waiting from the pickup time.`,
-        "Cannes runs on events: the Film Festival in May, Cannes Lions in June and the Yachting Festival in September. Roads around the Croisette close and traffic builds, so we plan the drop-off around the closures. When you leave Cannes, we pick you up and drive you back to Nice Airport.",
+        "Send us your flight number and your address in Cannes. We can take you to a hotel on the Croisette, to the Palais des Festivals, to a villa or to [your yacht in the Vieux Port](/our-services/yacht-transfers/cannes). Do you need a car during your stay too? Book a [private driver in Cannes](/private-driver/cannes) by the hour.",
+        "Some streets near the Croisette close during the [Cannes Film Festival](/our-services/events/cannes-film-festival) in May and other big events. Your driver knows the closed streets and plans the best place to drop you. Book early for those weeks.",
       ],
     },
+    bookingReasons: true,
+    practicalTitle: "Your pickup at Nice Airport",
+    practicalDescription: "The pickup is easy at both terminals. Your driver is already inside when you come out with your bags.",
+    practicalDetails: [
+      { title: "Terminal 1 pickup", text: "Collect your bags and walk into the arrivals hall. Your driver is there with your name on a sign." },
+      { title: "Terminal 2 pickup", text: "The meeting point is inside the arrivals hall here too. Our [terminals guide](/blog/nice-cote-dazur-airport-terminals-guide) explains both." },
+      { title: "If your flight is late", text: "We track your flight, so your driver knows about the delay and waits for you. The first hour of waiting is included." },
+      { title: "Your way back", text: "We pick you up in Cannes and drive you to your terminal. You can book both rides together." },
+    ],
     audienceTitle: "Ideal For",
     audienceAccent: "Cannes Arrivals",
-    audienceDescription:
-      "Built for arrivals into Cannes: the Croisette hotels, the festivals and the yachts in the Vieux Port.",
+    audienceDescription: "This transfer suits hotel guests, festival visitors and families with a lot of bags.",
     audienceCards: [
       {
-        title: "Festivals & Events",
-        text: "Reliable arrivals for the Film Festival, the Yachting Festival and Cannes Lions, timed around the crowds and closures.",
-        icon: "/assets/icons/services/star.webp",
-        iconAlt: "Cannes festival icon",
-      },
-      {
         title: "Croisette Hotels",
-        text: "Direct transfers to the Carlton, the Martinez and the Croisette hotels, with luggage handled and no waiting.",
+        text: "We drive you to the Carlton, the Martinez or any other hotel, and we carry your bags to the door.",
         icon: "/assets/icons/services/hand.webp",
         iconAlt: "Cannes hotels icon",
       },
       {
-        title: "Yachts & Islands",
-        text: "A smooth transfer for guests joining a yacht in the Vieux Port or heading out to the Lérins Islands.",
+        title: "Festivals & Events",
+        text: "We plan your ride around the closed streets for the Film Festival, Cannes Lions and the Yachting Festival.",
+        icon: "/assets/icons/services/star.webp",
+        iconAlt: "Cannes festival icon",
+      },
+      {
+        title: "Families & Groups",
+        text: `The V-Class takes up to ${V_CLASS.passengers} people with their bags, so everybody rides together.`,
         icon: "/assets/icons/services/suit-case.webp",
-        iconAlt: "Cannes yacht icon",
+        iconAlt: "Families and groups icon",
       },
     ],
     localLinksTitle: "Explore Transfer Types",
@@ -1093,8 +1099,7 @@ export const transferPages: Record<string, ServicePageConfig> = {
     localLinks: transferLinks,
     cta: {
       title: "Book Your Transfer From Nice Airport to Cannes",
-      description:
-        "Send us your flight and your Cannes address, and we confirm the car and the fixed price before you travel.",
+      description: "Send us your flight and your Cannes address. We confirm the car and the fixed price before you travel.",
       buttonText: "Request Cannes Transfer",
       buttonHref: "/contact-me",
     },
@@ -1105,33 +1110,20 @@ export const transferPages: Record<string, ServicePageConfig> = {
       },
       {
         question: "How long is the drive from Nice Airport to Cannes?",
-        answer:
-          "Around 30 minutes by road on a clear run, a little longer during the Film Festival and other major events.",
+        answer: "It takes about 30 minutes when the roads are clear. It takes longer in summer and during the Film Festival.",
       },
       {
-        question: "Is a private driver worth it during the Cannes festivals?",
-        answer:
-          "Yes. With road closures and crowds around the Croisette, a driver who knows the diversions gets you to your hotel or the Palais on time.",
-      },
-      {
-        question: "Can you drive me to a hotel on the Croisette?",
-        answer:
-          "Yes. We take you straight to the Carlton, the Martinez or any other hotel on the Croisette, and we handle your luggage.",
+        question: "Where will my driver meet me at Nice Airport?",
+        answer: "Your driver waits inside the arrivals hall of Terminal 1 or 2, with your name on a sign.",
       },
       {
         question: "Can I book a late-night transfer from Nice Airport to Cannes?",
-        answer:
-          "Yes. Kokolimo drives 24/7, including early-morning and late-night flights.",
-      },
-      {
-        question: "Do you drive from Cannes back to Nice Airport?",
-        answer:
-          "Yes. We collect you at your hotel or address in Cannes and drop you at your terminal.",
+        answer: "Yes. We drive day and night, so your driver is there for early and late flights.",
       },
       {
         question: "Can I cancel a Cannes transfer?",
         answer:
-          "Yes, free of charge until five days before the booked date and pickup time. If you cancel later than that, the full price is charged.",
+          "Yes. You can cancel at no cost until five days before your pickup. If you cancel later than that, the full price is charged.",
       },
     ],
   },
@@ -1140,7 +1132,7 @@ export const transferPages: Record<string, ServicePageConfig> = {
     path: "/our-services/transfers/saint-tropez-transfer",
     metadata: {
       title: "Nice Airport Transfer to St-Tropez | Private Driver | Kokolimo",
-      description: `Nice Airport transfer to Saint-Tropez with a private driver, from ${eur(E_CLASS.prices["st-tropez"].transfer)} at a fixed price, by road or boat, to the old port, villas and Pampelonne.`,
+      description: `Nice Airport transfer to Saint-Tropez with a private driver from ${eur(E_CLASS.prices["st-tropez"].transfer)}. We meet you in arrivals and drive you to your hotel or villa. Fixed price.`,
       keywords: [
         "Nice Airport transfer to Saint-Tropez",
         "transfer Nice Airport to St Tropez",
@@ -1152,53 +1144,59 @@ export const transferPages: Record<string, ServicePageConfig> = {
     serviceLabel: "Saint-Tropez Transfer",
     heroTitle: "Nice Airport to Saint-Tropez Transfer",
     heroDescription:
-      `Your private driver meets you at Nice Airport and drives you to Saint-Tropez in about an hour and a half to two hours, or to a boat at Sainte-Maxime. The fixed price starts from ${eur(E_CLASS.prices["st-tropez"].transfer)}.`,
+      `Your private driver takes you from Nice Airport to Saint-Tropez from ${eur(E_CLASS.prices["st-tropez"].transfer)}. The drive takes an hour and a half to two hours, and your price is fixed before you book.`,
     heroImageSrc: "/assets/images/services/saint-tropez-transfer.webp",
     heroImageAlt: "Private chauffeur transfer to Saint-Tropez with a black Mercedes on the quay",
-    introTitle: "The Longest Run on the Coast",
+    introTitle: "From the plane to your door in Saint-Tropez",
     introDescription:
-      "Saint-Tropez sits at the end of its peninsula, about 110 kilometres from Nice Airport, and a single road serves it. Your chauffeur plans your arrival around the summer traffic.",
+      "Saint-Tropez is about 110 kilometres from Nice Airport, and no train goes there. Your driver meets you inside the airport and takes you all the way to your door.",
     panels: [
       {
-        title: "By Road or by Boat",
-        text: "Your transfer can go all the way by road, or to a boat landing at Sainte-Maxime, where we arrange the crossing into the port.",
+        title: "What it costs",
+        text: `One way starts from ${routePrices("st-tropez")}. We confirm your price in writing before you book, and it does not change with the traffic.`,
         theme: "dark",
       },
       {
-        title: "Timed Around the Traffic",
-        text: "In peak summer the single gulf road can gridlock; a driver who knows the peninsula plans the run around the worst of it.",
+        title: "What is included",
+        text: "We track your flight, meet you in arrivals and help with your bags. The first hour of waiting is included too.",
         theme: "light",
       },
     ],
-    bookingReasons: true,
     story: {
       title: "How the Nice Airport to Saint-Tropez transfer works",
       paragraphs: [
-        "Nice Côte d'Azur is the main airport for Saint-Tropez, **about 110 kilometres** away: roughly an hour and a half to two hours by road, and longer in July and August. Your driver meets you in arrivals, takes your luggage and drives you to your hotel, your villa, the old port or the beach clubs of Pampelonne.",
-        `For this longer trip, prices start at ${routePrices("st-tropez")}, one way, fixed before you book. The V-Class takes up to ${V_CLASS.passengers} passengers with their luggage, which suits families and groups heading to a villa.`,
-        "In peak season, traffic on the gulf road can stand still. Instead, we can take you to a boat landing at Sainte-Maxime and arrange the crossing into the port. At the end of your stay, we pick you up in Saint-Tropez and drive you back to Nice Airport.",
+        "Send us your flight number and your address in Saint-Tropez. We can take you to your hotel, your villa, a beach club in Pampelonne or [your yacht in the old port](/our-services/yacht-transfers/saint-tropez). Do you need a car during your stay too? Book a [private driver in Saint-Tropez](/private-driver/saint-tropez) by the hour.",
+        "In July and August, traffic near Saint-Tropez is slow because one road serves the town. Your driver chooses the best time to leave. We can also take you to Sainte-Maxime, where a boat crosses to the port. Read [road or boat to Saint-Tropez](/blog/nice-to-saint-tropez-road-vs-boat) to compare.",
       ],
     },
+    bookingReasons: true,
+    practicalTitle: "Your pickup at Nice Airport",
+    practicalDescription: "The pickup is easy at both terminals. Your driver is already inside when you come out with your bags.",
+    practicalDetails: [
+      { title: "Terminal 1 pickup", text: "Collect your bags and walk into the arrivals hall. Your driver is there with your name on a sign." },
+      { title: "Terminal 2 pickup", text: "The meeting point is inside the arrivals hall here too. Our [terminals guide](/blog/nice-cote-dazur-airport-terminals-guide) explains both." },
+      { title: "If your flight is late", text: "We track your flight, so your driver knows about the delay and waits for you. The first hour of waiting is included." },
+      { title: "Your way back", text: "We pick you up in Saint-Tropez and drive you to your terminal. In summer, we leave early to allow for the traffic." },
+    ],
     audienceTitle: "Ideal For",
     audienceAccent: "Saint-Tropez Stays",
-    audienceDescription:
-      "Built for the longer run to Saint-Tropez: villas, hotels, beach clubs and yachts.",
+    audienceDescription: "This transfer suits villa and hotel guests, groups of friends and families with a lot of bags.",
     audienceCards: [
       {
         title: "Villas & Hotels",
-        text: "Smooth arrivals to the Byblos, the peninsula villas and the hotels above the gulf, with luggage and timing in mind.",
+        text: "We drive you to the Byblos, to a villa or to any other address near Saint-Tropez, and we carry your bags.",
         icon: "/assets/icons/services/hand.webp",
         iconAlt: "Saint-Tropez villa icon",
       },
       {
         title: "Beach Clubs",
-        text: "Transfers and days to the Pampelonne beach clubs, dropped at the door and collected whenever you are ready.",
+        text: "We drop you at your beach club in Pampelonne and pick you up when you are ready.",
         icon: "/assets/icons/services/star.webp",
         iconAlt: "Pampelonne beach icon",
       },
       {
-        title: "Yachts & Groups",
-        text: "A spacious V-Class for groups, families and luggage, or a car to a yacht moored in the old port.",
+        title: "Families & Groups",
+        text: `The V-Class takes up to ${V_CLASS.passengers} people with their bags, so everybody rides together.`,
         icon: "/assets/icons/services/multiple-suit-case.webp",
         iconAlt: "Saint-Tropez group icon",
       },
@@ -1209,44 +1207,145 @@ export const transferPages: Record<string, ServicePageConfig> = {
     localLinks: transferLinks,
     cta: {
       title: "Book Your Transfer From Nice Airport to Saint-Tropez",
-      description:
-        "Send us your flight and your Saint-Tropez address, and we confirm the route, the car and the fixed price before you travel.",
+      description: "Send us your flight and your Saint-Tropez address. We confirm the car and the fixed price before you travel.",
       buttonText: "Request Saint-Tropez Transfer",
       buttonHref: "/contact-me",
     },
     faq: [
       {
         question: "How much is a transfer from Nice Airport to Saint-Tropez?",
-        answer: `For this trip of about 110 kilometres, a one-way transfer starts from ${routePrices("st-tropez")}. The price is fixed before you book.`,
+        answer: `A one-way transfer starts from ${routePrices("st-tropez")}. The price is fixed and confirmed before you book, with no meter.`,
       },
       {
         question: "How long is the transfer from Nice Airport to Saint-Tropez?",
-        answer:
-          "By road, roughly an hour and a half to two hours over about 110 kilometres, longer in peak-season traffic around the gulf.",
+        answer: "The drive takes about an hour and a half to two hours for 110 kilometres. It takes longer in July and August.",
       },
       {
         question: "Which airport do I fly into for Saint-Tropez?",
         answer:
-          "Nice Côte d'Azur, the main international airport of the Riviera, is about 110 kilometres from Saint-Tropez, and your driver meets you in arrivals there. If you land at another airport, send us your flight details and we will quote the transfer before you book.",
+          "Most visitors land at Nice Côte d'Azur, about 110 kilometres away. If you land at another airport, send us your flight and we give you a price before you book.",
       },
       {
         question: "Can I reach Saint-Tropez by boat?",
-        answer:
-          "Yes. We can drive you to a boat landing at Sainte-Maxime and arrange a crossing into the port. The crossing avoids the summer traffic around the gulf.",
-      },
-      {
-        question: "Why is Saint-Tropez harder to reach in summer?",
-        answer:
-          "A single road serves the peninsula, so July and August traffic can gridlock; a chauffeur plans around it or switches to the boat.",
+        answer: "Yes. We drive you to Sainte-Maxime and arrange a boat to the port. This helps in summer, when the road is slow.",
       },
       {
         question: "Can a group book a car from Nice Airport to Saint-Tropez?",
         answer: `Yes. The Mercedes V-Class takes up to ${V_CLASS.passengers} passengers with their luggage. In a V-Class, a one-way transfer from Nice Airport starts from ${eur(V_CLASS.prices["st-tropez"].transfer)}.`,
       },
       {
-        question: "Do you drive from Saint-Tropez back to Nice Airport?",
+        question: "Can I cancel a Saint-Tropez transfer?",
         answer:
-          "Yes. We collect you at your villa or hotel in Saint-Tropez and drive you back to your terminal at Nice Airport.",
+          "Yes. You can cancel at no cost until five days before your pickup. If you cancel later than that, the full price is charged.",
+      },
+    ],
+  },
+  // The S-Class and Maybach version of the Nice Airport to Monaco transfer, with the reasons for its price. The standard
+  // page is "monaco-airport-transfer" above.
+  "luxury-monaco-transfer": {
+    slug: "luxury-monaco-transfer",
+    path: "/our-services/transfers/luxury-monaco-transfer",
+    metadata: {
+      title: "Luxury Airport Transfer from Nice to Monaco | Kokolimo",
+      description: `Luxury transfer from Nice Airport to Monaco in a Mercedes S-Class from ${eur(S_CLASS.prices.monaco.transfer)} or a Maybach from ${eur(MAYBACH.prices.monaco.transfer)}. Your driver meets you in arrivals. Fixed price.`,
+      keywords: [
+        "luxury airport transfer Nice to Monaco",
+        "luxury transfer Nice Airport Monaco",
+        "S-Class transfer Nice Monaco",
+        "Maybach airport transfer",
+        "VIP transfer Nice to Monaco",
+      ],
+    },
+    serviceLabel: "Luxury Monaco Transfer",
+    heroTitle: "Luxury Airport Transfer from Nice to Monaco",
+    heroDescription:
+      "Your chauffeur meets you at Nice Airport and drives you to Monaco in a Mercedes S-Class or a Mercedes-Maybach. The ride takes 30 to 40 minutes.",
+    heroImageSrc: "/assets/images/banners/cta-s-class-rear.jpg",
+    heroImageAlt: "Mercedes S-Class with a private chauffeur on the French Riviera at dusk",
+    introTitle: "Two cars for a special arrival",
+    introDescription:
+      "Both cars take up to three passengers and come with a professional chauffeur. The Maybach gives you more space in the back.",
+    panels: [
+      {
+        title: `Mercedes S-Class, from ${eur(S_CLASS.prices.monaco.transfer)}`,
+        text: "The [S-Class](/cars/class-s) is quiet and smooth, with soft leather seats and a lot of room for your legs. It suits business trips, couples and anyone who wants to rest after a flight.",
+        theme: "dark",
+      },
+      {
+        title: `Mercedes-Maybach, from ${eur(MAYBACH.prices.monaco.transfer)}`,
+        text: "The [Maybach](/cars/maybach) is the most special car we have. Our clients choose it for weddings, galas, birthdays and important guests.",
+        theme: "light",
+      },
+    ],
+    story: {
+      title: "Why does it cost this price?",
+      paragraphs: [
+        "You may find a lower price for the same road, so check what each price includes before you compare. A luxury transfer costs more because the car costs more and your chauffeur gives you more time.",
+        "Your chauffeur follows your flight and is at the airport before you land. The price already includes the first hour of waiting, the name sign in arrivals and help with your bags.",
+        "You also know which car is coming. If you book an S-Class, we confirm an S-Class in writing, and the fixed price does not change with the traffic.",
+        `If you don't need this level of car, our [Nice Airport to Monaco transfer](/our-services/transfers/monaco-airport-transfer) starts from ${eur(E_CLASS.prices.monaco.transfer)} in an E-Class, with the same welcome in arrivals.`,
+      ],
+    },
+    bookingReasons: true,
+    practicalTitle: "How your arrival works",
+    practicalDescription: "Your chauffeur stays with you from the arrivals hall to your door in Monaco.",
+    practicalDetails: [
+      { title: "You land in Nice", text: "Your chauffeur waits inside the arrivals hall of [Terminal 1 or 2](/blog/nice-cote-dazur-airport-terminals-guide), with your name on a sign." },
+      { title: "You ride to Monaco", text: "Your bags go in the car, and you sit back. The drive takes 30 to 40 minutes, and longer during big events." },
+      { title: "You arrive at the door", text: "We stop at your hotel, such as the [Hôtel de Paris](/blog/hotel-de-paris-monte-carlo-transfer) or the [Hermitage](/blog/hermitage-monte-carlo-transfer), at your home or at [Port Hercule](/our-services/yacht-transfers/monaco)." },
+      { title: "You keep the car", text: "Do you have a dinner or a meeting? Your [private driver in Monaco](/private-driver/monaco) can stay with you by the hour." },
+    ],
+    audienceTitle: "Made for",
+    audienceAccent: "special arrivals",
+    audienceDescription: "Clients book this transfer for business, for a celebration or to join a yacht.",
+    audienceCards: [
+      {
+        title: "Business trips",
+        text: "You can work, call or rest in a quiet car, and arrive ready for your meeting.",
+        icon: "/assets/icons/services/suit-case.webp",
+        iconAlt: "Business travel icon",
+      },
+      {
+        title: "Weddings and birthdays",
+        text: "The Maybach makes the ride part of the day. Tell us the plan and we fit around it.",
+        icon: "/assets/icons/services/star.webp",
+        iconAlt: "Special occasion icon",
+      },
+      {
+        title: "Yacht and hotel guests",
+        text: "We drive you to your hotel door or to the quay at Port Hercule, close to your yacht.",
+        icon: "/assets/icons/services/hand.webp",
+        iconAlt: "Hotel and yacht guests icon",
+      },
+    ],
+    localLinksTitle: "Explore Transfer Types",
+    localLinksDescription:
+      "Other routes from Nice Airport, each at a fixed price confirmed before you book.",
+    localLinks: transferLinks,
+    cta: {
+      title: "Book Your Luxury Transfer to Monaco",
+      description: "Send us your flight, your address in Monaco and the car you want. We confirm the fixed price before you book.",
+      buttonText: "Request Luxury Transfer",
+      buttonHref: "/contact-me",
+    },
+    faq: [
+      {
+        question: "How much is a luxury transfer from Nice Airport to Monaco?",
+        answer: `With Kokolimo, it starts at ${eur(S_CLASS.prices.monaco.transfer)} one way in a Mercedes S-Class and ${eur(MAYBACH.prices.monaco.transfer)} in a Mercedes-Maybach. The price is fixed and confirmed in writing before you book.`,
+      },
+      {
+        question: "What is included in the price?",
+        answer:
+          "The price includes the car, the chauffeur, flight tracking, the welcome in arrivals with a name sign, help with your bags and the first hour of waiting.",
+      },
+      {
+        question: "How many people can ride in an S-Class or a Maybach?",
+        answer: `Up to ${S_CLASS.passengers} passengers. For a larger group, the V-Class takes up to ${V_CLASS.passengers} people with their bags, from ${eur(V_CLASS.prices.monaco.transfer)}.`,
+      },
+      {
+        question: "How early should I book?",
+        answer:
+          "Book as soon as you have your flight. For the Monaco Grand Prix and the Yacht Show, book several weeks ahead, because these cars are the first to go.",
       },
     ],
   },
@@ -4299,7 +4398,7 @@ export const eventPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Monaco Grand Prix Transport",
-    heroTitle: "Monaco Grand Prix Transport",
+    heroTitle: "Monaco Grand Prix Chauffeur",
     heroDescription:
       "We provide private chauffeur transport for the Monaco Grand Prix each June. We handle arrivals from Nice Airport and on-call transfers around the circuit closures and race-week crowds.",
     heroImageSrc: "/assets/images/services/event-monaco-grand-prix.webp",
@@ -4398,7 +4497,7 @@ export const eventPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Cannes Film Festival Transport",
-    heroTitle: "Cannes Film Festival Transport",
+    heroTitle: "Cannes Film Festival Chauffeur",
     heroDescription:
       "We provide private chauffeur transport for the Cannes Film Festival each May: red-carpet arrivals at the Palais, black-tie evenings and on-call transfers around the crowds.",
     heroImageSrc: "/assets/images/services/event-cannes-film-festival.webp",
@@ -4497,7 +4596,7 @@ export const eventPages: Record<string, ServicePageConfig> = {
       ],
     },
     serviceLabel: "Monaco Yacht Show Transport",
-    heroTitle: "Monaco Yacht Show Transport",
+    heroTitle: "Monaco Yacht Show Chauffeur",
     heroDescription:
       "We provide private chauffeur transport for the Monaco Yacht Show each September: arrivals from Nice Airport to Port Hercule, and on-call transfers around the crowds.",
     heroImageSrc: "/assets/images/services/event-monaco-yacht-show.webp",

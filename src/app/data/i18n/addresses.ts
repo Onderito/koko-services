@@ -64,6 +64,7 @@ export const TWINS: Twin[] = [
   { en: "/private-driver/saint-tropez", fr: "/fr/chauffeur-prive-a-saint-tropez", live: true },
   { en: "/private-driver/saint-jean-cap-ferrat", fr: "/fr/chauffeur-prive-a-saint-jean-cap-ferrat", live: true },
   { en: "/private-driver/nice", fr: "/fr/chauffeur-prive-a-nice", live: true },
+  { en: "/private-driver/chamonix", fr: "/fr/chauffeur-prive-a-chamonix", live: true },
 
   { en: "/cars", fr: "/fr/flotte", live: false },
   { en: "/cars/class-e", fr: "/fr/flotte/mercedes-classe-e", live: false },

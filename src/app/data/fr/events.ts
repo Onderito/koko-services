@@ -14,7 +14,7 @@ const eventLinksFr: ServiceCardLink[] = [
   {
     href: frLink("/our-services/events/monaco-grand-prix"),
     label: "Grand Prix de Monaco",
-    description: "Transport avec chauffeur pour le Grand Prix de Formule 1, chaque année en mai.",
+    description: "Transport avec chauffeur pour le Grand Prix de Formule 1, chaque année en juin.",
   },
   {
     href: frLink("/our-services/events/cannes-film-festival"),
@@ -49,7 +49,7 @@ export const eventPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     locale: "fr",
     metadata: {
       title: "Transport Grand Prix de Monaco | Chauffeur privé | Kokolimo",
-      description: `Chauffeur privé pour le Grand Prix de Monaco chaque année en mai, malgré les routes fermées autour du circuit : dès ${eur(E_CLASS.prices.nice.hourly)} de l'heure ou ${eur(E_CLASS.prices.nice.fullDay)} la journée.`,
+      description: `Chauffeur privé pour le Grand Prix de Monaco chaque année en juin, malgré les routes fermées autour du circuit : dès ${eur(E_CLASS.prices.nice.hourly)} de l'heure ou ${eur(E_CLASS.prices.nice.fullDay)} la journée.`,
       keywords: [
         "transport Grand Prix de Monaco",
         "chauffeur Grand Prix de Monaco",
@@ -60,7 +60,7 @@ export const eventPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
     },
     serviceLabel: "Transport Grand Prix de Monaco",
     heroTitle: "Chauffeur privé pour le Grand Prix de Monaco",
-    heroDescription: `Un chauffeur privé assure votre transport pendant le Grand Prix de Monaco, chaque année en mai. Il vous accueille à l'aéroport Nice Côte d'Azur, puis s'occupe de vos transferts à la demande en contournant les fermetures du circuit et la foule de la semaine de course. En Mercedes Classe E, le transfert de l'aéroport à Monaco coûte à partir de ${eur(E_CLASS.prices.monaco.transfer)}, et un chauffeur à disposition à partir de ${eur(E_CLASS.prices.nice.hourly)} de l'heure ou ${eur(E_CLASS.prices.nice.fullDay)} la journée.`,
+    heroDescription: `Un chauffeur privé assure votre transport pendant le Grand Prix de Monaco, chaque année en juin. Il vous accueille à l'aéroport Nice Côte d'Azur, puis s'occupe de vos transferts à la demande en contournant les fermetures du circuit et la foule de la semaine de course. En Mercedes Classe E, le transfert de l'aéroport à Monaco coûte à partir de ${eur(E_CLASS.prices.monaco.transfer)}, et un chauffeur à disposition à partir de ${eur(E_CLASS.prices.nice.hourly)} de l'heure ou ${eur(E_CLASS.prices.nice.fullDay)} la journée.`,
     heroImageSrc: eventPages["monaco-grand-prix"].heroImageSrc,
     heroImageAlt: "Transport pour le Grand Prix de Monaco, une voiture de course sur le circuit du port",
     introTitle: "La semaine du Grand Prix, organisée pour vous",
@@ -117,7 +117,7 @@ export const eventPagesFr = frenchSpacing<Record<string, ServicePageConfig>>({
       {
         question: "Quand a lieu le Grand Prix de Monaco ?",
         answer:
-          "Le Grand Prix de Monaco a lieu chaque année fin mai, dans les rues de Monte-Carlo : essais le jeudi, qualifications le samedi et course le dimanche.",
+          "Le Grand Prix de Monaco a lieu chaque année début juin, dans les rues de Monte-Carlo : essais le vendredi, qualifications le samedi et course le dimanche. En 2027, il se tient du 4 au 6 juin.",
       },
       {
         question: "Comment se rendre au Grand Prix de Monaco ?",

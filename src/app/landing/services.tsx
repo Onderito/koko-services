@@ -32,7 +32,7 @@ const TEXT = {
       {
         title: "Transferts aéroport",
         kicker: "Aéroport et longue distance",
-        description: `De l'aéroport Nice Côte d'Azur à Nice dès ${eur(startingPrices.transfer("nice"))}, Antibes dès ${eur(startingPrices.transfer("antibes"))}, Cannes ou Monaco dès ${eur(Math.min(startingPrices.transfer("cannes"), startingPrices.transfer("monaco")))} et Saint-Tropez dès ${eur(startingPrices.transfer("st-tropez"))}. Votre chauffeur suit votre vol, vous attend aux arrivées avec une pancarte à votre nom et patiente jusqu'à une heure, à un prix fixé avant la réservation.`,
+        description: `Nous vous conduisons de l'aéroport Nice Côte d'Azur jusqu'à votre porte. Les prix commencent à ${eur(startingPrices.transfer("nice"))} pour Nice, ${eur(startingPrices.transfer("antibes"))} pour Antibes, ${eur(Math.min(startingPrices.transfer("cannes"), startingPrices.transfer("monaco")))} pour Cannes ou Monaco et ${eur(startingPrices.transfer("st-tropez"))} pour Saint-Tropez. Votre chauffeur suit votre vol et vous attend aux arrivées avec une pancarte à votre nom, et la première heure d'attente est incluse.`,
         image: homeServiceCards[0].image,
         link: frLink(homeServiceCards[0].link),
       },
